@@ -1,0 +1,3212 @@
+airport_id,airport,name,country,destinations,departing_routes
+340,Frankfurt (FRA),Frankfurt am Main Airport,Germany,239,497
+1382,Paris (CDG),Charles de Gaulle International Airport,France,237,524
+580,Amsterdam (AMS),Amsterdam Airport Schiphol,Netherlands,232,453
+1701,Istanbul (IST),Atatürk International Airport,Turkey,227,358
+3682,Atlanta (ATL),Hartsfield Jackson Atlanta International Airport,United States,217,915
+3830,Chicago (ORD),Chicago O'Hare International Airport,United States,206,558
+3364,Beijing (PEK),Beijing Capital International Airport,China,206,535
+346,Munich (MUC),Munich Airport,Germany,191,368
+4029,Moscow (DME),Domodedovo International Airport,Russia,189,324
+2188,Dubai (DXB),Dubai International Airport,United Arab Emirates,188,356
+3670,Dallas-Fort Worth (DFW),Dallas Fort Worth International Airport,United States,187,469
+507,London (LHR),London Heathrow Airport,United Kingdom,171,527
+3751,Denver (DEN),Denver International Airport,United States,169,361
+3550,Houston (IAH),George Bush Intercontinental Houston Airport,United States,169,243
+502,London (LGW),London Gatwick Airport,United Kingdom,165,356
+1218,Barcelona (BCN),Barcelona International Airport,Spain,163,391
+3797,New York (JFK),John F Kennedy International Airport,United States,162,456
+1229,Madrid (MAD),Adolfo Suárez Madrid–Barajas Airport,Spain,158,330
+1555,Rome (FCO),Leonardo da Vinci–Fiumicino Airport,Italy,157,331
+3494,Newark (EWR),Newark Liberty International Airport,United States,153,253
+548,London (STN),London Stansted Airport,United Kingdom,153,173
+3406,Shanghai (PVG),Shanghai Pudong International Airport,China,152,411
+3370,Guangzhou (CAN),Guangzhou Baiyun International Airport,China,150,338
+3484,Los Angeles (LAX),Los Angeles International Airport,United States,149,492
+193,Toronto (YYZ),Lester B. Pearson International Airport,Canada,147,319
+345,Duesseldorf (DUS),Düsseldorf Airport,Germany,147,285
+302,Brussels (BRU),Brussels Airport,Belgium,146,316
+478,Manchester (MAN),Manchester Airport,United Kingdom,146,316
+599,Dublin (DUB),Dublin Airport,Ireland,144,207
+2985,Moscow (SVO),Sheremetyevo International Airport,Russia,144,199
+3876,Charlotte (CLT),Charlotte Douglas International Airport,United States,141,301
+1613,Vienna (VIE),Vienna International Airport,Austria,137,308
+1678,Zurich (ZRH),Zürich Airport,Switzerland,137,247
+3576,Miami (MIA),Miami International Airport,United States,135,368
+3645,Detroit (DTW),Detroit Metropolitan Wayne County Airport,United States,135,216
+3077,Hong Kong (HKG),Hong Kong International Airport,Hong Kong,133,355
+3877,Las Vegas (LAS),McCarran International Airport,United States,133,246
+3930,Seoul (ICN),Incheon International Airport,South Korea,131,370
+3858,Minneapolis (MSP),Minneapolis-St Paul International/Wold-Chamberlain Airport,United States,130,218
+3998,Palma de Mallorca (PMI),Palma De Mallorca Airport,Spain,126,271
+3714,Washington (IAD),Washington Dulles International Airport,United States,126,196
+3316,Singapore (SIN),Singapore Changi Airport,Singapore,125,408
+737,Stockholm (ARN),Stockholm-Arlanda Airport,Sweden,123,219
+3752,Philadelphia (PHL),Philadelphia International Airport,United States,122,289
+3885,Bangkok (BKK),Suvarnabhumi Airport,Thailand,121,326
+609,Copenhagen (CPH),Copenhagen Kastrup Airport,Denmark,121,229
+1386,Paris (ORY),Paris-Orly Airport,France,119,201
+11051,Doha (DOH),Hamad International Airport,Qatar,116,189
+1230,Malaga (AGP),Málaga Airport,Spain,115,206
+3304,Kuala Lumpur (KUL),Kuala Lumpur International Airport,Malaysia,112,257
+2948,St. Petersburg (LED),Pulkovo Airport,Russia,110,184
+351,Berlin (TXL),Berlin-Tegel Airport,Germany,109,208
+2072,Jeddah (JED),King Abdulaziz International Airport,Saudi Arabia,109,194
+3395,Chengdu (CTU),Chengdu Shuangliu International Airport,China,108,324
+1524,Milano (MXP),Malpensa International Airport,Italy,107,192
+3469,San Francisco (SFO),San Francisco International Airport,United States,104,249
+3941,Athens (ATH),Eleftherios Venizelos International Airport,Greece,104,197
+644,Oslo (OSL),Oslo Lufthavn,Norway,104,180
+2279,Tokyo (NRT),Narita International Airport,Japan,103,286
+2276,Taipei (TPE),Taiwan Taoyuan International Airport,Taiwan,103,264
+1638,Lisbon (LIS),Humberto Delgado Airport (Lisbon Portela Airport),Portugal,103,214
+3448,Boston (BOS),General Edward Lawrence Logan International Airport,United States,103,212
+3878,Orlando (MCO),Orlando International Airport,United States,102,237
+1665,Geneva (GVA),Geneva Cointrin International Airport,Switzerland,101,166
+4317,Istanbul (SAW),Sabiha Gökçen International Airport,Turkey,98,145
+3093,Delhi (DEL),Indira Gandhi International Airport,India,97,264
+3533,Fort Lauderdale (FLL),Fort Lauderdale Hollywood International Airport,United States,97,186
+1212,Alicante (ALC),Alicante International Airport,Spain,96,157
+3382,Kunming (KMG),Kunming Changshui International Airport,China,95,273
+1824,Mexico City (MEX),Licenciado Benito Juarez International Airport,Mexico,94,243
+1587,Prague (PRG),Václav Havel Airport Prague,Czech Republic,94,180
+146,Montreal (YUL),Montreal / Pierre Elliott Trudeau International Airport,Canada,93,185
+2564,Sao Paulo (GRU),Guarulhos - Governador André Franco Montoro International Airport,Brazil,92,193
+344,Cologne (CGN),Cologne Bonn Airport,Germany,92,134
+3462,Phoenix (PHX),Phoenix Sky Harbor International Airport,United States,91,251
+3520,Washington (DCA),Ronald Reagan Washington National Airport,United States,91,196
+3577,Seattle (SEA),Seattle Tacoma International Airport,United States,90,201
+3536,Salt Lake City (SLC),Salt Lake City International Airport,United States,90,141
+1354,Nice (NCE),Nice-Côte d'Azur Airport,France,90,135
+3393,Chongqing (CKG),Chongqing Jiangbei International Airport,China,89,270
+421,Helsinki (HEL),Helsinki Vantaa Airport,Finland,88,159
+535,Edinburgh (EDI),Edinburgh Airport,United Kingdom,88,119
+2179,Abu Dhabi (AUH),Abu Dhabi International Airport,United Arab Emirates,87,241
+342,Hamburg (HAM),Hamburg Airport,Germany,87,161
+1074,Casablanca (CMN),Mohammed V International Airport,Morocco,87,125
+3379,Xi'an (XIY),Xi'an Xianyang International Airport,China,86,283
+3374,Shenzhen (SZX),Shenzhen Bao'an International Airport,China,86,234
+1353,Marseille (MRS),Marseille Provence Airport,France,86,136
+3361,Sydney (SYD),Sydney Kingsford Smith International Airport,Australia,85,208
+492,London (LTN),London Luton Airport,United Kingdom,85,108
+2997,Mumbai (BOM),Chhatrapati Shivaji International Airport,India,83,227
+1056,Tenerife (TFS),Tenerife South Airport,Spain,83,159
+304,Charleroi (CRL),Brussels South Charleroi Airport,Belgium,83,84
+813,Johannesburg (JNB),OR Tambo International Airport,South Africa,81,159
+1128,Cairo (CAI),Cairo International Airport,Egypt,81,151
+469,Birmingham (BHX),Birmingham International Airport,United Kingdom,81,133
+1054,Gran Canaria (LPA),Gran Canaria Airport,Spain,80,154
+350,Stuttgart (STR),Stuttgart Airport,Germany,80,137
+2082,Riyadh (RUH),King Khaled International Airport,Saudi Arabia,80,137
+1525,Bergamo (BGY),Il Caravaggio International Airport,Italy,80,81
+1590,Tel-aviv (TLV),Ben Gurion International Airport,Israel,79,136
+2397,Manila (MNL),Ninoy Aquino International Airport,Philippines,78,193
+1852,Cancun (CUN),Cancún International Airport,Mexico,78,157
+679,Warsaw (WAW),Warsaw Chopin Airport,Poland,78,120
+2191,Sharjah (SHJ),Sharjah International Airport,United Arab Emirates,78,97
+1335,Lyon (LYS),Lyon Saint-Exupéry Airport,France,77,135
+1489,Budapest (BUD),Budapest Liszt Ferenc International Airport,Hungary,77,98
+1606,Malta (MLA),Malta International Airport,Malta,76,113
+156,Vancouver (YVR),Vancouver International Airport,Canada,75,158
+2709,Bogota (BOG),El Dorado International Airport,Colombia,74,152
+3747,Chicago (MDW),Chicago Midway International Airport,United States,74,139
+2988,Moscow (VKO),Vnukovo International Airport,Russia,74,86
+2359,Tokyo (HND),Tokyo Haneda International Airport,Japan,73,157
+1551,Venice (VCE),Venice Marco Polo Airport,Italy,73,122
+490,Bristol (BRS),Bristol Airport,United Kingdom,73,100
+3386,Hangzhou (HGH),Hangzhou Xiaoshan International Airport,China,72,252
+3383,Xiamen (XMN),Xiamen Gaoqi International Airport,China,72,233
+3849,Baltimore (BWI),Baltimore/Washington International Thurgood Marshall Airport,United States,72,142
+1871,Panama City (PTY),Tocumen International Airport,Panama,72,106
+3371,Changcha (CSX),Changsha Huanghua International Airport,China,70,189
+3697,New York (LGA),La Guardia Airport,United States,70,158
+337,Berlin (SXF),Berlin-Schönefeld Airport,Germany,69,83
+3646,Tampa (TPA),Tampa International Airport,United States,68,138
+3953,Riga (RIX),Riga International Airport,Latvia,68,101
+3391,Shanghai (SHA),Shanghai Hongqiao International Airport,China,67,205
+1107,Addis Ababa (ADD),Addis Ababa Bole International Airport,Ethiopia,67,105
+3376,Wuhan (WUH),Wuhan Tianhe International Airport,China,66,187
+1657,Bucharest (OTP),Henri Coandă International Airport,Romania,66,112
+1423,Mulhouse (BSL),EuroAirport Basel-Mulhouse-Freiburg Airport,France,66,95
+2975,Yekaterinburg (SVX),Koltsovo Airport,Russia,65,98
+210,Algier (ALG),Houari Boumediene Airport,Algeria,65,88
+1562,Pisa (PSA),Pisa International Airport,Italy,65,76
+3275,Jakarta (CGK),Soekarno-Hatta International Airport,Indonesia,64,185
+4059,Nairobi (NBO),Jomo Kenyatta International Airport,Kenya,64,130
+1538,Bologna (BLQ),Bologna Guglielmo Marconi Airport,Italy,64,88
+1688,Antalya (AYT),Antalya International Airport,Turkey,63,127
+1626,Faro (FAO),Faro Airport,Portugal,63,106
+534,Glasgow (GLA),Glasgow International Airport,United Kingdom,63,100
+4144,Shenyang (SHE),Taoxian Airport,China,62,136
+2939,Kiev (KBP),Boryspil International Airport,Ukraine,62,102
+585,Eindhoven (EIN),Eindhoven Airport,Netherlands,62,68
+1636,Porto (OPO),Francisco de Sá Carneiro Airport,Portugal,61,100
+3320,Brisbane (BNE),Brisbane International Airport,Australia,60,152
+3678,St. Louis (STL),St Louis Lambert International Airport,United States,60,114
+287,Tunis (TUN),Tunis Carthage International Airport,Tunisia,60,87
+3404,Dalian (DLC),Zhoushuizi Airport,China,59,142
+178,Calgary (YYC),Calgary International Airport,Canada,59,115
+1452,Heraklion (HER),Heraklion International Nikos Kazantzakis Airport,Greece,59,110
+1367,Beauvais (BVA),Paris Beauvais Tillé Airport,France,59,60
+3400,Harbin (HRB),Taiping Airport,China,58,129
+1225,Ibiza (IBZ),Ibiza Airport,Spain,58,99
+3992,Osaka (KIX),Kansai International Airport,Japan,57,152
+2176,Kuwait (KWI),Kuwait International Airport,Kuwait,57,120
+2789,Lima (LIM),Jorge Chávez International Airport,Peru,57,115
+3720,Portland (PDX),Portland International Airport,United States,57,113
+2170,Amman (AMM),Queen Alia International Airport,Jordan,57,111
+523,East Midlands (EMA),East Midlands Airport,United Kingdom,57,95
+1246,Valencia (VLC),Valencia Airport,Spain,57,82
+2983,Tashkent (TAS),Tashkent International Airport,Uzbekistan,57,81
+3486,Cleveland (CLE),Cleveland Hopkins International Airport,United States,56,81
+3375,Zhengzhou (CGO),Zhengzhou Xinzheng International Airport,China,55,174
+3399,Urumqi (URC),Ürümqi Diwopu International Airport,China,55,153
+3339,Melbourne (MEL),Melbourne International Airport,Australia,55,137
+3731,San Diego (SAN),San Diego International Airport,United States,55,119
+1418,Nantes (NTE),Nantes Atlantique Airport,France,55,92
+3390,Qingdao (TAO),Liuting Airport,China,54,188
+3388,Nanjing (NKG),Nanjing Lukou Airport,China,54,165
+1055,Arrecife (ACE),Lanzarote Airport,Spain,54,116
+3205,Ho Chi Minh City (SGN),Tan Son Nhat International Airport,Vietnam,54,109
+2194,Muscat (MCT),Muscat International Airport,Oman,54,104
+1486,Thessaloniki (SKG),Thessaloniki Macedonia International Airport,Greece,54,87
+629,Luxemburg (LUX),Luxembourg-Findel International Airport,Luxembourg,54,70
+1051,Fuerteventura (FUE),Fuerteventura Airport,Spain,53,97
+1197,Larnaca (LCA),Larnaca International Airport,Cyprus,53,93
+3368,Tianjin (TSN),Tianjin Binhai International Airport,China,52,147
+4078,Novosibirsk (OVB),Tolmachevo Airport,Russia,52,87
+1739,Belgrade (BEG),Belgrade Nikola Tesla Airport,Serbia,52,86
+669,Krakow (KRK),Kraków John Paul II International Airport,Poland,52,57
+3728,Honolulu (HNL),Daniel K Inouye International Airport,United States,51,118
+517,Leeds (LBA),Leeds Bradford Airport,United Kingdom,51,80
+1561,Naples (NAP),Naples International Airport,Italy,51,79
+2578,Campinas (VCP),Viracopos International Airport,Brazil,51,57
+352,Hannover (HAJ),Hannover Airport,Germany,50,76
+1553,Rome (CIA),Ciampino–G. B. Pastine International Airport,Italy,50,50
+2890,San Juan (SJU),Luis Munoz Marin International Airport,Puerto Rico,49,102
+2560,Rio De Janeiro (GIG),Rio Galeão – Tom Jobim International Airport,Brazil,49,98
+521,Newcastle (NCL),Newcastle Airport,United Kingdom,49,84
+3566,Houston (HOU),William P Hobby Airport,United States,49,79
+1075,Marrakech (RAK),Menara Airport,Morocco,49,73
+636,Bergen (BGO),Bergen Airport Flesland,Norway,49,69
+1264,Bordeaux (BOD),Bordeaux-Mérignac Airport,France,49,67
+4167,Sanford (SFB),Orlando Sanford International Airport,United States,49,49
+1222,Gerona (GRO),Girona Airport,Spain,49,49
+3394,Guiyang (KWE),Longdongbao Airport,China,48,137
+2064,Dammam (DMM),King Fahd International Airport,Saudi Arabia,48,82
+3157,Bangkok (DMK),Don Mueang International Airport,Thailand,48,67
+491,Liverpool (LPL),Liverpool John Lennon Airport,United Kingdom,48,58
+3385,Fuzhou (FOC),Fuzhou Changle International Airport,China,47,133
+1509,Catania (CTA),Catania-Fontanarossa Airport,Italy,47,115
+3369,Taiyuan (TYN),Taiyuan Wusu Airport,China,47,110
+2851,Caracas (CCS),Simón Bolívar International Airport,Venezuela,47,90
+1472,Rhodos (RHO),Diagoras Airport,Greece,47,82
+3690,Nashville (BNA),Nashville International Airport,United States,47,82
+3488,Cincinnati (CVG),Cincinnati Northern Kentucky International Airport,United States,47,75
+668,Gdansk (GDN),Gdańsk Lech Wałęsa Airport,Poland,47,51
+355,Hahn (HHN),Frankfurt-Hahn Airport,Germany,47,47
+3199,Hanoi (HAN),Noi Bai International Airport,Vietnam,46,87
+1273,Toulouse (TLS),Toulouse-Blagnac Airport,France,46,78
+1760,Punta Cana (PUJ),Punta Cana International Airport,Dominican Republic,46,73
+3959,Vilnius (VNO),Vilnius International Airport,Lithuania,46,58
+2006,Auckland (AKL),Auckland International Airport,New Zealand,45,96
+2908,Alma-ata (ALA),Almaty Airport,Kazakhstan,45,67
+2177,Beirut (BEY),Beirut Rafic Hariri International Airport,Lebanon,45,67
+3373,Nanning (NNG),Nanning Wuxu Airport,China,44,114
+2531,Brasilia (BSB),Presidente Juscelino Kubistschek International Airport,Brazil,44,98
+1706,Izmir (ADB),Adnan Menderes International Airport,Turkey,44,66
+3458,Kansas City (MCI),Kansas City International Airport,United States,43,82
+2442,Buenos Aires (AEP),Jorge Newbery Airpark,Argentina,43,65
+273,Lagos (LOS),Murtala Muhammed International Airport,Nigeria,43,60
+4330,Tehran (IKA),Imam Khomeini International Airport,Iran,43,60
+1682,Ankara (ESB),Esenboğa International Airport,Turkey,43,52
+353,Bremen (BRE),Bremen Airport,Germany,43,50
+3940,Denpasar (DPS),Ngurah Rai (Bali) International Airport,Indonesia,42,100
+3942,Nagoya (NGO),Chubu Centrair International Airport,Japan,42,84
+3673,Austin (AUS),Austin Bergstrom International Airport,United States,42,83
+4108,Jinan (TNA),Yaoqiang Airport,China,41,135
+4030,Sanya (SYX),Sanya Phoenix International Airport,China,41,109
+3372,Guilin (KWL),Guilin Liangjiang International Airport,China,41,107
+3024,Colombo (CMB),Bandaranaike International Colombo Airport,Sri Lanka,41,101
+1804,Guadalajara (GDL),Don Miguel Hidalgo Y Costilla International Airport,Mexico,41,93
+1194,Sofia (SOF),Sofia Airport,Bulgaria,41,66
+1200,Dubrovnik (DBV),Dubrovnik Airport,Croatia,41,60
+2954,Minsk 2 (MSQ),Minsk National Airport,Belarus,41,54
+1501,Bari (BRI),Bari Karol Wojtyła Airport,Italy,41,50
+3144,Madras (MAA),Chennai International Airport,India,40,107
+3131,Bangalore (BLR),Kempegowda International Airport,India,40,97
+2057,Bahrain (BAH),Bahrain International Airport,Bahrain,40,84
+6341,Beijing (NAY),Beijing Nanyuan Airport,China,40,80
+2650,Santiago (SCL),Comodoro Arturo Merino Benítez International Airport,Chile,40,79
+3988,Buenos Aires (EZE),Ministro Pistarini International Airport,Argentina,40,75
+8076,Dubai (DWC),Al Maktoum International Airport,United Arab Emirates,40,48
+3861,New Orleans (MSY),Louis Armstrong New Orleans International Airport,United States,39,123
+3626,Raleigh-durham (RDU),Raleigh Durham International Airport,United States,39,83
+1953,Nassau (NAS),Lynden Pindling International Airport,Bahamas,39,67
+4331,Mashhad (MHD),Mashhad International Airport,Iran,39,65
+2922,Baku (GYD),Heydar Aliyev International Airport,Azerbaijan,39,64
+1512,Palermo (PMO),Falcone–Borsellino Airport,Italy,39,63
+608,Billund (BLL),Billund Airport,Denmark,39,47
+4120,Haikou (HAK),Haikou Meilan International Airport,China,38,108
+3351,Perth (PER),Perth International Airport,Australia,38,92
+3384,Nanchang (KHN),Nanchang Changbei International Airport,China,38,86
+3387,Ninbo (NGB),Ningbo Lishe International Airport,China,38,84
+3121,Macau (MFM),Macau International Airport,Macau,38,79
+1885,San Jose (SJO),Juan Santamaria International Airport,Costa Rica,38,76
+49,Edmonton (YEG),Edmonton International Airport,Canada,38,68
+1253,Sevilla (SVQ),Sevilla Airport,Spain,38,65
+1519,Cagliari (CAG),Cagliari Elmas Airport,Italy,38,43
+1539,Treviso (TSF),Treviso-Sant'Angelo Airport,Italy,38,38
+4198,Weeze (NRN),Weeze Airport,Germany,38,38
+3043,Kolkata (CCU),Netaji Subhash Chandra Bose International Airport,India,37,97
+6345,Hohhot (HET),Baita International Airport,China,37,87
+2305,Fukuoka (FUK),Fukuoka Airport,Japan,37,85
+2287,Sapporo (CTS),New Chitose Airport,Japan,37,81
+3570,Pittsburgh (PIT),Pittsburgh International Airport,United States,37,74
+2264,Kaohsiung (KHH),Kaohsiung International Airport,Taiwan,37,65
+2131,Teheran (THR),Mehrabad International Airport,Iran,37,62
+2223,Islamabad (ISB),Benazir Bhutto International Airport,Pakistan,37,58
+666,Stavanger (SVG),Stavanger Airport Sola,Norway,37,54
+1460,Kerkyra/corfu (CFU),Ioannis Kapodistrias International Airport,Greece,37,50
+1474,Chania (CHQ),Chania International Airport,Greece,37,44
+2372,Busan (PUS),Gimhae International Airport,South Korea,36,80
+2206,Karachi (KHI),Jinnah International Airport,Pakistan,36,62
+1206,Split (SPU),Split Airport,Croatia,36,49
+951,Luanda (LAD),Quatro de Fevereiro Airport,Angola,36,46
+6347,Shijiazhuang (SJW),Shijiazhuang Daguocun International Airport,China,35,82
+3389,Hefei (HFE),Hefei Luogang International Airport,China,35,77
+3585,Indianapolis (IND),Indianapolis International Airport,United States,35,69
+3621,San Antonio (SAT),San Antonio International Airport,United States,35,68
+1216,Bilbao (BIO),Bilbao Airport,Spain,35,65
+503,London (LCY),London City Airport,United Kingdom,35,62
+5,Port Moresby (POM),Port Moresby Jacksons International Airport,Papua New Guinea,35,52
+657,Rygge (RYG),"Moss Airport, Rygge",Norway,35,37
+3774,Anchorage (ANC),Ted Stevens Anchorage International Airport,United States,34,59
+3453,Oakland (OAK),Metropolitan Oakland International Airport,United States,34,54
+2910,Tselinograd (TSE),Astana International Airport,Kazakhstan,34,52
+2960,Krasnodar (KRR),Krasnodar Pashkovsky International Airport,Russia,34,46
+3378,Lanzhou (LHW),Lanzhou Zhongchuan Airport,China,33,84
+6392,Wenzhou (WNZ),Wenzhou Longwan International Airport,China,33,81
+3076,Dhaka (DAC),Hazrat Shahjalal International Airport,Bangladesh,33,74
+3793,Fort Myers (RSW),Southwest Florida International Airport,United States,33,63
+1529,Milan (LIN),Milano Linate Airport,Italy,33,60
+2370,Cheju (CJU),Jeju International Airport,South Korea,33,59
+2899,Philipsburg (SXM),Princess Juliana International Airport,Netherlands Antilles,33,58
+2537,Belo Horizonte (CNF),Tancredo Neves International Airport,Brazil,33,55
+3964,Yerevan (EVN),Zvartnots International Airport,Armenia,33,45
+1825,Monterrey (MTY),General Mariano Escobedo International Airport,Mexico,32,72
+3179,Phuket (HKT),Phuket International Airport,Thailand,32,71
+3759,Columbus (CMH),John Glenn Columbus International Airport,United States,32,63
+2384,Okinawa (OKA),Naha Airport,Japan,32,61
+3473,Memphis (MEM),Memphis International Airport,United States,32,58
+1892,San Salvador (SAL),Monseñor Óscar Arnulfo Romero International Airport,El Salvador,32,53
+1520,Olbia (OLB),Olbia Costa Smeralda Airport,Italy,32,52
+687,Gothenborg (GOT),Gothenburg-Landvetter Airport,Sweden,32,52
+347,Nuernberg (NUE),Nuremberg Airport,Germany,32,48
+16,Keflavik (KEF),Keflavik International Airport,Iceland,32,45
+3125,Kathmandu (KTM),Tribhuvan International Airport,Nepal,32,44
+1847,Tijuana (TIJ),General Abelardo L. Rodríguez International Airport,Mexico,32,42
+6505,Mesa (AZA),Phoenix-Mesa-Gateway Airport,United States,32,32
+1084,Dakar (DKR),Léopold Sédar Senghor International Airport,Senegal,31,67
+2207,Lahore (LHE),Alama Iqbal International Airport,Pakistan,31,56
+1909,Havana (HAV),José Martí International Airport,Cuba,31,45
+665,Trondheim (TRD),Trondheim Airport Værnes,Norway,31,44
+680,Wroclaw (WRO),Copernicus Wrocław Airport,Poland,31,33
+1517,Alghero (AHO),Alghero-Fertilia Airport,Italy,31,31
+699,Stockholm (NYO),Stockholm Skavsta Airport,Sweden,31,31
+3617,St. Petersburg (PIE),St Petersburg Clearwater International Airport,United States,31,31
+3717,Milwaukee (MKE),General Mitchell International Airport,United States,30,65
+6355,Zhuhai (ZUH),Zhuhai Jinwan Airport,China,30,60
+3322,Cairns (CNS),Cairns International Airport,Australia,30,56
+248,Accra (ACC),Kotoka International Airport,Ghana,30,54
+3269,Kota Kinabalu (BKI),Kota Kinabalu International Airport,Malaysia,30,52
+2979,Dushanbe (DYU),Dushanbe Airport,Tajikistan,30,52
+4091,Funchal (FNC),Madeira Airport,Portugal,30,52
+4374,Krasnoyarsk (KJA),Yemelyanovo Airport,Russia,30,45
+1399,Lille (LIL),Lille-Lesquin Airport,France,30,40
+499,Jersey (JER),Jersey Airport,Jersey,30,38
+664,Sandefjord (TRF),"Sandefjord Airport, Torp",Norway,30,37
+596,Cork (ORK),Cork Airport,Ireland,30,34
+4085,Yinchuan (INC),Yinchuan Airport,China,29,65
+4380,Changchun (CGQ),Longjia Airport,China,29,64
+3748,San Jose (SJC),Norman Y. Mineta San Jose International Airport,United States,29,60
+2621,Salvador (SSA),Deputado Luiz Eduardo Magalhães International Airport,Brazil,29,58
+4206,Cebu (CEB),Mactan Cebu International Airport,Philippines,29,49
+1526,Torino (TRN),Turin Airport,Italy,29,44
+3156,Male (MLE),Malé International Airport,Maldives,29,44
+532,Aberdeen (ABZ),Aberdeen Dyce Airport,United Kingdom,29,41
+465,Belfast (BFS),Belfast International Airport,United Kingdom,29,36
+591,Rotterdam (RTM),Rotterdam The Hague Airport,Netherlands,29,33
+4033,Lijiang (LJG),Lijiang Airport,China,28,65
+1715,Dalaman (DLM),Dalaman International Airport,Turkey,28,57
+3817,Sacramento (SMF),Sacramento International Airport,United States,28,55
+3239,Yangon (RGN),Yangon International Airport,Burma,28,49
+1458,Kos (KGS),Kos Airport,Greece,28,43
+73,Halifax (YHZ),Halifax / Stanfield International Airport,Canada,28,43
+2937,Irkutsk (IKT),Irkutsk Airport,Russia,28,41
+348,Leipzig (LEJ),Leipzig/Halle Airport,Germany,28,40
+2074,Madinah (MED),Prince Mohammad Bin Abdulaziz Airport,Saudi Arabia,28,39
+4075,Papeete (PPT),Faa'a International Airport,French Polynesia,28,38
+415,Tallinn-ulemiste International (TLL),Lennart Meri Tallinn Airport,Estonia,28,38
+373,Dortmund (DTM),Dortmund Airport,Germany,28,33
+1515,Trapani (TPS),Vincenzo Florio Airport Trapani-Birgi,Italy,28,28
+1762,Santo Domingo (SDQ),Las Américas International Airport,Dominican Republic,27,45
+1208,Zagreb (ZAG),Zagreb Airport,Croatia,27,42
+2599,Porto Alegre (POA),Salgado Filho Airport,Brazil,27,42
+671,Katowice (KTW),Katowice International Airport,Poland,27,28
+3240,Ujung Pandang (UPG),Hasanuddin International Airport,Indonesia,26,56
+1563,Florence (FLR),Peretola Airport,Italy,26,53
+3341,Adelaide (ADL),Adelaide International Airport,Australia,26,51
+3825,Windsor Locks (BDL),Bradley International Airport,United States,26,51
+3931,Chiang Mai (CNX),Chiang Mai International Airport,Thailand,26,48
+2618,Sao Paulo (CGH),Congonhas Airport,Brazil,26,47
+3712,Jacksonville (JAX),Jacksonville International Airport,United States,26,46
+100,Ottawa (YOW),Ottawa Macdonald-Cartier International Airport,Canada,26,45
+1780,Montego Bay (MBJ),Sangster International Airport,Jamaica,26,45
+1130,Hurghada (HRG),Hurghada International Airport,Egypt,26,40
+2157,Shiraz (SYZ),Shiraz Shahid Dastghaib International Airport,Iran,26,39
+1435,Strasbourg (SXB),Strasbourg Airport,France,26,34
+603,Shannon (SNN),Shannon Airport,Ireland,26,29
+8414,Warsaw (WMI),Modlin Airport,Poland,26,26
+3928,Surabaya (SUB),Juanda International Airport,Indonesia,25,65
+1157,Tripoli (TIP),Tripoli International Airport,Libya,25,48
+7447,Enfidha (NBE),Enfidha - Hammamet International Airport,Tunisia,25,45
+2895,Oranjestad (AUA),Queen Beatrix International Airport,Aruba,25,44
+1198,Paphos (PFO),Paphos International Airport,Cyprus,25,42
+893,Plaisance (MRU),Sir Seewoosagur Ramgoolam International Airport,Mauritius,25,41
+1324,Ajaccio (AJA),Ajaccio-Napoléon Bonaparte Airport,France,25,39
+1735,Chisinau (KIV),Chişinău International Airport,Moldova,25,34
+260,Abuja (ABV),Nnamdi Azikiwe International Airport,Nigeria,25,30
+1960,Nandi (NAN),Nadi International Airport,Fiji,24,43
+3502,Dallas (DAL),Dallas Love Field,United States,24,39
+293,Djerba (DJE),Djerba Zarzis International Airport,Tunisia,24,37
+3973,Tbilisi (TBS),Tbilisi International Airport,Georgia,24,34
+1209,Zadar (ZAD),Zadar Airport,Croatia,24,26
+3392,Yantai (YNT),Yantai Laishan Airport,China,23,56
+3722,West Palm Beach (PBI),Palm Beach International Airport,United States,23,44
+797,Cape Town (CPT),Cape Town International Airport,South Africa,23,44
+2545,Curitiba (CWB),Afonso Pena Airport,Brazil,23,43
+4019,Albuquerque (ABQ),Albuquerque International Sunport,United States,23,42
+160,Winnipeg (YWG),Winnipeg / James Armstrong Richardson International Airport,Canada,23,41
+2688,Quito (UIO),Mariscal Sucre International Airport,Ecuador,23,39
+1550,Villafranca (VRN),Verona Villafranca Airport,Italy,23,39
+2923,Yakutsk (YKS),Yakutsk Airport,Russia,23,38
+2927,Khabarovsk (KHV),Khabarovsk-Novy Airport,Russia,23,38
+1321,Bastia (BIA),Bastia-Poretta Airport,France,23,36
+4302,Shantou (SWA),Jieyang Chaoshan International Airport,China,23,35
+3515,Myrtle Beach (MYR),Myrtle Beach International Airport,United States,23,34
+1231,Menorca (MAH),Menorca Airport,Spain,23,34
+231,Oran (ORN),Es Senia Airport,Algeria,23,34
+495,Southampton (SOU),Southampton Airport,United Kingdom,23,33
+2268,Taichung (RMQ),Taichung Ching Chuang Kang Airport,Taiwan,23,29
+1737,Skopje (SKP),Skopje Alexander the Great Airport,Macedonia,23,24
+3136,Kochi (COK),Cochin International Airport,India,22,59
+1840,San Jose Del Cabo (SJD),Los Cabos International Airport,Mexico,22,51
+2912,Bishkek (FRU),Manas International Airport,Kyrgyzstan,22,45
+2334,Osaka (ITM),Osaka International Airport,Japan,22,42
+4014,Louisville (SDF),Louisville International Standiford Field,United States,22,41
+1175,Khartoum (KRT),Khartoum International Airport,Sudan,22,41
+3980,Sanaa (SAH),Sana'a International Airport,Yemen,22,37
+1243,Santiago (SCQ),Santiago de Compostela Airport,Spain,22,36
+2874,Antigua (ANU),V.C. Bird International Airport,Antigua and Barbuda,22,35
+1177,Dar Es Salaam (DAR),Julius Nyerere International Airport,Tanzania,22,35
+1569,Ljubljana (LJU),Ljubljana Jože Pučnik Airport,Slovenia,22,33
+3599,Bethel (BET),Bethel Airport,United States,22,29
+2964,Rostov (ROV),Platov International Airport,Russia,22,28
+897,Douala (DLA),Douala International Airport,Cameroon,21,51
+253,Abidjan (ABJ),Port Bouet Airport,Cote d'Ivoire,21,50
+1836,Puerto Vallarta (PVR),Licenciado Gustavo Díaz Ordaz International Airport,Mexico,21,47
+3867,Santa Ana (SNA),John Wayne Airport-Orange County Airport,United States,21,42
+3410,Alexandria (HBE),Borg El Arab International Airport,Egypt,21,42
+3456,Kahului (OGG),Kahului Airport,United States,21,42
+2902,Port-of-spain (POS),Piarco International Airport,Trinidad and Tobago,21,35
+2042,Wellington (WLG),Wellington International Airport,New Zealand,21,32
+4315,Bodrum (BJV),Milas Bodrum International Airport,Turkey,21,31
+2990,Kazan (KZN),Kazan International Airport,Russia,21,28
+918,Antananarivo (TNR),Ivato Airport,Madagascar,21,27
+1508,Lamezia (SUF),Lamezia Terme Airport,Italy,21,25
+4074,Honiara (HIR),Honiara International Airport,Solomon Islands,21,25
+3986,Memmingen (FMM),Memmingen Allgau Airport,Germany,21,23
+537,Prestwick (PIK),Glasgow Prestwick Airport,United Kingdom,21,21
+3999,Darwin (DRW),Darwin International Airport,Australia,20,46
+3308,Penang (PEN),Penang International Airport,Malaysia,20,42
+3035,Siem-reap (REP),Siem Reap International Airport,Cambodia,20,42
+3863,Oklahoma City (OKC),Will Rogers World Airport,United States,20,40
+3811,Birmingham (BHM),Birmingham-Shuttlesworth International Airport,United States,20,36
+3820,Buffalo (BUF),Buffalo Niagara International Airport,United States,20,36
+1187,Entebbe (EBB),Entebbe International Airport,Uganda,20,34
+2009,Christchurch (CHC),Christchurch International Airport,New Zealand,20,34
+3806,Charleston (CHS),Charleston Air Force Base-International Airport,United States,20,34
+3196,Danang (DAD),Da Nang International Airport,Vietnam,20,33
+488,Cardiff (CWL),Cardiff International Airport,United Kingdom,20,32
+1754,Providenciales (PLS),Providenciales Airport,Turks and Caicos Islands,20,31
+3989,Erbil (EBL),Erbil International Airport,Iraq,20,30
+4034,Greenville (GSP),Greenville Spartanburg International Airport,United States,20,29
+1957,Belize City (BZE),Philip S. W. Goldson International Airport,Belize,20,28
+3685,Grand Rapids (GRR),Gerald R. Ford International Airport,United States,20,28
+1064,Agadir (AGA),Al Massira Airport,Morocco,20,28
+1997,Port-vila (VLI),Bauerfield International Airport,Vanuatu,20,28
+2993,Samara (KUF),Kurumoch International Airport,Russia,20,27
+663,Tromso (TOS),"Tromsø Airport,",Norway,20,26
+1359,Montpellier (MPL),Montpellier-Méditerranée Airport,France,20,24
+3266,Miri (MYY),Miri Airport,Malaysia,20,24
+2944,Kiev (IEV),Kiev Zhuliany International Airport,Ukraine,20,22
+691,Gothenborg (GSE),Gothenburg City Airport,Sweden,20,21
+6366,Xining (XNN),Xining Caojiabu Airport,China,19,49
+6390,Wuxi (WUX),Sunan Shuofang International Airport,China,19,47
+2275,Taipei (TSA),Taipei Songshan Airport,Taiwan,19,40
+3608,Richmond (RIC),Richmond International Airport,United States,19,38
+1767,Guatemala City (GUA),La Aurora Airport,Guatemala,19,37
+2559,Fortaleza (FOR),Pinto Martins International Airport,Brazil,19,36
+2673,Guayaquil (GYE),José Joaquín de Olmedo International Airport,Ecuador,19,35
+2246,Agana (GUM),Antonio B. Won Pat International Airport,Guam,19,35
+1612,Salzburg (SZG),Salzburg Airport,Austria,19,34
+3454,Omaha (OMA),Eppley Airfield,United States,19,34
+6147,Khudzhand (LBD),Khudzhand Airport,Tajikistan,19,33
+2897,Willemstad (CUR),Hato International Airport,Netherlands Antilles,19,31
+3864,Albany (ALB),Albany International Airport,United States,19,31
+1779,Kingston (KIN),Norman Manley International Airport,Jamaica,19,30
+3832,Fairbanks (FAI),Fairbanks International Airport,United States,19,27
+6434,Dongsheng (DSN),Ordos Ejin Horo Airport,China,19,25
+552,Exeter (EXT),Exeter International Airport,United Kingdom,19,25
+2992,Ufa (UFA),Ufa International Airport,Russia,19,23
+1506,Brindisi (BDS),Brindisi – Salento Airport,Italy,19,22
+674,Poznan (POZ),Poznań-Ławica Airport,Poland,19,21
+3956,Kaunas (KUN),Kaunas International Airport,Lithuania,19,19
+6386,Quanzhou (JJN),Quanzhou Jinjiang International Airport,China,18,44
+245,Cotonou (COO),Cadjehoun Airport,Benin,18,41
+4057,Sharm El Sheikh (SSH),Sharm El Sheikh International Airport,Egypt,18,38
+4109,Changzhou (CZX),Changzhou Benniu Airport,China,18,37
+1190,Tirana (TIA),Tirana International Airport Mother Teresa,Albania,18,36
+2610,Recife (REC),Guararapes - Gilberto Freyre International Airport,Brazil,18,36
+2526,Belem (BEL),Val de Cans/Júlio Cezar Ribeiro International Airport,Brazil,18,36
+2994,Ahmedabad (AMD),Sardar Vallabhbhai Patel International Airport,India,18,35
+2883,St. Thomas (STT),Cyril E. King Airport,Virgin Islands,18,34
+907,Lusaka (LUN),Kenneth Kaunda International Airport Lusaka,Zambia,18,34
+2548,Cuiaba (CGB),Marechal Rondon Airport,Brazil,18,33
+2551,Manaus (MAO),Eduardo Gomes International Airport,Brazil,18,32
+3137,Calicut (CCJ),Calicut International Airport,India,18,31
+2715,Cali (CLO),Alfonso Bonilla Aragon International Airport,Colombia,18,30
+196,Yellowknife (YZF),Yellowknife Airport,Canada,18,30
+3622,Rochester (ROC),Greater Rochester International Airport,United States,18,30
+2612,Rio De Janeiro (SDU),Santos Dumont Airport,Brazil,18,30
+6430,Yuncheng (YCU),Yuncheng Guangong Airport,China,18,29
+111,Quebec (YQB),Quebec Jean Lesage International Airport,Canada,18,28
+3855,Tulsa (TUL),Tulsa International Airport,United States,18,27
+2745,Rio Negro (MDE),Jose Maria Córdova International Airport,Colombia,18,26
+6387,Huangshan (TXN),Tunxi International Airport,China,18,26
+1926,Georgetown (GCM),Owen Roberts International Airport,Cayman Islands,18,25
+3977,Aden (ADE),Aden International Airport,Yemen,18,23
+338,Dresden (DRS),Dresden Airport,Germany,18,22
+4111,Tyumen (TJM),Roshchino International Airport,Russia,18,22
+467,Belfast (BHD),George Best Belfast City Airport,United Kingdom,18,21
+1652,Cluj-napoca (CLJ),Cluj-Napoca International Airport,Romania,18,21
+4149,Xuzhou (XUZ),Xuzhou Guanyin Airport,China,18,20
+4166,Karlsruhe/Baden-Baden (FKB),Karlsruhe Baden-Baden Airport,Germany,18,20
+1745,Bratislava (BTS),M. R. Štefánik Airport,Slovakia,18,20
+7056,Punta Gorda (PGD),Charlotte County Airport,United States,18,18
+3153,Trivandrum (TRV),Trivandrum International Airport,India,17,42
+3611,Norfolk (ORF),Norfolk International Airport,United States,17,36
+1057,Tenerife (TFN),Tenerife Norte Airport,Spain,17,32
+3676,Knoxville (TYS),McGhee Tyson Airport,United States,17,31
+2219,Peshawar (PEW),Peshawar International Airport,Pakistan,17,30
+6346,Baotou (BAV),Baotou Airport,China,17,29
+3729,Des Moines (DSM),Des Moines International Airport,United States,17,29
+3660,Little Rock (LIT),Bill & Hillary Clinton National Airport/Adams Field,United States,17,29
+3641,Providence (PVD),Theodore Francis Green State Airport,United States,17,27
+3903,Batam (BTH),Hang Nadim International Airport,Indonesia,17,27
+2965,Sochi (AER),Sochi International Airport,Russia,17,26
+3839,Palm Springs (PSP),Palm Springs International Airport,United States,17,26
+3120,Vientiane (VTE),Wattay International Airport,Laos,17,25
+2875,Bridgetown (BGI),Sir Grantley Adams International Airport,Barbados,17,23
+1633,Ponta Delgada (PDL),João Paulo II Airport,Portugal,17,23
+1742,Pristina (PRN),Priština International Airport,Serbia,17,21
+4367,Aktau (SCO),Aktau Airport,Kazakhstan,17,21
+1528,Genoa (GOA),Genoa Cristoforo Colombo Airport,Italy,17,20
+1227,Murcia (MJV),San Javier Airport,Spain,17,20
+494,Bournemouth (BOH),Bournemouth Airport,United Kingdom,17,19
+1251,Santander (SDR),Santander Airport,Spain,17,19
+1165,Kigali (KGL),Kigali International Airport,Rwanda,16,40
+3627,Dayton (DAY),James M Cox Dayton International Airport,United States,16,32
+3636,Tucson (TUS),Tucson International Airport,United States,16,31
+1044,Bamako (BKO),Modibo Keita International Airport,Mali,16,28
+1020,Kinshasa (FIH),Ndjili International Airport,Congo (Kinshasa),16,27
+3745,Syracuse (SYR),Syracuse Hancock International Airport,United States,16,26
+2762,La Paz (LPB),El Alto International Airport,Bolivia,16,26
+3615,Nome (OME),Nome Airport,United States,16,25
+970,Libreville (LBV),Libreville Leon M'ba International Airport,Gabon,16,24
+2962,Mineralnye Vody (MRV),Mineralnyye Vody Airport,Russia,16,22
+6400,Mianyang (MIG),Mianyang Airport,China,16,22
+3495,Boise (BOI),Boise Air Terminal/Gowen Field,United States,16,21
+1236,Reus (REU),Reus Air Base,Spain,16,19
+1066,Fes (FEZ),Saïss Airport,Morocco,16,18
+169,Sioux Lookout (YXL),Sioux Lookout Airport,Canada,16,18
+2945,Lvov (LWO),Lviv International Airport,Ukraine,16,17
+246,Ouagadougou (OUA),Ouagadougou Airport,Burkina Faso,15,33
+4097,Lhasa (LXA),Lhasa Gonggar Airport,China,15,30
+3034,Phnom-penh (PNH),Phnom Penh International Airport,Cambodia,15,29
+2050,Kabul (KBL),Hamid Karzai International Airport,Afghanistan,15,28
+738,Stockholm (BMA),Stockholm-Bromma Airport,Sweden,15,27
+2934,Vladivostok (VVO),Vladivostok International Airport,Russia,15,26
+1881,Liberia (LIR),Daniel Oduber Quiros International Airport,Costa Rica,15,24
+1772,San Pedro Sula (SAP),Ramón Villeda Morales International Airport,Honduras,15,23
+3589,White Plains (HPN),Westchester County Airport,United States,15,23
+1226,Jerez (XRY),Jerez Airport,Spain,15,22
+3380,Ulan Bator (ULN),Chinggis Khaan International Airport,Mongolia,15,21
+6351,Beihai (BHY),Beihai Airport,China,15,20
+1102,Amilcar Cabral (SID),Amílcar Cabral International Airport,Cape Verde,15,20
+1213,Almeria (LEI),Almería International Airport,Spain,15,18
+635,Bodo (BOO),Bodø Airport,Norway,15,18
+4274,Nizhniy Novgorod (GOJ),Nizhny Novgorod Strigino International Airport,Russia,15,18
+5674,"Praia, Santiago Island (RAI)",Praia International Airport,Cape Verde,15,17
+979,Maputo (MPM),Maputo Airport,Mozambique,15,17
+2958,Omsk (OMS),Omsk Central Airport,Russia,15,17
+600,Connaught (NOC),Ireland West Knock Airport,Ireland,15,15
+3919,Balikpapan (BPN),Sultan Aji Muhamad Sulaiman Airport,Indonesia,14,36
+2347,Sendai (SDJ),Sendai Airport,Japan,14,31
+3263,Kuching (KCH),Kuching International Airport,Malaysia,14,26
+4008,Greensboro (GSO),Piedmont Triad International Airport,United States,14,25
+6361,Yichang (YIH),Yichang Sanxia Airport,China,14,24
+4356,Bentonville (XNA),Northwest Arkansas Regional Airport,United States,14,24
+3734,Ontario (ONT),Ontario International Airport,United States,14,24
+2968,Chelyabinsk (CEK),Chelyabinsk Balandino Airport,Russia,14,20
+298,Lome (LFW),Lomé-Tokoin Airport,Togo,14,20
+2850,Porlamar (PMV),Del Caribe Santiago Mariño International Airport,Venezuela,14,20
+3492,Juneau (JNU),Juneau International Airport,United States,14,20
+2121,Esfahan (IFN),Esfahan Shahid Beheshti International Airport,Iran,14,20
+6385,Linyi (LYI),Shubuling Airport,China,14,18
+498,Guernsey (GCI),Guernsey Airport,Guernsey,14,18
+6394,Yiwu (YIW),Yiwu Airport,China,14,18
+1761,Puerto Plata (POP),Gregorio Luperon International Airport,Dominican Republic,14,16
+1203,Pula (PUY),Pula Airport,Croatia,14,15
+508,Southend (SEN),Southend Airport,United Kingdom,14,14
+3447,Trenton (TTN),Trenton Mercer Airport,United States,14,14
+2378,Seoul (GMP),Gimpo International Airport,South Korea,13,39
+2913,Osh (OSS),Osh Airport,Kyrgyzstan,13,31
+3898,Yogyakarta (JOG),Adi Sutjipto International Airport,Indonesia,13,29
+3321,Coolangatta (OOL),Gold Coast Airport,Australia,13,28
+3807,Reno (RNO),Reno Tahoe International Airport,United States,13,27
+1807,Hermosillo (HMO),General Ignacio P. Garcia International Airport,Mexico,13,25
+883,Brazzaville (BZV),Maya-Maya Airport,Congo (Brazzaville),13,25
+3559,El Paso (ELP),El Paso International Airport,United States,13,24
+2104,Ahwaz (AWZ),Ahwaz Airport,Iran,13,24
+3272,Bandar Seri Begawan (BWN),Brunei International Airport,Brunei,13,23
+3613,Savannah (SAV),Savannah Hilton Head International Airport,United States,13,23
+3808,Ketchikan (KTN),Ketchikan International Airport,United States,13,22
+189,St. John's (YYT),St. John's International Airport,Canada,13,22
+799,Durban (DUR),King Shaka International Airport,South Africa,13,21
+4017,Lexington KY (LEX),Blue Grass Airport,United States,13,20
+4011,Manchester NH (MHT),Manchester-Boston Regional Airport,United States,13,20
+628,Aalborg (AAL),Aalborg Airport,Denmark,13,20
+6357,Zhanjiang (ZHA),Zhanjiang Airport,China,13,19
+916,St.-denis (RUN),Roland Garros Airport,Reunion,13,19
+8876,Yangzhou (YTY),Yangzhou Taizhou Airport,China,13,18
+1646,Sarajevo (SJJ),Sarajevo International Airport,Bosnia and Herzegovina,13,16
+708,Malmoe (MMX),Malmö Sturup Airport,Sweden,13,16
+6383,Lianyungang (LYG),Lianyungang Airport,China,13,16
+9846,Zunyi (ZYI),Zunyi Xinzhou Airport,China,13,15
+1280,Biarritz-bayonne (BIQ),Biarritz-Anglet-Bayonne Airport,France,13,14
+144,Toronto (YTZ),Billy Bishop Toronto City Centre Airport,Canada,13,14
+6356,Liuzhou (LZH),Liuzhou Bailian Airport,China,13,14
+4130,Baghdad (BGW),Baghdad International Airport,Iraq,13,14
+3017,Pune (PNQ),Pune Airport,India,12,33
+6173,Guwahati (GAU),Lokpriya Gopinath Bordoloi International Airport,India,12,31
+2881,Pointe-a-pitre (PTP),Pointe-à-Pitre Le Raizet,Guadeloupe,12,29
+3007,Goa (GOI),Dabolim Airport,India,12,29
+3408,Kuala Lumpur (SZB),Sultan Abdul Aziz Shah International Airport,Malaysia,12,29
+1154,Benghazi (BEN),Benina International Airport,Libya,12,25
+1897,Port-au-prince (PAP),Toussaint Louverture International Airport,Haiti,12,24
+2771,Santa Cruz (VVI),Viru Viru International Airport,Bolivia,12,24
+4119,Djibouti (JIB),Djibouti-Ambouli Airport,Djibouti,12,23
+2816,Montevideo (MVD),Carrasco International /General C L Berisso Airport,Uruguay,12,23
+3693,Kotzebue (OTZ),Ralph Wien Memorial Airport,United States,12,22
+6353,Dayong (DYG),Dayong Airport,China,12,21
+2555,Florianopolis (FLN),Hercílio Luz International Airport,Brazil,12,21
+3542,Harrisburg (MDT),Harrisburg International Airport,United States,12,20
+2613,Ribeirao Preto (RAO),Leite Lopes Airport,Brazil,12,19
+1080,Tanger (TNG),Ibn Batouta Airport,Morocco,12,19
+2134,Bandar Abbas (BND),Bandar Abbas International Airport,Iran,12,19
+4105,Windhoek (WDH),Hosea Kutako International Airport,Namibia,12,19
+5673,El Aroui (NDR),Nador International Airport,Morocco,12,18
+2947,Odessa (ODS),Odessa International Airport,Ukraine,12,18
+3644,Burbank (BUR),Bob Hope Airport,United States,12,18
+3582,Long Beach (LGB),Long Beach /Daugherty Field/ Airport,United States,12,18
+3303,Johor Bahru (JHB),Senai International Airport,Malaysia,12,18
+2307,Kagoshima (KOJ),Kagoshima Airport,Japan,12,18
+6393,Yancheng (YNZ),Yancheng Airport,China,12,17
+1488,Zakynthos (ZTH),"Zakynthos International Airport ""Dionysios Solomos""",Greece,12,16
+221,Constantine (CZL),Mohamed Boudiaf International Airport,Algeria,12,16
+1741,Podgorica (TGD),Podgorica Airport,Montenegro,12,16
+2933,Yuzhno-sakhalinsk (UUS),Yuzhno-Sakhalinsk Airport,Russia,12,16
+2940,Donetsk (DOK),Donetsk International Airport,Ukraine,12,15
+2974,Surgut (SGC),Surgut Airport,Russia,12,14
+2528,Belo Horizonte (PLU),Pampulha - Carlos Drummond de Andrade Airport,Brazil,12,13
+382,Friedrichshafen (FDH),Friedrichshafen Airport,Germany,12,13
+1663,Timisoara (TSR),Timişoara Traian Vuia Airport,Romania,12,13
+7898,Huai An (HIA),Lianshui Airport,China,12,12
+4021,Billings (BIL),Billings Logan International Airport,United States,12,12
+1961,Nausori (SUV),Nausori International Airport,Fiji,12,12
+1676,Bern (BRN),Bern Belp Airport,Switzerland,12,12
+1005,Harare (HRE),Robert Gabriel Mugabe International Airport,Zimbabwe,11,26
+132,Rankin Inlet (YRT),Rankin Inlet Airport,Canada,11,25
+2878,Fort-de-france (FDF),Martinique Aimé Césaire International Airport,Martinique,11,23
+1059,Freetown (FNA),Lungi International Airport,Sierra Leone,11,22
+202,Sept-iles (YZV),Sept-Îles Airport,Canada,11,22
+4112,Akron (CAK),Akron Canton Regional Airport,United States,11,22
+2562,Goiania (GYN),Santa Genoveva Airport,Brazil,11,21
+3564,Pensacola (PNS),Pensacola Regional Airport,United States,11,21
+3602,Lihue (LIH),Lihue Airport,United States,11,21
+3250,Manado (MDC),Sam Ratulangi Airport,Indonesia,11,21
+1322,Calvi (CLY),Calvi-Sainte-Catherine Airport,France,11,20
+3687,Fresno (FAT),Fresno Yosemite International Airport,United States,11,20
+3457,Wichita (ICT),Wichita Eisenhower National Airport,United States,11,20
+3514,Kona (KOA),Ellison Onizuka Kona International At Keahole Airport,United States,11,20
+1609,Graz (GRZ),Graz Airport,Austria,11,19
+2894,Hewandorra (UVF),Hewanorra International Airport,Saint Lucia,11,19
+1776,Tegucigalpa (TGU),Toncontín International Airport,Honduras,11,18
+1403,Brest (BES),Brest Bretagne Airport,France,11,17
+4043,Cedar Rapids (CID),The Eastern Iowa Airport,United States,11,17
+3459,Madison (MSN),Dane County Regional Truax Field,United States,11,17
+2313,Nagasaki (NGS),Nagasaki Airport,Japan,11,17
+6343,Changzhi (CIH),Changzhi Airport,China,11,16
+87,Kelowna (YLW),Kelowna International Airport,Canada,11,15
+188,Goose Bay (YYR),Goose Bay Airport,Canada,11,15
+2976,Ashkhabad (ASB),Ashgabat International Airport,Turkmenistan,11,15
+2059,Abha (AHB),Abha Regional Airport,Saudi Arabia,11,15
+4352,Norilsk (NSK),Norilsk-Alykel Airport,Russia,11,15
+2443,Cordoba (COR),Ingeniero Ambrosio Taravella Airport,Argentina,11,13
+3819,Colorado Springs (COS),City of Colorado Springs Municipal Airport,United States,11,13
+6399,Luzhou (LZO),Luzhou Airport,China,11,13
+1191,Bourgas (BOJ),Burgas Airport,Bulgaria,11,12
+341,Munster (FMO),Münster Osnabrück Airport,Germany,11,11
+1545,Ronchi De Legionari (TRS),Trieste–Friuli Venezia Giulia Airport,Italy,11,11
+533,Inverness (INV),Inverness Airport,United Kingdom,11,11
+529,Kirkwall (KOI),Kirkwall Airport,United Kingdom,11,11
+675,Rzeszow (RZE),Rzeszów-Jasionka Airport,Poland,11,11
+1147,Nairobi (WIL),Nairobi Wilson Airport,Kenya,10,19
+2699,Asuncion (ASU),Silvio Pettirossi International Airport,Paraguay,10,18
+55,Iqaluit (YFB),Iqaluit Airport,Canada,10,18
+3177,Ko Samui (USM),Samui Airport,Thailand,10,18
+2538,Campo Grande (CGR),Campo Grande Airport,Brazil,10,17
+1685,Adana (ADA),Adana Airport,Turkey,10,17
+3561,Columbia (CAE),Columbia Metropolitan Airport,United States,10,17
+3857,Islip (ISP),Long Island Mac Arthur Airport,United States,10,17
+1214,Aviles (OVD),Asturias Airport,Spain,10,17
+4364,Novy Urengoy (NUX),Novy Urengoy Airport,Russia,10,16
+161,Wabush (YWK),Wabush Airport,Canada,10,16
+3069,Chittagong (CGP),Shah Amanat International Airport,Bangladesh,10,16
+1797,Chihuahua (CUU),General Roberto Fierro Villalobos International Airport,Mexico,10,16
+4041,Fort Wayne (FWA),Fort Wayne International Airport,United States,10,16
+3330,Townsville (TSV),Townsville Airport,Australia,10,16
+2597,Natal (NAT),Governador Aluízio Alves International Airport,Brazil,10,16
+8401,Praya (LOP),Lombok International Airport,Indonesia,10,16
+4381,Niigata (KIJ),Niigata Airport,Japan,10,16
+2952,Kaliningrad (KGD),Khrabrovo Airport,Russia,10,15
+1948,Freeport (FPO),Grand Bahama International Airport,Bahamas,10,15
+1479,Thira (JTR),Santorini Airport,Greece,10,15
+1774,Roatan (RTB),Juan Manuel Galvez International Airport,Honduras,10,15
+3467,Spokane (GEG),Spokane International Airport,United States,10,15
+4072,Moline (MLI),Quad City International Airport,United States,10,15
+4046,Peoria (PIA),General Wayne A. Downing Peoria International Airport,United States,10,15
+2162,Tabriz (TBZ),Tabriz International Airport,Iran,10,15
+286,Monastir (MIR),Monastir Habib Bourguiba International Airport,Tunisia,10,15
+6342,Chifeng (CIF),Chifeng Airport,China,10,15
+1815,Del Bajio (BJX),Del Bajío International Airport,Mexico,10,14
+4292,Fargo (FAR),Hector International Airport,United States,10,14
+6379,Ganzhou (KOW),Ganzhou Airport,China,10,13
+1850,Toluca (TLC),Licenciado Adolfo Lopez Mateos International Airport,Mexico,10,13
+3711,Burlington (BTV),Burlington International Airport,United States,10,13
+630,Alesund (AES),Ålesund Airport,Norway,10,13
+458,Tampere (TMP),Tampere-Pirkkala Airport,Finland,10,12
+645,Haugesund (HAU),Haugesund Airport,Norway,10,12
+6954,Manzhouli (NZH),Manzhouli Xijiao Airport,China,10,11
+1270,Limoges (LIG),Limoges Airport,France,10,11
+520,Isle Of Man (IOM),Isle of Man Airport,Isle of Man,10,11
+2938,Ulan-ude (UUD),Ulan-Ude Airport (Mukhino),Russia,10,11
+5908,Santo (SON),Santo Pekoa International Airport,Vanuatu,10,11
+154,Quujjuaq (YVP),Kuujjuaq Airport,Canada,10,10
+2244,Saipan (SPN),Saipan International Airport,Northern Mariana Islands,10,10
+4309,Ancona (AOI),Ancona Falconara Airport,Italy,10,10
+1869,Panama (PAC),Marcos A. Gelabert International Airport,Panama,10,10
+2967,Volgograd (VOG),Volgograd International Airport,Russia,10,10
+1352,Carcassonne (CCF),Carcassonne Airport,France,10,10
+582,Maastricht (MST),Maastricht Aachen Airport,Netherlands,10,10
+3381,Jinghonggasa (JHG),Xishuangbanna Gasa Airport,China,9,24
+3896,Bandung (BDO),Husein Sastranegara International Airport,Indonesia,9,21
+1180,Kilimanjaro (JRO),Kilimanjaro International Airport,Tanzania,9,20
+3105,Lucknow (LKO),Chaudhary Charan Singh International Airport,India,9,18
+4113,Huntsville (HSV),Huntsville International Carl T Jones Field,United States,9,18
+3580,Jackson (JAN),Jackson-Medgar Wiley Evers International Airport,United States,9,18
+886,Pointe-noire (PNR),Pointe Noire Airport,Congo (Brazzaville),9,18
+3366,Hailar (HLD),Dongshan Airport,China,9,18
+3098,Jaipur (JAI),Jaipur International Airport,India,9,17
+3901,Semarang (SRG),Achmad Yani Airport,Indonesia,9,17
+2322,Kanazawa (KMQ),Komatsu Airport,Japan,9,17
+2326,Hiroshima (HIJ),Hiroshima Airport,Japan,9,17
+3244,Jayapura (DJJ),Sentani International Airport,Indonesia,9,17
+1800,Cozumel (CZM),Cozumel International Airport,Mexico,9,16
+1854,Vera Cruz (VER),General Heriberto Jara International Airport,Mexico,9,16
+120,Regina (YQR),Regina International Airport,Canada,9,16
+2638,Vitoria (VIX),Eurico de Aguiar Salles Airport,Brazil,9,16
+2633,Uberlandia (UDI),Ten. Cel. Aviador César Bombonato Airport,Brazil,9,15
+1826,Mazatlan (MZT),General Rafael Buelna International Airport,Mexico,9,15
+4016,Roanoke VA (ROA),Roanoke–Blacksburg Regional Airport,United States,9,15
+166,Saskatoon (YXE),Saskatoon John G. Diefenbaker International Airport,Canada,9,15
+6391,Wuyishan (WUS),Nanping Wuyishan Airport,China,9,15
+2972,Nizhnevartovsk (NJC),Nizhnevartovsk Airport,Russia,9,14
+1145,Mombasa (MBA),Mombasa Moi International Airport,Kenya,9,14
+4090,Davao (DVO),Francisco Bangoy International Airport,Philippines,9,14
+1323,Figari (FSC),Figari Sud-Corse Airport,France,9,14
+4099,Eugene (EUG),Mahlon Sweet Field,United States,9,14
+4348,Springfield (SGF),Springfield Branson National Airport,United States,9,14
+3256,Ambon (AMQ),"Pattimura Airport, Ambon",Indonesia,9,14
+1959,Avarua (RAR),Rarotonga International Airport,Cook Islands,9,14
+2941,Dnepropetrovsk (DNK),Dnipropetrovsk International Airport,Ukraine,9,14
+1468,Mykonos (JMK),Mikonos Airport,Greece,9,13
+1415,Rennes (RNS),Rennes-Saint-Jacques Airport,France,9,13
+4355,Allentown (ABE),Lehigh Valley International Airport,United States,9,13
+4009,Sioux Falls (FSD),Joe Foss Field Airport,United States,9,13
+1923,Varadero (VRA),Juan Gualberto Gomez International Airport,Cuba,9,13
+121,Thunder Bay (YQT),Thunder Bay Airport,Canada,9,13
+994,Mahe (SEZ),Seychelles International Airport,Seychelles,9,13
+6360,Xiangfan (XFN),Xiangyang Liuji Airport,China,9,13
+2090,Taif (TIF),Ta’if Regional Airport,Saudi Arabia,9,13
+2005,Noumea (NOU),La Tontouta International Airport,New Caledonia,9,13
+3324,Mount Isa (ISA),Mount Isa Airport,Australia,9,13
+6150,Namangan (NMA),Namangan Airport,Uzbekistan,9,12
+1094,Nouakschott (NKC),Nouakchott–Oumtounsy International Airport,Mauritania,9,12
+2067,Gassim (ELQ),Gassim Airport,Saudi Arabia,9,12
+3974,Mukalla (RIY),Mukalla International Airport,Yemen,9,12
+6156,Belgorod (EGO),Belgorod International Airport,Russia,9,11
+2935,Chita (HTA),Chita-Kadala Airport,Russia,9,11
+1470,Preveza (PVK),Aktion National Airport,Greece,9,11
+1265,Bergerac (EGC),Bergerac-Roumanière Airport,France,9,11
+1072,Rabat (RBA),Rabat-Salé Airport,Morocco,9,11
+4359,South Bend (SBN),South Bend Regional Airport,United States,9,11
+7503,Fuyang (FUG),Fuyang Xiguan Airport,China,9,11
+4,Nadzab (LAE),Nadzab Airport,Papua New Guinea,9,11
+6776,Sialkot (SKT),Sialkot Airport,Pakistan,9,11
+7490,Najaf (NJF),Al Najaf International Airport,Iraq,9,11
+3777,Bellingham (BLI),Bellingham International Airport,United States,9,10
+1070,Oujda (OUD),Angads Airport,Morocco,9,10
+6944,Jining (JNG),Jining Qufu Airport,China,9,10
+6105,Kharkov (HRK),Kharkiv International Airport,Ukraine,9,10
+3524,Atlantic City (ACY),Atlantic City International Airport,United States,9,10
+4148,Luoyang (LYA),Luoyang Airport,China,9,9
+999,N'djamena (NDJ),N'Djamena International Airport,Chad,9,9
+1505,Pescara (PSR),Pescara International Airport,Italy,9,9
+514,Blackpool (BLK),Blackpool International Airport,United Kingdom,9,9
+1196,Varna (VAR),Varna Airport,Bulgaria,9,9
+1360,Beziers (BZR),Béziers-Vias Airport,France,9,9
+8,Godthaab (GOH),Godthaab / Nuuk Airport,Greenland,9,9
+5448,Upernavik (JUV),Upernavik Airport,Greenland,9,9
+2430,Kalibo (KLO),Kalibo International Airport,Philippines,8,18
+4162,Conakry (CKY),Conakry International Airport,Guinea,8,18
+3066,Vishakhapatnam (VTZ),Vishakhapatnam Airport,India,8,18
+280,Niamey (NIM),Diori Hamani International Airport,Niger,8,17
+2877,Dominica (DOM),Douglas-Charles Airport,Dominica,8,17
+3135,Coimbatore (CJB),Coimbatore International Airport,India,8,17
+3222,Mandalay (MDL),Mandalay International Airport,Burma,8,17
+3875,Key West (EYW),Key West International Airport,United States,8,16
+3578,Chattanooga (CHA),Lovell Field,United States,8,16
+2616,Sao Luis (SLZ),Marechal Cunha Machado International Airport,Brazil,8,16
+2109,Kish Island (KIH),Kish International Airport,Iran,8,16
+6380,Jingdezhen (JDZ),Jingdezhen Airport,China,8,16
+1819,Merida (MID),Licenciado Manuel Crescencio Rejon Int Airport,Mexico,8,15
+1863,Managua (MGA),Augusto C. Sandino (Managua) International Airport,Nicaragua,8,15
+3015,Nagpur (NAG),Dr. Babasaheb Ambedkar International Airport,India,8,15
+4069,Bermuda (BDA),L.F. Wade International International Airport,Bermuda,8,15
+4092,Santarem (STM),Maestro Wilson Fonseca Airport,Brazil,8,15
+3908,Banjarmasin (BDJ),Syamsudin Noor Airport,Indonesia,8,15
+2848,Maracaibo (MAR),La Chinita International Airport,Venezuela,8,14
+5780,Nicosia (ECN),Ercan International Airport,Cyprus,8,14
+4089,Flint (FNT),Bishop International Airport,United States,8,14
+2882,Point Salines (GND),Point Salines International Airport,Grenada,8,14
+891,Malabo (SSG),Malabo Airport,Equatorial Guinea,8,14
+3289,Palembang (PLM),Sultan Mahmud Badaruddin II Airport,Indonesia,8,14
+2221,Quetta (UET),Quetta International Airport,Pakistan,8,14
+1853,Villahermosa (VSA),Carlos Rovirosa Pérez International Airport,Mexico,8,13
+4140,Angeles City (CRK),Diosdado Macapagal International Airport,Philippines,8,13
+184,Victoria (YYJ),Victoria International Airport,Canada,8,13
+2522,Aracaju (AJU),Santa Maria Airport,Brazil,8,13
+2327,Okayama (OKJ),Okayama Airport,Japan,8,13
+6348,Tongliao (TGO),Tongliao Airport,China,8,13
+5435,Tokua (RAB),Tokua Airport,Papua New Guinea,8,13
+6403,Wanxian (WXN),Wanxian Airport,China,8,12
+4007,Asheville (AVL),Asheville Regional Airport,United States,8,12
+4037,Bloomington (BMI),Central Illinois Regional Airport at Bloomington-Normal,United States,8,12
+1611,Linz (LNZ),Linz Hörsching Airport,Austria,8,12
+2584,Maraba (MAB),João Correa da Rocha Airport,Brazil,8,12
+2714,Cartagena (CTG),Rafael Nuñez International Airport,Colombia,8,12
+3943,Kobe (UKB),Kobe Airport,Japan,8,12
+2214,Multan (MUX),Multan International Airport,Pakistan,8,12
+2333,Matsuyama (MYJ),Matsuyama Airport,Japan,8,12
+4319,Broome (BME),Broome International Airport,Australia,8,12
+3531,Kodiak (ADQ),Kodiak Airport,United States,8,11
+2749,San Andres Island (ADZ),Gustavo Rojas Pinilla International Airport,Colombia,8,11
+2729,Medellin (EOH),Enrique Olaya Herrera Airport,Colombia,8,11
+3319,Alice Springs (ASP),Alice Springs Airport,Australia,8,11
+1764,Santiago (STI),Cibao International Airport,Dominican Republic,8,11
+371,Paderborn (PAD),Paderborn Lippstadt Airport,Germany,8,11
+1910,Holguin (HOG),Frank Pais International Airport,Cuba,8,11
+638,Kristiansand (KRS),Kristiansand Airport,Norway,8,11
+2429,Iloilo (ILO),Iloilo International Airport,Philippines,8,10
+1759,La Romana (LRM),Casa De Campo International Airport,Dominican Republic,8,10
+172,Prince George (YXS),Prince George Airport,Canada,8,10
+1469,Mytilini (MJT),Mytilene International Airport,Greece,8,10
+6493,La Rochelle (LRH),La Rochelle-Île de Ré Airport,France,8,10
+2586,Maringa (MGF),Regional de Maringá - Sílvio Nane Junior Airport,Brazil,8,10
+547,Norwich (NWI),Norwich International Airport,United Kingdom,8,10
+3,Mount Hagen (HGU),Mount Hagen Kagamuga Airport,Papua New Guinea,8,10
+2914,Chimkent (CIT),Shymkent Airport,Kazakhstan,8,10
+5952,Sulaymaniyah (ISU),Sulaymaniyah International Airport,Iraq,8,10
+1629,Lajes (terceira Island) (TER),Lajes Airport,Portugal,8,10
+5562,"Doncaster, Sheffield (DSA)",Robin Hood Doncaster Sheffield Airport,United Kingdom,8,9
+881,Gaberone (GBE),Sir Seretse Khama International Airport,Botswana,8,9
+7453,Hatay (HTY),Hatay Airport,Turkey,8,9
+6352,Changde (CGD),Changde Airport,China,8,8
+3972,Kutaisi (KUT),Kopitnari Airport,Georgia,8,8
+6133,Pasco (PSC),Tri Cities Airport,United States,8,8
+9327,Comiso (CIY),Comiso Airport,Italy,8,8
+607,Aarhus (AAR),Aarhus Airport,Denmark,8,8
+1252,Zaragoza (ZAZ),Zaragoza Air Base,Spain,8,8
+9,Sondrestrom (SFJ),Kangerlussuaq Airport,Greenland,8,8
+6137,Salekhard (SLY),Salekhard Airport,Russia,8,8
+6138,Khanty-Mansiysk (HMA),Khanty Mansiysk Airport,Russia,8,8
+2001,Noumea (GEA),Nouméa Magenta Airport,New Caledonia,8,8
+3273,Pekanbaru (PKU),Sultan Syarif Kasim Ii (Simpang Tiga) Airport,Indonesia,7,18
+4161,Yaounde (NSI),Yaoundé Nsimalen International Airport,Cameroon,7,17
+1792,Culiacan (CUL),Bachigualato Federal International Airport,Mexico,7,16
+3008,Indore (IDR),Devi Ahilyabai Holkar Airport,India,7,16
+3698,Tallahassee (TLH),Tallahassee Regional Airport,United States,7,15
+3143,Mangalore (IXE),Mangalore International Airport,India,7,15
+915,Dzaoudzi (DZA),Dzaoudzi Pamandzi International Airport,Mayotte,7,15
+3298,Kota Bahru (KBR),Sultan Ismail Petra Airport,Malaysia,7,14
+2387,Ishigaki (ISG),New Ishigaki Airport,Japan,7,14
+6384,Huangyan (HYN),Huangyan Luqiao Airport,China,7,14
+1050,Banjul (BJL),Banjul International Airport,Gambia,7,13
+2590,Maceio (MCZ),Zumbi dos Palmares Airport,Brazil,7,13
+3115,Luang Prabang (LPQ),Luang Phabang International Airport,Laos,7,13
+6395,Zhoushan (HSN),Zhoushan Airport,China,7,13
+6368,Yulin (UYN),Yulin Yuyang Airport,China,7,12
+1173,Juba (JUB),Juba International Airport,South Sudan,7,12
+3020,Raipur (RPR),Raipur Airport,India,7,12
+5967,Aniak (ANI),Aniak Airport,United States,7,12
+90,Fort Mcmurray (YMM),Fort McMurray Airport,Canada,7,12
+2554,Foz Do Iguacu (IGU),Cataratas International Airport,Brazil,7,12
+1655,Iasi (IAS),Iaşi Airport,Romania,7,12
+6460,Gustavia (SBH),Gustaf III Airport,France,7,11
+6344,Datong (DAT),Datong Airport,China,7,11
+1186,Zanzibar (ZNZ),Abeid Amani Karume International Airport,Tanzania,7,11
+4279,San Pedro (SPR),San Pedro Airport,Belize,7,11
+2581,Londrina (LDB),Governador José Richa Airport,Brazil,7,11
+2623,Teresina (THE),Senador Petrônio Portela Airport,Brazil,7,11
+2167,Zahedan (ZAH),Zahedan International Airport,Iran,7,11
+2308,Miyazaki (KMI),Miyazaki Airport,Japan,7,11
+5687,Mogadishu (MGQ),Aden Adde International Airport,Somalia,7,10
+4110,Yibin (YBP),Yibin Caiba Airport,China,7,10
+2773,Zandery (PBM),Johan Adolf Pengel International Airport,Suriname,7,10
+1726,Trabzon (TZX),Trabzon International Airport,Turkey,7,10
+2452,Mendoza (MDZ),El Plumerillo Airport,Argentina,7,10
+1456,Kalamata (KLX),Kalamata Airport,Greece,7,10
+3829,Lubbock (LBB),Lubbock Preston Smith International Airport,United States,7,10
+1821,Morelia (MLM),General Francisco J. Mujica International Airport,Mexico,7,10
+117,Moncton (YQM),Greater Moncton International Airport,Canada,7,10
+912,Moroni (HAH),Prince Said Ibrahim International Airport,Comoros,7,10
+2123,Rasht (RAS),Sardar-e-Jangal Airport,Iran,7,10
+6411,Jiamusi (JMU),Jiamusi Airport,China,7,10
+910,Ndola (NLA),Simon Mwansa Kapwepwe International Airport,Zambia,7,10
+4357,Atyrau (GUW),Atyrau Airport,Kazakhstan,7,10
+632,Alta (ALF),Alta Airport,Norway,7,10
+1132,Luxor (LXR),Luxor International Airport,Egypt,7,10
+1785,Aguascalientes (AGU),Jesús Terán Paredo International Airport,Mexico,7,9
+2989,Syktyvkar (SCW),Syktyvkar Airport,Russia,7,9
+3042,Bhubaneswar (BBI),Biju Patnaik Airport,India,7,9
+1476,Samos (SMI),Samos Airport,Greece,7,9
+4101,Medford (MFR),Rogue Valley International Medford Airport,United States,7,9
+2569,Ilheus (IOS),Bahia - Jorge Amado Airport,Brazil,7,9
+4047,Appleton (ATW),Appleton International Airport,United States,7,9
+309,Liege (LGG),Liège Airport,Belgium,7,9
+220,Annaba (AAE),Rabah Bitat Airport,Algeria,7,9
+641,Harstad/Narvik (EVE),"Harstad/Narvik Airport, Evenes",Norway,7,9
+2089,Tabuk (TUU),Tabuk Airport,Saudi Arabia,7,9
+2096,Yenbo (YNB),Prince Abdulmohsin Bin Abdulaziz Airport,Saudi Arabia,7,9
+984,Nampula (APL),Nampula Airport,Mozambique,7,9
+2966,Astrakhan (ASF),Astrakhan Airport,Russia,7,8
+460,Turku (TKU),Turku Airport,Finland,7,8
+6143,Nadym (NYM),Nadym Airport,Russia,7,8
+54,Inuvik (YEV),Inuvik Mike Zubko Airport,Canada,7,8
+410,Westerland (GWT),Westerland Sylt Airport,Germany,7,8
+2769,Trinidad (TDD),Teniente Av. Jorge Henrich Arauz Airport,Bolivia,7,8
+4087,Rapid City (RAP),Rapid City Regional Airport,United States,7,8
+1053,Santa Cruz De La Palma (SPC),La Palma Airport,Spain,7,8
+4020,Bozeman (BZN),Gallatin Field,United States,7,8
+4304,Georgetown (GEO),Cheddi Jagan International Airport,Guyana,7,8
+2,Madang (MAG),Madang Airport,Papua New Guinea,7,8
+9025,Bijie (BFJ),Bijie Feixiong Airport,China,7,8
+6359,Nanyang (NNY),Nanyang Jiangying Airport,China,7,8
+2234,Basrah (BSR),Basrah International Airport,Iraq,7,8
+1771,La Ceiba (LCE),Goloson International Airport,Honduras,7,8
+6969,Nizhnekamsk (NBC),Begishevo Airport,Russia,7,7
+5496,Kuujjuarapik (YGW),Kuujjuarapik Airport,Canada,7,7
+1205,Rijeka (RJK),Rijeka Airport,Croatia,7,7
+3571,Barrow (BRW),Wiley Post Will Rogers Memorial Airport,United States,7,7
+3880,Great Falls (GTF),Great Falls International Airport,United States,7,7
+4216,Missoula (MSO),Missoula International Airport,United States,7,7
+6427,Anqing (AQG),Anqing Tianzhushan Airport,China,7,7
+6111,Cherepovets (CEE),Cherepovets Airport,Russia,7,7
+676,Szczecin (SZZ),"Szczecin-Goleniów ""Solidarność"" Airport",Poland,7,7
+5442,Qaqortoq (JJU),Qaqortoq Heliport,Greenland,7,7
+8628,Uummannaq (UMD),Uummannaq Heliport,Greenland,7,7
+6388,Weifang (WEF),Weifang Airport,China,7,7
+3910,Pangkalan Bun (PKN),Iskandar Airport,Indonesia,7,7
+3967,Asmara (ASM),Asmara International Airport,Eritrea,7,7
+270,Kano (KAN),Mallam Aminu International Airport,Nigeria,7,7
+1989,Bora Bora (BOB),Bora Bora Airport,French Polynesia,7,7
+4325,Hammerfest (HFT),Hammerfest Airport,Norway,7,7
+4328,Vadsø (VDS),Vadsø Airport,Norway,7,7
+1063,Monrovia (ROB),Roberts International Airport,Liberia,6,16
+3174,Krabi (KBV),Krabi Airport,Thailand,6,16
+1930,Marsh Harbor (MHH),Leonard M Thompson International Airport,Bahamas,6,14
+3112,Srinagar (SXR),Sheikh ul Alam Airport,India,6,14
+6414,Yanji (YNJ),Yanji Chaoyangchuan Airport,China,6,14
+3355,Canberra (CBR),Canberra International Airport,Australia,6,13
+4015,Charlottesville VA (CHO),Charlottesville Albemarle Airport,United States,6,13
+4067,Sarasota (SRQ),Sarasota Bradenton International Airport,United States,6,13
+1796,Ciudad Juarez (CJS),Abraham González International Airport,Mexico,6,12
+1016,Lilongwe (LLW),Lilongwe International Airport,Malawi,6,12
+1220,La Coruna (LCG),A Coruña Airport,Spain,6,12
+1103,Boa Vista (BVC),Rabil Airport,Cape Verde,6,12
+1743,Tivat (TIV),Tivat Airport,Montenegro,6,11
+2893,Castries (SLU),George F. L. Charles Airport,Saint Lucia,6,11
+2821,Barcelona (BLA),General José Antonio Anzoategui International Airport,Venezuela,6,11
+2856,Guayana (PZO),General Manuel Carlos Piar International Airport,Venezuela,6,11
+2891,Basse Terre (SKB),Robert L. Bradshaw International Airport,Saint Kitts and Nevis,6,11
+4209,Porto Seguro (BPS),Porto Seguro Airport,Brazil,6,11
+2575,Joao Pessoa (JPA),Presidente Castro Pinto International Airport,Brazil,6,11
+1941,Great Exuma (GGT),Exuma International Airport,Bahamas,6,10
+2896,Kralendijk (BON),Flamingo International Airport,Netherlands Antilles,6,10
+1816,La Paz (LAP),Manuel Márquez de León International Airport,Mexico,6,10
+1845,Torreon (TRC),Francisco Sarabia International Airport,Mexico,6,10
+2868,Valencia (VLN),Arturo Michelena International Airport,Venezuela,6,10
+3840,Amarillo (AMA),Rick Husband Amarillo International Airport,United States,6,10
+3948,Monterey (MRY),Monterey Peninsula Airport,United States,6,10
+2256,Babelthuap (ROR),Babelthuap Airport,Palau,6,10
+2710,Barranquilla (BAQ),Ernesto Cortissoz International Airport,Colombia,6,10
+2288,Hakodate (HKD),Hakodate Airport,Japan,6,10
+1038,Lubumashi (FBM),Lubumbashi International Airport,Congo (Kinshasa),6,10
+6743,Hami (HMI),Hami Airport,China,6,10
+3402,Mudanjiang (MDG),Mudanjiang Hailang International Airport,China,6,10
+3916,Kupang (KOE),El Tari Airport,Indonesia,6,10
+2925,Mirnyj (MJZ),Mirny Airport,Russia,6,9
+4362,Arkhangelsk (ARH),Talagi Airport,Russia,6,9
+3081,Amritsar (ATQ),Sri Guru Ram Dass Jee International Airport,India,6,9
+1330,Clermont-Ferrand (CFE),Clermont-Ferrand Auvergne Airport,France,6,9
+4286,Scranton (AVP),Wilkes Barre Scranton International Airport,United States,6,9
+3267,Sibu (SBW),Sibu Airport,Malaysia,6,9
+2324,Toyama (TOY),Toyama Airport,Japan,6,9
+2312,Kumamoto (KMJ),Kumamoto Airport,Japan,6,9
+2619,Sao Jose Do Rio Preto (SJP),Prof. Eribelto Manoel Reino State Airport,Brazil,6,8
+2981,Samarkand (SKD),Samarkand Airport,Uzbekistan,6,8
+2987,Voronezh (VOZ),Voronezh International Airport,Russia,6,8
+2337,Takamatsu (TAK),Takamatsu Airport,Japan,6,8
+3544,Lansing (LAN),Capital City Airport,United States,6,8
+2759,Cochabamba (CBB),Jorge Wilsterman International Airport,Bolivia,6,8
+3463,Bangor (BGR),Bangor International Airport,United States,6,8
+4063,Grand Junction (GJT),Grand Junction Regional Airport,United States,6,8
+3652,Midland (MAF),Midland International Airport,United States,6,8
+4103,Redmond-Bend (RDM),Roberts Field,United States,6,8
+3949,Santa Barbara (SBA),Santa Barbara Municipal Airport,United States,6,8
+1842,San Luis Potosi (SLP),Ponciano Arriaga International Airport,Mexico,6,8
+1610,Innsbruck (INN),Innsbruck Airport,Austria,6,8
+192,Mont Joli (YYY),Mont Joli Airport,Canada,6,8
+728,Umea (UME),Umeå Airport,Sweden,6,8
+2330,Miho (YGJ),Miho Yonago Airport,Japan,6,8
+6086,Ust Kamenogorsk (UKK),Ust-Kamennogorsk Airport,Kazakhstan,6,8
+2991,Orenburg (REN),Orenburg Central Airport,Russia,6,8
+3261,Sorong (SOQ),Dominique Edward Osok Airport,Indonesia,6,8
+985,Pemba (POL),Pemba Airport,Mozambique,6,8
+6149,Fergana (FEG),Fergana International Airport,Uzbekistan,6,7
+8781,Qianjiang (JIQ),Qianjiang Wulingshan Airport,China,6,7
+2513,San Carlos De Bariloche (BRC),San Carlos De Bariloche Airport,Argentina,6,7
+1831,Puebla (PBC),Hermanos Serdán International Airport,Mexico,6,7
+3794,King Salmon (AKN),King Salmon Airport,United States,6,7
+647,Kristiansund (KSU),Kristiansund Airport (Kvernberget),Norway,6,7
+880,Maun (MUB),Maun Airport,Botswana,6,7
+4375,Karaganda (KGF),Sary-Arka Airport,Kazakhstan,6,7
+651,Molde (MOL),Molde Airport,Norway,6,7
+649,Kirkenes (KKN),Kirkenes Airport (Høybuktmoen),Norway,6,7
+3560,Harlingen (HRL),Valley International Airport,United States,6,7
+3975,Taiz (TAI),Ta'izz International Airport,Yemen,6,7
+2195,Salalah (SLL),Salalah Airport,Oman,6,7
+1122,Berbera (BBO),Berbera Airport,Somalia,6,7
+5527,Red Lake (YRL),Red Lake Airport,Canada,6,7
+921,Toamasina (TMM),Toamasina Airport,Madagascar,6,7
+974,Beira (BEW),Beira Airport,Mozambique,6,7
+988,Tete (TET),Chingozi Airport,Mozambique,6,7
+8407,Handan (HDG),Handan Airport,China,6,6
+8266,Alanya (GZP),Gazipaşa Airport,Turkey,6,6
+2490,Trelew (REL),Almirante Marco Andres Zar Airport,Argentina,6,6
+3517,Nantucket (ACK),Nantucket Memorial Airport,United States,6,6
+133,Sudbury (YSB),Sudbury Airport,Canada,6,6
+234,Adrar (AZR),Touat Cheikh Sidi Mohamed Belkebir Airport,Algeria,6,6
+238,Hassi Messaoud (HME),Oued Irara Airport,Algeria,6,6
+6401,Nanchong (NAO),Nanchong Airport,China,6,6
+5632,Ondjiva (VPE),Ngjiva Pereira Airport,Angola,6,6
+601,Kerry (KIR),Kerry Airport,Ireland,6,6
+5934,Lar (LRR),Lar Airport,Iran,6,6
+3859,Wilmington (ILG),New Castle Airport,United States,6,6
+8832,Lublin (LUZ),Lublin Airport,Poland,6,6
+4145,Dongying (DOY),Dongying Shengli Airport,China,6,6
+5997,Nagoya (NKM),Nagoya Airport,Japan,6,6
+3265,Marudi (MUR),Marudi Airport,Malaysia,6,6
+5951,Turbat (TUK),Turbat International Airport,Pakistan,6,6
+339,Erfurt (ERF),Erfurt Airport,Germany,6,6
+5507,Waskaganish (YKQ),Waskaganish Airport,Canada,6,6
+3305,Langkawi (LGK),Langkawi International Airport,Malaysia,5,17
+4301,Jiuzhaigou (JZH),Jiuzhai Huanglong Airport,China,5,16
+3040,Baghdogra (IXB),Bagdogra Airport,India,5,16
+3845,Wilmington (ILM),Wilmington International Airport,United States,5,13
+3472,Gainesville (GNV),Gainesville Regional Airport,United States,5,12
+2903,Tortola (EIS),Terrance B. Lettsome International Airport,British Virgin Islands,5,12
+2812,Cuzco (CUZ),Alejandro Velasco Astete International Airport,Peru,5,11
+2651,Antofagasta (ANF),Andrés Sabella Gálvez International Airport,Chile,5,11
+1250,Vigo (VGO),Vigo Airport,Spain,5,11
+3084,Varanasi (VNS),Lal Bahadur Shastri Airport,India,5,10
+295,Sfax (SFA),Sfax Thyna International Airport,Tunisia,5,10
+2802,Arequipa (AQP),Rodríguez Ballón International Airport,Peru,5,10
+2665,Puerto Montt (PMC),El Tepual Airport,Chile,5,10
+3873,Valparaiso (VPS),Destin-Ft Walton Beach Airport,United States,5,10
+6407,Korla (KRL),Korla Airport,China,5,10
+2433,Puerto Princesa (PPS),Puerto Princesa Airport,Philippines,5,9
+1856,Zihuatanejo (ZIH),Ixtapa Zihuatanejo International Airport,Mexico,5,9
+2649,Iquique (IQQ),Diego Aracena Airport,Chile,5,9
+3050,Imphal (IMF),Imphal Airport,India,5,9
+1689,Gaziantep (GZT),Gaziantep International Airport,Turkey,5,9
+2884,St. Croix Island (STX),Henry E Rohlsen Airport,Virgin Islands,5,9
+3782,Mobile (MOB),Mobile Regional Airport,United States,5,9
+3633,Newport News (PHF),Newport News Williamsburg International Airport,United States,5,9
+1223,Granada (GRX),Federico Garcia Lorca Airport,Spain,5,9
+6397,Dazhou (DAX),Dachuan Airport,China,5,9
+2310,Oita (OIT),Oita Airport,Japan,5,9
+8235,Sohag (HMB),Sohag International Airport,Egypt,5,9
+1783,Acapulco (ACA),General Juan N Alvarez International Airport,Mexico,5,8
+1839,Reynosa (REX),General Lucio Blanco International Airport,Mexico,5,8
+1846,Tuxtla Gutierrez (TGZ),Angel Albino Corzo International Airport,Mexico,5,8
+6079,Charlestown (NEV),Vance W. Amory International Airport,Saint Kitts and Nevis,5,8
+2756,Villavicencio (VVC),Vanguardia Airport,Colombia,5,8
+2768,Tarija (TJA),Capitan Oriel Lea Plaza Airport,Bolivia,5,8
+3609,Shreveport (SHV),Shreveport Regional Airport,United States,5,8
+6492,Setif (QSF),Ain Arnat Airport,Algeria,5,8
+2345,Akita (AXT),Akita Airport,Japan,5,8
+3337,Launceston (LST),Launceston Airport,Australia,5,8
+4320,Newcastle (NTL),Newcastle Airport,Australia,5,8
+3349,Port Hedland (PHE),Port Hedland International Airport,Australia,5,8
+711,Vaxjo (VXO),Växjö Kronoberg Airport,Sweden,5,7
+2400,Ladag (CGY),Cagayan De Oro Airport,Philippines,5,7
+5665,Bissau (OXB),Osvaldo Vieira International Airport,Guinea-Bissau,5,7
+1848,Tampico (TAM),General Francisco Javier Mina International Airport,Mexico,5,7
+1855,Zacatecas (ZCL),General Leobardo C. Ruiz International Airport,Mexico,5,7
+2949,Murmansk (MMK),Murmansk Airport,Russia,5,7
+3764,Galena (GAL),Edward G. Pitka Sr Airport,United States,5,7
+6375,Shangri-La (DIG),Diqing Airport,China,5,7
+2440,Rosario (ROS),Islas Malvinas Airport,Argentina,5,7
+1268,Poitiers (PIS),Poitiers-Biard Airport,France,5,7
+1838,Queretaro (QRO),Querétaro Intercontinental Airport,Mexico,5,7
+153,Val D'or (YVO),Val-d'Or Airport,Canada,5,7
+2572,Imperatriz (IMP),Prefeito Renato Moreira Airport,Brazil,5,7
+2595,Navegantes (NVT),Ministro Victor Konder International Airport,Brazil,5,7
+7669,Panama City (ECP),Northwest Florida Beaches International Airport,United States,5,7
+3262,Bintulu (BTU),Bintulu Airport,Malaysia,5,7
+3271,Tawau (TWU),Tawau Airport,Malaysia,5,7
+3771,Plattsburgh (PBG),Plattsburgh International Airport,United States,5,7
+1121,Hargeisa (HGA),Egal International Airport,Somalia,5,7
+1004,Victoria Falls (VFA),Victoria Falls International Airport,Zimbabwe,5,7
+6195,Vinh (VII),Vinh Airport,Vietnam,5,7
+9843,Chizhou (JUH),Jiuhuashan Airport,China,5,7
+3260,Manokwari (MKW),Rendani Airport,Indonesia,5,7
+3920,Taraken (TRK),Juwata Airport,Indonesia,5,7
+6152,Urgench (UGC),Urgench Airport,Uzbekistan,5,7
+3326,Mackay (MKY),Mackay Airport,Australia,5,7
+1696,Kayseri (ASR),Kayseri Erkilet Airport,Turkey,5,7
+3345,Karratha (KTA),Karratha Airport,Australia,5,7
+2942,Simferopol (SIP),Simferopol International Airport,Ukraine,5,7
+1829,Oaxaca (OAX),Xoxocotlán International Airport,Mexico,5,6
+1462,Kavala (KVA),Alexander the Great International Airport,Greece,5,6
+481,Newquai (NQY),Newquay Cornwall Airport,United Kingdom,5,6
+141,Thompson (YTH),Thompson Airport,Canada,5,6
+2496,Rio Gallegos (RGL),Piloto Civil N. Fernández Airport,Argentina,5,6
+168,Fort Saint John (YXJ),Fort St John Airport,Canada,5,6
+1455,Keffallinia (EFL),Kefallinia Airport,Greece,5,6
+3971,Batumi (BUS),Batumi International Airport,Georgia,5,6
+3558,Bakersfield (BFL),Meadows Field,United States,5,6
+3946,Elmira (ELM),Elmira Corning Regional Airport,United States,5,6
+1738,Gibraltar (GIB),Gibraltar Airport,Gibraltar,5,6
+3826,Mcallen (MFE),Mc Allen Miller International Airport,United States,5,6
+3661,Newburgh (SWF),Stewart International Airport,United States,5,6
+1901,Cunagua (CCC),Jardines Del Rey Airport,Cuba,5,6
+174,London (YXU),London Airport,Canada,5,6
+3181,Hat Yai (HDY),Hat Yai International Airport,Thailand,5,6
+4189,Muan (MWX),Muan International Airport,South Korea,5,6
+7506,Xingyi (ACX),Xingyi Airport,China,5,6
+4083,Bismarck (BIS),Bismarck Municipal Airport,United States,5,6
+734,Lulea (LLA),Luleå Airport,Sweden,5,6
+2166,Chah Bahar (ZBR),Konarak Airport,Iran,5,6
+586,Groningen (GRQ),Eelde Airport,Netherlands,5,6
+5691,Asyut (ATZ),Assiut International Airport,Egypt,5,6
+2227,Sukkur (SKZ),Sukkur Airport,Pakistan,5,6
+2973,Perm (PEE),Bolshoye Savino Airport,Russia,5,6
+1628,Horta (HOR),Horta Airport,Portugal,5,6
+1558,Marina Di Campo (EBA),Marina Di Campo Airport,Italy,5,5
+1534,Cuneo (CUF),Cuneo International Airport,Italy,5,5
+6140,Sovetskiy (OVS),Sovetskiy Airport,Russia,5,5
+5557,Heringsdorf (HDF),Heringsdorf Airport,Germany,5,5
+772,Laage (RLG),Rostock-Laage Airport,Germany,5,5
+4363,Saratov (RTW),Saratov Central Airport,Russia,5,5
+7108,Huslia (HSL),Huslia Airport,United States,5,5
+3620,Deadhorse (SCC),Deadhorse Airport,United States,5,5
+2281,Ibaraki (IBR),Hyakuri Airport,Japan,5,5
+3442,Grand Forks (GFK),Grand Forks International Airport,United States,5,5
+8227,Belmopan (BCV),Birchwood Airport,Belize,5,5
+1320,Metz (ETZ),Metz-Nancy-Lorraine Airport,France,5,5
+1276,Tarbes (LDE),Tarbes-Lourdes-Pyrénées Airport,France,5,5
+1356,Perpignan (PGF),Perpignan-Rivesaltes (Llabanère) Airport,France,5,5
+143,Timmins (YTS),Timmins/Victor M. Power,Canada,5,5
+6034,Juazeiro Do Norte (JDO),Orlando Bezerra de Menezes Airport,Brazil,5,5
+2624,Tefe (TFF),Tefé Airport,Brazil,5,5
+6354,Meixian (MXZ),Meixian Airport,China,5,5
+243,Ouargla (OGX),Ain el Beida Airport,Algeria,5,5
+1814,Los Mochis (LMM),Valle del Fuerte International Airport,Mexico,5,5
+4127,Kalispell (FCA),Glacier Park International Airport,United States,5,5
+3504,Helena (HLN),Helena Regional Airport,United States,5,5
+530,Sumburgh (LSI),Sumburgh Airport,United Kingdom,5,5
+541,Stornoway (SYY),Stornoway Airport,United Kingdom,5,5
+6963,Tongren (TEN),Tongren Fenghuang Airport,China,5,5
+5430,Momote (MAS),Momote Airport,Papua New Guinea,5,5
+7546,Khalije Fars (PGU),Persian Gulf International Airport,Iran,5,5
+468,Londonderry (LDY),City of Derry Airport,United Kingdom,5,5
+1567,Perugia (PEG),Perugia San Francesco d'Assisi – Umbria International Airport,Italy,5,5
+1376,Tours (TUF),Tours-Val-de-Loire Airport,France,5,5
+2069,Hail (HAS),Ha'il Airport,Saudi Arabia,5,5
+3630,Niagara Falls (IAG),Niagara Falls International Airport,United States,5,5
+4028,Rockford (RFD),Chicago Rockford International Airport,United States,5,5
+7642,Angmagssalik (AGM),Tasiilaq Heliport,Greenland,5,5
+3995,Ilulissat (JAV),Ilulissat Airport,Greenland,5,5
+7,Narssarssuaq (UAK),Narsarsuaq Airport,Greenland,5,5
+2926,Blagoveschensk (BQS),Ignatyevo Airport,Russia,5,5
+2340,Aomori (AOJ),Aomori Airport,Japan,5,5
+3155,Thimphu (PBH),Paro Airport,Bhutan,5,5
+923,Antsiranana (DIE),Arrachart Airport,Madagascar,5,5
+5905,Norsup (NUS),Norsup Airport,Vanuatu,5,5
+4242,Tanna (TAH),Tanna Airport,Vanuatu,5,5
+18,Reykjavik (RKV),Reykjavik Airport,Iceland,5,5
+2028,Palmerston North (PMR),Palmerston North Airport,New Zealand,5,5
+3116,Pakse (PKZ),Pakse International Airport,Laos,5,5
+1990,Rangiroa (RGI),Rangiroa Airport,French Polynesia,5,5
+637,Batsfjord (BJF),Båtsfjord Airport,Norway,5,5
+634,Bronnoysund (BNN),Brønnøysund Airport,Norway,5,5
+643,Floro (FRO),Florø Airport,Norway,5,5
+4327,Mehamn (MEH),Mehamn Airport,Norway,5,5
+652,Mosjoen (MJF),Mosjøen Airport (Kjærstad),Norway,5,5
+5521,Pikangikum (YPM),Pikangikum Airport,Canada,5,5
+393,Zweibruecken (ZQW),Zweibrücken Airport,Germany,5,5
+4365,Noyabrsk (NOJ),Noyabrsk Airport,Russia,5,5
+3397,Kashi (KHG),Kashgar Airport,China,4,13
+3100,Jammu (IXJ),Jammu Airport,India,4,12
+3061,Patina (PAT),Lok Nayak Jayaprakash Airport,India,4,12
+3063,Ranchi (IXR),Birsa Munda Airport,India,4,11
+6008,Chongju (CJJ),Cheongju International Airport/Cheongju Air Base (K-59/G-513),South Korea,4,9
+4018,Evansville (EVV),Evansville Regional Airport,United States,4,9
+3152,Tiruchirappalli (TRZ),Tiruchirapally Civil Airport Airport,India,4,9
+4038,Gulfport (GPT),Gulfport Biloxi International Airport,United States,4,9
+349,Saarbruecken (SCN),Saarbrücken Airport,Germany,4,9
+1918,Santa Clara (SNU),Abel Santamaria Airport,Cuba,4,9
+2607,Porto Velho (PVH),Governador Jorge Teixeira de Oliveira Airport,Brazil,4,9
+838,Port Elizabeth (PLZ),Port Elizabeth Airport,South Africa,4,9
+746,Visby (VBY),Visby Airport,Sweden,4,8
+1943,North Eleuthera (ELH),North Eleuthera Airport,Bahamas,4,8
+187,Churchill (YYQ),Churchill Airport,Canada,4,8
+7088,Unalakleet (UNK),Unalakleet Airport,United States,4,8
+3846,Baton Rouge (BTR),Baton Rouge Metropolitan Airport,United States,4,8
+5738,Fayetteville (FAY),Fayetteville Regional Grannis Field,United States,4,8
+3653,Green Bay (GRB),Austin Straubel International Airport,United States,4,8
+3929,Solo City (SOC),Adi Sumarmo Wiryokusumo Airport,Indonesia,4,8
+6398,Guangyuan (GYS),Guangyuan Airport,China,4,8
+6413,Qiqihar (NDG),Qiqihar Sanjiazi Airport,China,4,8
+6955,Wuhai (WUA),Wuhai Airport,China,4,8
+3249,Palu (PLW),Mutiara Airport,Indonesia,4,8
+2801,Iquitos (IQT),Coronel FAP Francisco Secada Vignetta International Airport,Peru,4,7
+2774,Cayenne (CAY),Cayenne-Rochambeau Airport,French Guiana,4,7
+4308,Dunhuang (DNH),Dunhuang Airport,China,4,7
+6432,Jiayuguan (JGN),Jiayuguan Airport,China,4,7
+1858,Manzanillo (ZLO),Playa De Oro International Airport,Mexico,4,7
+4322,Klagenfurt (KLU),Klagenfurt Airport,Austria,4,7
+2920,Aktyubinsk (AKX),Aktobe Airport,Kazakhstan,4,7
+4054,Dali (DLU),Dali Airport,China,4,7
+119,Comox (YQQ),Comox Airport,Canada,4,7
+1722,Diyabakir (DIY),Diyarbakir Airport,Turkey,4,7
+4247,Santa Cruz (SRZ),El Trompillo Airport,Bolivia,4,7
+4116,BRISTOL (TRI),Tri-Cities Regional TN/VA Airport,United States,4,7
+45,Deer Lake (YDF),Deer Lake Airport,Canada,4,7
+906,Livingstone (LVI),Livingstone Airport,Zambia,4,7
+3307,Kuala Terengganu (TGG),Sultan Mahmud Airport,Malaysia,4,7
+2164,Yazd (AZD),Shahid Sadooghi Airport,Iran,4,7
+6187,Buonmethuot (BMV),Buon Ma Thuot Airport,Vietnam,4,7
+6189,Nha Trang (CXR),Cam Ranh Airport,Vietnam,4,7
+6349,Ulanhot (HLH),Ulanhot Airport,China,4,7
+7563,Kulyab (TJU),Kulob Airport,Tajikistan,4,7
+2030,Queenstown International (ZQN),Queenstown International Airport,New Zealand,4,7
+8949,Mattala (HRI),Mattala Rajapaksa International Airport,Sri Lanka,4,7
+6429,Qinhuangdao (SHP),Shanhaiguan Airport,China,4,7
+3905,Pangkal Pinang (PGK),Pangkal Pinang (Depati Amir) Airport,Indonesia,4,7
+2662,La Serena (LSC),La Florida Airport,Chile,4,7
+2647,Punta Arenas (PUQ),Pdte. Carlos Ibañez del Campo Airport,Chile,4,7
+6242,Hamilton Island (HTI),Hamilton Island Airport,Australia,4,7
+4197,Marsa Alam (RMF),Marsa Alam International Airport,Egypt,4,6
+715,Gallivare (GEV),Gällivare Airport,Sweden,4,6
+709,Halmstad (HAD),Halmstad Airport,Sweden,4,6
+2404,Zamboanga (ZAM),Zamboanga International Airport,Philippines,4,6
+6039,Vitória Da Conquista (VDC),Vitória da Conquista Airport,Brazil,4,6
+6376,Luxi (LUM),Mangshi Airport,China,4,6
+5965,Mcgrath (MCG),McGrath Airport,United States,4,6
+2048,Herat (HEA),Herat Airport,Afghanistan,4,6
+3420,Fort Yukon (FYU),Fort Yukon Airport,United States,4,6
+2423,Bacolod (BCD),Bacolod-Silay Airport,Philippines,4,6
+2656,Concepcion (CCP),Carriel Sur Airport,Chile,4,6
+29,Baker Lake (YBK),Baker Lake Airport,Canada,4,6
+32,Cambridge Bay (YCB),Cambridge Bay Airport,Canada,4,6
+155,Norman Wells (YVQ),Norman Wells Airport,Canada,4,6
+41,Coral Harbour (YZS),Coral Harbour Airport,Canada,4,6
+9107,Yichun (YIC),Yichun Mingyueshan Airport,China,4,6
+1721,Elazig (EZS),Elazığ Airport,Turkey,4,6
+2487,Comodoro Rivadavia (CRD),General E. Mosconi Airport,Argentina,4,6
+4039,Kalamazoo (AZO),Kalamazoo Battle Creek International Airport,United States,4,6
+2900,The Valley (AXA),Clayton J Lloyd International Airport,Anguilla,4,6
+2728,Leticia (LET),Alfredo Vásquez Cobo International Airport,Colombia,4,6
+1450,Chios (JKH),Chios Island National Airport,Greece,4,6
+6992,Santa Rosa (STS),Charles M. Schulz Sonoma County Airport,United States,4,6
+5810,Samana (AZS),Samaná El Catey International Airport,Dominican Republic,4,6
+27,Baie Comeau (YBC),Baie Comeau Airport,Canada,4,6
+209,Bejaja (BJA),Soummam Airport,Algeria,4,6
+230,Tlemcen (TLM),Zenata – Messali El Hadj Airport,Algeria,4,6
+4141,Sandakan (SDK),Sandakan Airport,Malaysia,4,6
+2476,Salta (SLA),Martin Miguel De Guemes International Airport,Argentina,4,6
+2739,Pereira (PEI),Matecaña International Airport,Colombia,4,6
+1514,Reggio Calabria (REG),Reggio Calabria Airport,Italy,4,6
+5933,Dasht-e-naz (SRY),Dasht-e Naz Airport,Iran,4,6
+4056,Mulu (MZV),Mulu Airport,Malaysia,4,6
+8417,Jixi (JXA),Jixi Xingkaihu Airport,China,4,6
+6381,Jiujiang (JIU),Jiujiang Lushan Airport,China,4,6
+2381,Taegu (TAE),Daegu Airport,South Korea,4,6
+5422,Gurney (GUR),Gurney Airport,Papua New Guinea,4,6
+6,Wewak (WWK),Wewak International Airport,Papua New Guinea,4,6
+3183,Udon Thani (UTH),Udon Thani Airport,Thailand,4,6
+1746,Kosice (KSC),Košice Airport,Slovakia,4,6
+6747,Gorgan (GBT),Gorgan Airport,Iran,4,6
+4124,Page (PGA),Page Municipal Airport,United States,4,6
+3284,Pontianak (PNK),Supadio Airport,Indonesia,4,6
+11473,Jinchuan (JIC),Jinchuan Airport,China,4,6
+2645,Calama (CJC),El Loa Airport,Chile,4,6
+2930,Magadan (GDX),Sokol Airport,Russia,4,6
+1183,Mwanza (MWZ),Mwanza Airport,Tanzania,4,6
+2767,Sucre (SRE),Juana Azurduy De Padilla Airport,Bolivia,4,6
+94,Natashquan (YNA),Natashquan Airport,Canada,4,6
+6298,Mildura (MQL),Mildura Airport,Australia,4,6
+2932,Petropavlovsk (PKC),Yelizovo Airport,Russia,4,6
+2066,Gizan (GIZ),Jizan Regional Airport,Saudi Arabia,4,6
+80,Schefferville (YKL),Schefferville Airport,Canada,4,5
+176,Whitehorse (YXY),Whitehorse / Erik Nielsen International Airport,Canada,4,5
+1794,Ciudad Obregon (CEN),Ciudad Obregón International Airport,Mexico,4,5
+3417,Bettles (BTT),Bettles Airport,United States,4,5
+6092,Yakutia (PYJ),Polyarny Airport,Russia,4,5
+3237,Tachilek (THL),Tachileik Airport,Burma,4,5
+7190,Koyuk (KKA),Koyuk Alfred Adams Airport,United States,4,5
+6718,St Mary's (KSM),St Mary's Airport,United States,4,5
+7862,Tengchong (TCZ),Tengchong Tuofeng Airport,China,4,5
+9044,Sanliurfa (GNY),Şanlıurfa GAP Airport,Turkey,4,5
+4128,Saginaw (MBS),MBS International Airport,United States,4,5
+1480,Sitia (JSH),Sitia Airport,Greece,4,5
+1465,Limnos (LXS),Limnos Airport,Greece,4,5
+1278,Brive (BVE),Brive Souillac Airport,France,4,5
+1274,Pau (PUF),Pau Pyrénées Airport,France,4,5
+3744,Corpus Christi (CRP),Corpus Christi International Airport,United States,4,5
+5742,Huntington (HTS),Tri-State/Milton J. Ferguson Field,United States,4,5
+4318,State College Pennsylvania (SCE),University Park Airport,United States,4,5
+4040,Toledo (TOL),Toledo Express Airport,United States,4,5
+1448,Nea Anghialos (VOL),Nea Anchialos Airport,Greece,4,5
+2576,Joinville (JOI),Lauro Carneiro de Loyola Airport,Brazil,4,5
+2602,Passo Fundo (PFB),Lauro Kurtz Airport,Brazil,4,5
+2604,Petrolina (PNZ),Senador Nilo Coelho Airport,Brazil,4,5
+2539,Chapeco (XAP),Serafin Enoss Bertaso Airport,Brazil,4,5
+2259,Kinmen (KNH),Kinmen Airport,Taiwan,4,5
+2272,Makung (MZG),Makung Airport,Taiwan,4,5
+1350,St-Etienne (EBU),Saint-Étienne-Bouthéon Airport,France,4,5
+8826,Baishan (NBS),Changbaishan Airport,China,4,5
+1801,Durango (DGO),General Guadalupe Victoria International Airport,Mexico,4,5
+3854,Cold Bay (CDB),Cold Bay Airport,United States,4,5
+515,Humberside (HUY),Humberside Airport,United Kingdom,4,5
+1662,Tirgu Mures (TGM),Transilvania Târgu Mureş International Airport,Romania,4,5
+1149,Wajir (WJR),Wajir Airport,Kenya,4,5
+1905,Santiago De Cuba (SCU),Antonio Maceo International Airport,Cuba,4,5
+3377,Pyongyang (FNJ),Pyongyang Sunan International Airport,North Korea,4,5
+8630,Bayannur (RLK),Bayannur Tianjitai Airport,China,4,5
+1,Goroka (GKA),Goroka Airport,Papua New Guinea,4,5
+5423,Girua (PNP),Girua Airport,Papua New Guinea,4,5
+5425,Kiunga (UNG),Kiunga Airport,Papua New Guinea,4,5
+721,Sundsvall (SDL),Sundsvall-Härnösand Airport,Sweden,4,5
+3498,Minot (MOT),Minot International Airport,United States,4,5
+2106,Bushehr (BUZ),Bushehr Airport,Iran,4,5
+2051,Kandahar (KDH),Kandahar Airport,Afghanistan,4,5
+1013,Blantyre (BLZ),Chileka International Airport,Malawi,4,5
+1963,Tongatapu (TBU),Fua'amotu International Airport,Tonga,4,5
+5954,Sayun Intl (GXF),Sayun International Airport,Yemen,4,5
+3976,Hodeidah (HOD),Hodeidah International Airport,Yemen,4,5
+2641,Arica (ARI),Chacalluta Airport,Chile,4,5
+6367,Yan'an (ENY),Yan'an Ershilipu Airport,China,4,5
+1058,Melilla (MLN),Melilla Airport,Spain,4,5
+800,East London (ELS),Ben Schoeman Airport,South Africa,4,5
+6753,Mardin (MQM),Mardin Airport,Turkey,4,5
+1728,Van (VAN),Van Ferit Melen Airport,Turkey,4,5
+4297,Tomsk (TOF),Bogashevo Airport,Russia,4,5
+1106,Sao Vicente Island (VXE),São Pedro Airport,Cape Verde,4,5
+2936,Bratsk (BTK),Bratsk Airport,Russia,4,4
+2635,Uberaba (UBA),Mário de Almeida Franco Airport,Brazil,4,4
+6727,Puvirnituq (YPX),Puvirnituq Airport,Canada,4,4
+8428,Beloyarsky (EYK),Beloyarskiy Airport,Russia,4,4
+4368,Ukhta (UCT),Ukhta Airport,Russia,4,4
+2961,Makhachkala (MCX),Uytash Airport,Russia,4,4
+4265,Vineyard Haven MA (MVY),Martha's Vineyard Airport,United States,4,4
+1412,Caen (CFR),Caen-Carpiquet Airport,France,4,4
+1289,Rodez (RDZ),Rodez-Marcillac Airport,France,4,4
+21,Sault Sainte Marie (YAM),Sault Ste Marie Airport,Canada,4,4
+28,Bagotville (YBG),CFB Bagotville,Canada,4,4
+56,Fredericton (YFC),Fredericton Airport,Canada,4,4
+2278,Hualien (HUN),Hualien Airport,Taiwan,4,4
+5552,Batna (BLJ),Batna Airport,Algeria,4,4
+237,Ghardaia (GHA),Noumérat - Moufdi Zakaria Airport,Algeria,4,4
+216,Tamanrasset (TMR),Aguenar – Hadj Bey Akhamok Airport,Algeria,4,4
+3945,Lewiston (LWS),Lewiston Nez Perce County Airport,United States,4,4
+2885,Aguadilla (BQN),Rafael Hernandez Airport,Puerto Rico,4,4
+2901,Scarborough (TAB),Tobago-Crown Point Airport,Trinidad and Tobago,4,4
+3598,Duluth (DLH),Duluth International Airport,United States,4,4
+4100,Idaho Falls (IDA),Idaho Falls Regional Airport,United States,4,4
+2911,Dzhambul (DMB),Taraz Airport,Kazakhstan,4,4
+4358,Kzyl-Orda (KZO),Kzyl-Orda Southwest Airport,Kazakhstan,4,4
+2136,Kerman (KER),Kerman Airport,Iran,4,4
+6962,Branson (BKG),Branson Airport,United States,4,4
+1439,Nimes (FNI),Nîmes-Arles-Camargue Airport,France,4,4
+364,Luebeck (LBC),Lübeck Blankensee Airport,Germany,4,4
+1202,Osijek (OSI),Osijek Airport,Croatia,4,4
+1531,Parma (PMF),Parma Airport,Italy,4,4
+3881,Youngstown (YNG),Youngstown Warren Regional Airport,United States,4,4
+5444,Nanortalik (JNN),Nanortalik Heliport,Greenland,4,4
+6758,Sege (EGM),Sege Airport,Solomon Islands,4,4
+5412,Gizo (GZO),Nusatupe Airport,Solomon Islands,4,4
+5411,Munda (MUA),Munda Airport,Solomon Islands,4,4
+2955,Abakan (ABA),Abakan Airport,Russia,4,4
+6089,Ganja (KVD),Ganja Airport,Azerbaijan,4,4
+136,Fort Smith (YSM),Fort Smith Airport,Canada,4,4
+2344,Hanamaki (HNA),Hanamaki Airport,Japan,4,4
+67,Dryden (YHD),Dryden Regional Airport,Canada,4,4
+2907,Kingstown (SVD),Argyle International Airport,Saint Vincent and the Grenadines,4,4
+5566,North Ronaldsay (NRL),North Ronaldsay Airport,United Kingdom,4,4
+930,Nosy-be (NOS),Fascene Airport,Madagascar,4,4
+932,Maroantsetra (WMN),Maroantsetra Airport,Madagascar,4,4
+2015,Hamilton (HLZ),Hamilton International Airport,New Zealand,4,4
+2024,Nelson (NSN),Nelson Airport,New Zealand,4,4
+2249,Majuro (MAJ),Marshall Islands International Airport,Marshall Islands,4,4
+71,Montreal (YHU),Montréal / Saint-Hubert Airport,Canada,4,4
+3323,Charlieville (CTL),Charleville Airport,Australia,4,4
+7128,Toowoomba (TWB),Toowoomba Airport,Australia,4,4
+6789,St-Augustin (YIF),St Augustin Airport,Canada,4,4
+625,Vagar (FAE),Vagar Airport,Faroe Islands,4,4
+2180,Abu Dhabi (AZI),Bateen Airport,United Arab Emirates,4,4
+5604,Mpumalanga (MQP),Kruger Mpumalanga International Airport,South Africa,4,4
+1625,Flores (FLW),Flores Airport,Portugal,4,4
+5890,Hiva-oa (AUQ),Hiva Oa-Atuona Airport,French Polynesia,4,4
+1991,Huahine Island (HUH),Huahine-Fare Airport,French Polynesia,4,4
+1992,Moorea (MOZ),Moorea Airport,French Polynesia,4,4
+1987,Nuku Hiva (NHV),Nuku Hiva Airport,French Polynesia,4,4
+1995,Raiatea Island (RFP),Raiatea Airport,French Polynesia,4,4
+4350,Berlevag (BVG),Berlevåg Airport,Norway,4,4
+4345,Orsta-Volda (HOV),"Ørsta-Volda Airport, Hovden",Norway,4,4
+5582,Mo i Rana (MQN),"Mo i Rana Airport, Røssvoll",Norway,4,4
+4252,Stokmarknes (SKN),Stokmarknes Skagen Airport,Norway,4,4
+5586,Sogndal (SOG),Sogndal Airport,Norway,4,4
+662,Sandnessjoen (SSJ),Sandnessjøen Airport (Stokka),Norway,4,4
+5503,Chevery (YHR),Chevery Airport,Canada,4,4
+70,Hamilton (YHM),John C. Munro Hamilton International Airport,Canada,4,4
+5544,Muskrat Dam (MSA),Muskrat Dam Airport,Canada,4,4
+5468,Bearskin Lake (XBE),Bearskin Lake Airport,Canada,4,4
+5531,Big Trout Lake (YTL),Big Trout Lake Airport,Canada,4,4
+5472,Chisasibi (YKU),Chisasibi Airport,Canada,4,4
+6241,Broken Hill (BHQ),Broken Hill Airport,Australia,4,4
+1120,Bujumbura (BJM),Bujumbura International Airport,Burundi,3,13
+3146,Port Blair (IXZ),Vir Savarkar International Airport,India,3,11
+3932,Chiang Rai (CEI),Chiang Rai International Airport,Thailand,3,11
+3089,Chandigarh (IXC),Chandigarh Airport,India,3,9
+3743,Farmington (FMN),Four Corners Regional Airport,United States,3,9
+3336,Hobart (HBA),Hobart International Airport,Australia,3,9
+3038,Agartala (IXA),Agartala Airport,India,3,8
+3142,Madurai (IXM),Madurai Airport,India,3,8
+5761,Pierre (PIR),Pierre Regional Airport,United States,3,8
+3253,Ternate (TTE),Sultan Khairun Babullah Airport,Indonesia,3,8
+3347,Kununurra (KNX),Kununurra Airport,Australia,3,8
+4214,Palmas (PMW),Brigadeiro Lysias Rodrigues Airport,Brazil,3,7
+50,Eskimo Point (YEK),Arviat Airport,Canada,3,7
+3213,Heho (HEH),Heho Airport,Burma,3,7
+3209,Bagan (NYU),Bagan Airport,Burma,3,7
+3055,Silchar (IXS),Silchar Airport,India,3,7
+3658,Bush Field (AGS),Augusta Regional At Bush Field,United States,3,7
+2792,Juliaca (JUL),Inca Manco Capac International Airport,Peru,3,7
+4115,MONTGOMERY (MGM),Montgomery Regional (Dannelly Field) Airport,United States,3,7
+4386,Jacksonville NC (OAJ),Albert J Ellis Airport,United States,3,7
+8807,Padang (PDG),Tabing Airport,Indonesia,3,7
+2299,Asahikawa (AKJ),Asahikawa Airport,Japan,3,7
+6350,Xilinhot (XIL),Xilinhot Airport,China,3,7
+2781,Pucallpa (PCL),Cap FAP David Abenzur Rengifo International Airport,Peru,3,6
+2806,Tarapoto (TPP),Cadete FAP Guillermo Del Castillo Paredes Airport,Peru,3,6
+2980,Bukhara (BHK),Bukhara Airport,Uzbekistan,3,6
+6485,Navoi (NVI),Navoi Airport,Uzbekistan,3,6
+5487,Chesterfield Inlet (YCS),Chesterfield Inlet Airport,Canada,3,6
+3057,Mohanbari (DIB),Dibrugarh Airport,India,3,6
+7192,Shaktoolik (SKK),Shaktoolik Airport,United States,3,6
+30,Campbell River (YBL),Campbell River Airport,Canada,3,6
+2509,Neuquen (NQN),Presidente Peron Airport,Argentina,3,6
+4285,Charleston (CRW),Yeager Airport,United States,3,6
+2753,Quibdo (UIB),El Caraño Airport,Colombia,3,6
+3039,Aizwal (AJL),Lengpui Airport,India,3,6
+3104,Leh (IXL),Leh Kushok Bakula Rimpochee Airport,India,3,6
+1459,Karpathos (AOK),Karpathos Airport,Greece,3,6
+4192,Kalymnos (JKL),Kalymnos Airport,Greece,3,6
+1464,Leros (LRS),Leros Airport,Greece,3,6
+3852,Alexandria (AEX),Alexandria International Airport,United States,3,6
+3775,Killeen (GRK),Robert Gray  Army Air Field Airport,United States,3,6
+3493,Lafayette (LFT),Lafayette Regional Airport,United States,3,6
+3732,Monroe (MLU),Monroe Regional Airport,United States,3,6
+3784,Santa Fe (SAF),Santa Fe Municipal Airport,United States,3,6
+1830,Poza Rico (PAZ),El Tajín National Airport,Mexico,3,6
+2097,Abadan (ABD),Abadan Airport,Iran,3,6
+2114,Bakhtaran (KSH),Shahid Ashrafi Esfahani Airport,Iran,3,6
+6382,Quzhou (JUZ),Quzhou Airport,China,3,6
+5424,Hoskins (HKN),Kimbe Airport,Papua New Guinea,3,6
+6365,Qingyang (IQN),Qingyang Airport,China,3,6
+2290,Memanbetsu (MMB),Memanbetsu Airport,Japan,3,6
+6320,Port Macquarie (PQQ),Port Macquarie Airport,Australia,3,6
+2402,Romblon (GES),General Santos International Airport,Philippines,3,5
+149,Rouyn (YUY),Rouyn Noranda Airport,Canada,3,5
+6153,Khanabad (KSQ),Karshi Khanabad Airport,Uzbekistan,3,5
+3396,Xichang (XIC),Xichang Qingshan Airport,China,3,5
+5694,Malindi (MYD),Malindi Airport,Kenya,3,5
+37,Coppermine (YCO),Kugluktuk Airport,Canada,3,5
+5495,Igloolik (YGT),Igloolik Airport,Canada,3,5
+1594,Elat (ETH),Eilat Airport,Israel,3,5
+7184,Elim (ELI),Elim Airport,United States,3,5
+2824,Barquisimeto (BRM),Barquisimeto International Airport,Venezuela,3,5
+1724,Erzurum (ERZ),Erzurum International Airport,Turkey,3,5
+78,Kamloops (YKA),Kamloops Airport,Canada,3,5
+173,Terrace (YXT),Northwest Regional Airport Terrace-Kitimat,Canada,3,5
+4045,Wassau (CWA),Central Wisconsin Airport,United States,3,5
+3713,Durango (DRO),Durango La Plata County Airport,United States,3,5
+4023,Traverse City (TVC),Cherry Capital Airport,United States,3,5
+2609,Rio Branco (RBR),Plácido de Castro Airport,Brazil,3,5
+3294,Banda Aceh (BTJ),Sultan Iskandar Muda International Airport,Indonesia,3,5
+2708,Bucaramanga (BGA),Palonegro Airport,Colombia,3,5
+2390,Miyako (MMY),Miyako Airport,Japan,3,5
+3204,Phuquoc (PQC),Phu Quoc International Airport,Vietnam,3,5
+6433,Dandong (DDG),Dandong Airport,China,3,5
+6412,Jinzhou (JNZ),Jinzhou Airport,China,3,5
+3329,Rockhampton (ROK),Rockhampton Airport,Australia,3,5
+1969,Faleolo (APW),Faleolo International Airport,Samoa,3,5
+3299,Kuantan (KUA),Kuantan Airport,Malaysia,3,5
+5702,Port Sudan (PZU),Port Sudan New International Airport,Sudan,3,5
+5994,Kushiro (KUH),Kushiro Airport,Japan,3,5
+5939,Bahawalpur (BHV),Bahawalpur Airport,Pakistan,3,5
+804,George (GRJ),George Airport,South Africa,3,5
+4291,Ballina Byron Bay (BNK),Ballina Byron Gateway Airport,Australia,3,5
+5524,The Pas (YQD),The Pas Airport,Canada,3,5
+1658,Sibiu (SBZ),Sibiu International Airport,Romania,3,5
+6255,Cloncurry (CNJ),Cloncurry Airport,Australia,3,5
+3346,Kalgoorlie (KGI),Kalgoorlie Boulder Airport,Australia,3,5
+1579,Karlovy Vary (KLV),Karlovy Vary International Airport,Czech Republic,3,5
+4153,Dalat (DLI),Lien Khuong Airport,Vietnam,3,5
+6160,Bugulma (UUA),Bugulma Airport,Russia,3,4
+442,Mariehamn (MHQ),Mariehamn Airport,Finland,3,4
+7376,Araguaina (AUX),Araguaína Airport,Brazil,3,4
+2844,Paraguana (LSP),Josefa Camejo International Airport,Venezuela,3,4
+6151,Nukus (NCU),Nukus Airport,Uzbekistan,3,4
+2053,Mazar-i-sharif (MZR),Mazar I Sharif Airport,Afghanistan,3,4
+7096,Kwigillingok (KWK),Kwigillingok Airport,United States,3,4
+7206,Quinhagak (KWN),Quinhagak Airport,United States,3,4
+4201,Dipolog (DPL),Dipolog Airport,Philippines,3,4
+4371,Naryan-Mar (NNM),Naryan Mar Airport,Russia,3,4
+69,Gjoa Haven (YHK),Gjoa Haven Airport,Canada,3,4
+183,Spence Bay (YYH),Taloyoak Airport,Canada,3,4
+7087,Emmonak (EMK),Emmonak Airport,United States,3,4
+7185,Golovin (GLV),Golovin Airport,United States,3,4
+5964,Kalskag (KLG),Kalskag Airport,United States,3,4
+7183,Brevig Mission (KTS),Brevig Mission Airport,United States,3,4
+6722,Ruby (RBY),Ruby Airport,United States,3,4
+7098,Russian Mission (RSH),Russian Mission Airport,United States,3,4
+7187,Wales (WAA),Wales Airport,United States,3,4
+6141,Izhevsk (IJK),Izhevsk Airport,Russia,3,4
+164,Cranbrook (YXC),Cranbrook/Canadian Rockies International Airport,Canada,3,4
+1692,Malatya (MLX),Malatya Tulga Airport,Turkey,3,4
+2501,Bahia Blanca (BHI),Comandante Espora Airport,Argentina,3,4
+179,Smithers (YYD),Smithers Airport,Canada,3,4
+5807,Cockburn Town (GDT),JAGS McCartney International Airport,Turks and Caicos Islands,3,4
+2706,Puerto Asis (PUU),Tres De Mayo Airport,Colombia,3,4
+1454,Kithira (KIT),Kithira Airport,Greece,3,4
+4129,Binghamton (BGM),Greater Binghamton/Edwin A Link field,United States,3,4
+4276,Erie (ERI),Erie International Tom Ridge Field,United States,3,4
+5740,Grand Island (GRI),Central Nebraska Regional Airport,United States,3,4
+3947,Ithaca (ITH),Ithaca Tompkins Regional Airport,United States,3,4
+3691,Laredo (LRD),Laredo International Airport,United States,3,4
+4048,Rochester (RST),Rochester International Airport,United States,3,4
+5768,San Luis Obispo (SBP),San Luis County Regional Airport,United States,3,4
+182,Charlottetown (YYG),Charlottetown Airport,Canada,3,4
+1956,Cockburn Town (ZSA),San Salvador Airport,Bahamas,3,4
+2566,Altamira (ATM),Altamira Airport,Brazil,3,4
+2543,Campos (CAW),Bartolomeu Lisandro Airport,Brazil,3,4
+7532,Parauapebas (CKS),Carajás Airport,Brazil,3,4
+6037,Macaé (MEA),Macaé Airport,Brazil,3,4
+6040,Santa Maria (RIA),Santa Maria Airport,Brazil,3,4
+235,Biskra (BSK),Biskra Airport,Algeria,3,4
+3270,Labuan (LBU),Labuan Airport,Malaysia,3,4
+4000,Surat Thani (URT),Surat Thani Airport,Thailand,3,4
+1820,Mexicali (MXL),General Rodolfo Sánchez Taboada International Airport,Mexico,3,4
+4061,El Calafate (FTE),El Calafate Airport,Argentina,3,4
+2471,Iguazu Falls (IGR),Cataratas Del Iguazú International Airport,Argentina,3,4
+2497,Ushuaia (USH),Malvinas Argentinas Airport,Argentina,3,4
+5672,El Aaiún (EUN),Hassan I Airport,Western Sahara,3,4
+2713,Cucuta (CUC),Camilo Daza International Airport,Colombia,3,4
+446,Oulu (OUL),Oulu Airport,Finland,3,4
+6270,Groote Eylandt (GTE),Groote Eylandt Airport,Australia,3,4
+8979,Jiagedaqi District (JGD),Jiagedaqi Airport,China,3,4
+879,Kasane (BBK),Kasane Airport,Botswana,3,4
+5419,Buka Island (BUA),Buka Airport,Papua New Guinea,3,4
+5421,Daru (DAU),Daru Airport,Papua New Guinea,3,4
+5428,Kavieng (KVG),Kavieng Airport,Papua New Guinea,3,4
+5434,Tabubil (TBG),Tabubil Airport,Papua New Guinea,3,4
+9849,Anshun (AVA),Anshun Huangguoshu Airport,China,3,4
+6795,Choibalsan (COQ),Choibalsan Airport,Mongolia,3,4
+5695,Nanyuki (NYK),Nanyuki Airport,Kenya,3,4
+1582,Ostrava (OSR),Ostrava Leos Janáček Airport,Czech Republic,3,4
+3243,Timika (TIM),Moses Kilangin Airport,Indonesia,3,4
+2642,Balmaceda (BBA),Balmaceda Airport,Chile,3,4
+4312,Copiapo (CPO),Chamonate Airport,Chile,3,4
+3415,Hilo (ITO),Hilo International Airport,United States,3,4
+3851,Lanai (LNY),Lanai Airport,United States,3,4
+794,Bloemfontein (BFN),Bram Fischer International Airport,South Africa,3,4
+2332,Kochi (KCZ),Kōchi Ryōma Airport,Japan,3,4
+4010,Uluru (AYQ),Ayers Rock Connellan Airport,Australia,3,4
+2011,Dunedin (DUD),Dunedin Airport,New Zealand,3,4
+5688,Galcaio (GLK),Galcaio Airport,Somalia,3,4
+58,Flin Flon (YFO),Flin Flon Airport,Canada,3,4
+1097,Nouadhibou (NDB),Nouadhibou International Airport,Mauritania,3,4
+5697,Tobruk (TOB),Gamal Abdel Nasser Airport,Libya,3,4
+1136,Aswan (ASW),Aswan International Airport,Egypt,3,4
+3310,Dili (DIL),Presidente Nicolau Lobato International Airport,East Timor,3,4
+5502,Hopedale (YHO),Hopedale Airport,Canada,3,4
+5492,Makkovik (YMN),Makkovik Airport,Canada,3,4
+7252,Postville (YSO),Postville Airport,Canada,3,4
+1694,Sivas (VAS),Sivas Nuri Demirağ Airport,Turkey,3,4
+6269,Gladstone (GLT),Gladstone Airport,Australia,3,4
+6316,Gove (GOV),Gove Airport,Australia,3,4
+2963,Stavropol (STW),Stavropol Shpakovskoye Airport,Russia,3,4
+1001,Bulawayo (BUQ),Joshua Mqabuko Nkomo International Airport,Zimbabwe,3,4
+990,Vilankulu (VNX),Vilankulo Airport,Mozambique,3,4
+6139,Nyagan (NYA),Nyagan Airport,Russia,3,4
+3224,Myitkyina (MYT),Myitkyina Airport,Burma,3,4
+448,Pori (POR),Pori Airport,Finland,3,3
+2535,Cascavel (CAC),Cascavel Airport,Brazil,3,3
+7380,Dourados (DOU),Dourados Airport,Brazil,3,3
+62,La Grande Riviere (YGL),La Grande Rivière Airport,Canada,3,3
+5481,Kangirsuk (YKG),Kangirsuk Airport,Canada,3,3
+5520,Inukjuak (YPH),Inukjuak Airport,Canada,3,3
+5508,Aupaluk (YPJ),Aupaluk Airport,Canada,3,3
+5529,Sanikiluaq (YSK),Sanikiluaq Airport,Canada,3,3
+5515,Umiujaq (YUD),Umiujaq Airport,Canada,3,3
+68,Holman Island (YHI),Ulukhaktok Holman Airport,Canada,3,3
+72,Hay River (YHY),Hay River / Merlyn Carter Airport,Canada,3,3
+147,Repulse Bay (YUT),Repulse Bay Airport,Canada,3,3
+6717,Kaltag (KAL),Kaltag Airport,United States,3,3
+7207,Kotlik (KOT),Kotlik Airport,United States,3,3
+7111,Nulato (NUL),Nulato Airport,United States,3,3
+6142,Kirov (KVX),Pobedilovo Airport,Russia,3,3
+4377,Uraj (URJ),Uray Airport,Russia,3,3
+7275,Bella Bella (ZEL),Denny Island Airport,Canada,3,3
+2488,Esquel (EQS),Brigadier Antonio Parodi Airport,Argentina,3,3
+6839,Allakaket (AET),Allakaket Airport,United States,3,3
+5996,Saga (HSG),Saga Airport,Japan,3,3
+5737,New Bedford (EWB),New Bedford Regional Airport,United States,3,3
+180,Fort Nelson (YYE),Fort Nelson Airport,Canada,3,3
+1285,Castres (DCM),Castres-Mazamet Airport,France,3,3
+65,Iles De La Madeleine (YGR),Îles-de-la-Madeleine Airport,Canada,3,3
+112,Red Deer Industrial (YQF),Red Deer Regional Airport,Canada,3,3
+113,Windsor (YQG),Windsor Airport,Canada,3,3
+125,Gander (YQX),Gander International Airport,Canada,3,3
+135,St. John (YSJ),Saint John Airport,Canada,3,3
+7364,Cabo Frio (CFB),Cabo Frio Airport,Brazil,3,3
+2547,Caxias Do Sul (CXJ),Hugo Cantergiani Regional Airport,Brazil,3,3
+2570,Ipatinga (IPN),Usiminas Airport,Brazil,3,3
+8238,Bauru (JTC),Bauru - Arealva Airport,Brazil,3,3
+888,Bangui (BGF),Bangui M'Poko International Airport,Central African Republic,3,3
+1438,Hyeres (TLN),Toulon-Hyères Airport,France,3,3
+5670,Dakhla (VIL),Dakhla Airport,Western Sahara,3,3
+8845,Yongzhou (LLF),Lingling Airport,China,3,3
+6943,Mohe County (OHE),Gu-Lian Airport,China,3,3
+3958,Palanga (PLQ),Palanga International Airport,Lithuania,3,3
+1033,Bunia (BUX),Bunia Airport,Congo (Kinshasa),3,3
+1036,Goma (GOM),Goma International Airport,Congo (Kinshasa),3,3
+1042,Kananga (KGA),Kananga Airport,Congo (Kinshasa),3,3
+1903,Cayo Largo del Sur (CYO),Vilo Acuña International Airport,Cuba,3,3
+5433,Tari (TIZ),Tari Airport,Papua New Guinea,3,3
+1904,Camaguey (CMW),Ignacio Agramonte International Airport,Cuba,3,3
+3872,Casper (CPR),Casper-Natrona County International Airport,United States,3,3
+4296,Gillette (GCC),Gillette Campbell County Airport,United States,3,3
+3543,Lincoln (LNK),Lincoln Airport,United States,3,3
+5766,Rock Springs (RKS),Southwest Wyoming Regional Airport,United States,3,3
+948,Huambo (NOV),Nova Lisboa Airport,Angola,3,3
+959,Lubango (SDD),Lubango Airport,Angola,3,3
+953,Menongue (SPP),Menongue Airport,Angola,3,3
+973,Sao Tome (TMS),São Tomé International Airport,Sao Tome and Principe,3,3
+6088,Kostanay (KSN),Kostanay West Airport,Kazakhstan,3,3
+2918,Semiplatinsk (PLX),Semipalatinsk Airport,Kazakhstan,3,3
+2916,Uralsk (URA),Uralsk Airport,Kazakhstan,3,3
+660,Stord (SRP),Stord Airport,Norway,3,3
+6047,Esmeraldas (ESM),General Rivadeneira Airport,Ecuador,3,3
+1112,Dire Dawa (DIR),Aba Tenna Dejazmach Yilma International Airport,Ethiopia,3,3
+264,Enugu (ENU),Akanu Ibiam International Airport,Nigeria,3,3
+7417,Jijiga (JIJ),Wilwal International Airport,Ethiopia,3,3
+1117,Lalibella (LLI),Lalibella Airport,Ethiopia,3,3
+1118,Makale (MQX),Mekele Airport,Ethiopia,3,3
+1510,Lampedusa (LMP),Lampedusa Airport,Italy,3,3
+1511,Pantelleria (PNL),Pantelleria Airport,Italy,3,3
+5878,Savusavu (SVU),Savusavu Airport,Fiji,3,3
+1965,Tarawa (TRW),Bonriki International Airport,Kiribati,3,3
+5875,Matei (TVU),Matei Airport,Fiji,3,3
+5591,Bydgoszcz (BZG),Bydgoszcz Ignacy Jan Paderewski Airport,Poland,3,3
+1309,Dole (DLE),Dole-Tavaux Airport,France,3,3
+1405,Dinard (DNR),Dinard-Pleurtuit-Saint-Malo Airport,France,3,3
+1473,Patras (GPA),Araxos Airport,Greece,3,3
+441,Lappeenranta (LPP),Lappeenranta Airport,Finland,3,3
+726,Skelleftea (SFT),Skellefteå Airport,Sweden,3,3
+733,Vasteras (VST),Stockholm Västerås Airport,Sweden,3,3
+5730,Clarksburg (CKB),North Central West Virginia Airport,United States,3,3
+7579,Provo (PVU),Provo Municipal Airport,United States,3,3
+8082,Baise (AEB),Baise Youjiang Airport,China,3,3
+6744,Wuzhou (WUZ),Wuzhou Changzhoudao Airport,China,3,3
+2060,Al-ahsa (HOF),Al Ahsa Airport,Saudi Arabia,3,3
+3997,Aasiaat (JEG),Aasiaat Airport,Greenland,3,3
+5447,Sisimiut (JHS),Sisimiut Airport,Greenland,3,3
+5445,Narsaq (JNS),Narsaq Heliport,Greenland,3,3
+5446,Qaanaaq (NAQ),Qaanaaq Airport,Greenland,3,3
+3860,Unalaska (DUT),Unalaska Airport,United States,3,3
+5593,Östersund (OSD),Åre Östersund Airport,Sweden,3,3
+6148,Andizhan (AZN),Andizhan Airport,Uzbekistan,3,3
+5409,Kirakira (IRA),Ngorangora Airport,Solomon Islands,3,3
+4347,ST MARY\'S (ISC),St. Mary's Airport,United Kingdom,3,3
+5794,Banja Luka (BNX),Banja Luka International Airport,Bosnia and Herzegovina,3,3
+2341,Yamagata (GAJ),Yamagata Airport,Japan,3,3
+3257,Fak Fak (FKQ),Fakfak Airport,Indonesia,3,3
+3258,Kaimana (KNG),Kaimana Airport,Indonesia,3,3
+3242,Nabire (NBX),Nabire Airport,Indonesia,3,3
+115,Kenora (YQK),Kenora Airport,Canada,3,3
+2917,Pavlodar (PWQ),Pavlodar Airport,Kazakhstan,3,3
+9824,Zouerat (OUZ),Tazadit Airport,Mauritania,3,3
+5567,Papa Westray (PPW),Papa Westray Airport,United Kingdom,3,3
+927,Antalaha (ANM),Antsirabato Airport,Madagascar,3,3
+920,Sainte Marie (SMS),Sainte Marie Airport,Madagascar,3,3
+933,Sambava (SVB),Sambava Airport,Madagascar,3,3
+943,Toliara (TLE),Toliara Airport,Madagascar,3,3
+6219,Lawas (LWY),Lawas Airport,Malaysia,3,3
+5897,Craig Cove (CCV),Craig Cove Airport,Vanuatu,3,3
+5918,Ipota (IPA),Ipota Airport,Vanuatu,3,3
+5904,Lonorore (LNE),Lonorore Airport,Vanuatu,3,3
+5893,Ablow (MTV),Mota Lava Airport,Vanuatu,3,3
+5894,Sola (SLH),Sola Airport,Vanuatu,3,3
+5895,Loh/Linua (TOH),Torres Airstrip,Vanuatu,3,3
+5910,Ambryn Island (ULB),Uléi Airport,Vanuatu,3,3
+5906,Gaua Island (ZGU),Gaua Island Airport,Vanuatu,3,3
+7384,Joacaba (JCB),Santa Terezinha Airport,Brazil,3,3
+5747,Latrobe (LBE),Arnold Palmer Regional Airport,United States,3,3
+1052,Hierro (VDE),Hierro Airport,Spain,3,3
+2037,Woodbourne (BHE),Woodbourne Airport,New Zealand,3,3
+3359,Norfolk Island (NLK),Norfolk Island International Airport,Norfolk Island,3,3
+4095,NAPIER (NPE),Hawke's Bay Airport,New Zealand,3,3
+2023,New Plymouth (NPL),New Plymouth Airport,New Zealand,3,3
+2031,Rotorua (ROT),Rotorua Regional Airport,New Zealand,3,3
+2034,Tauranga (TRG),Tauranga Airport,New Zealand,3,3
+4076,Nauru (INU),Nauru International Airport,Nauru,3,3
+3681,Cincinnati (LUK),Cincinnati Municipal Airport Lunken Field,United States,3,3
+6775,Bonaventure (YVB),Bonaventure Airport,Canada,3,3
+24,St. Anthony (YAY),St. Anthony Airport,Canada,3,3
+5485,Lourdes-De-Blanc-Sablon (YBX),Lourdes de Blanc Sablon Airport,Canada,3,3
+1729,Batman (BAL),Batman Airport,Turkey,3,3
+1723,Erzincan (ERC),Erzincan Airport,Turkey,3,3
+5798,Kahramanmaras (KCM),Kahramanmaraş Airport,Turkey,3,3
+6782,Mus (MSR),Muş Airport,Turkey,3,3
+1441,St.-pierre (FSP),St Pierre Airport,Saint Pierre and Miquelon,3,3
+2203,Gwadar (GWD),Gwadar International Airport,Pakistan,3,3
+2222,Rahim Yar Khan (RYK),Shaikh Zaid Airport,Pakistan,3,3
+5436,Vanimo (VAI),Vanimo Airport,Papua New Guinea,3,3
+6183,Gan Island (GAN),Gan International Airport,Maldives,3,3
+6262,Doomadgee (DMD),Doomadgee Airport,Australia,3,3
+6304,Mornington Island (ONG),Mornington Island Airport,Australia,3,3
+6285,Lord Howe Island (LDH),Lord Howe Island Airport,Australia,3,3
+3118,Savannakhet (ZVK),Savannakhet Airport,Laos,3,3
+4353,Anapa (AAQ),Anapa Vityazevo Airport,Russia,3,3
+6778,Walvis Bay (WVB),Walvis Bay Airport,Namibia,3,3
+1968,Wallis (WLS),Hihifo Airport,Wallis and Futuna,3,3
+6338,Burnie (BWT),Wynyard Airport,Australia,3,3
+2061,El-baha (ABT),Al Baha Airport,Saudi Arabia,3,3
+2062,Bisha (BHH),Bisha Airport,Saudi Arabia,3,3
+2075,Nejran (EAM),Nejran Airport,Saudi Arabia,3,3
+5645,Windhoek (ERS),Eros Airport,Namibia,3,3
+5796,Kars (KSY),Kars Airport,Turkey,3,3
+6296,Maningrida (MNG),Maningrida Airport,Australia,3,3
+976,Inhambane (INH),Inhambane Airport,Mozambique,3,3
+986,Quelimane (UEL),Quelimane Airport,Mozambique,3,3
+2000,Lifou (LIF),Lifou Airport,New Caledonia,3,3
+4384,Arcata CA (ACV),California Redwood Coast-Humboldt County Airport,United States,3,3
+2251,Kwajalein (KWA),Bucholz Army Air Field,Marshall Islands,3,3
+2255,Pohnpei (PNI),Pohnpei International Airport,Micronesia,3,3
+9229,Sigiriya (GIU),Sigiriya Air Force Base,Sri Lanka,3,3
+6194,Pleiku (PXU),Pleiku Airport,Vietnam,3,3
+6191,Can Tho (VCA),Can Tho International Airport,Vietnam,3,3
+1994,Maupiti (MAU),Maupiti Airport,French Polynesia,3,3
+1986,Takaroa (TKX),Takaroa Airport,French Polynesia,3,3
+1972,Tubuai (TUB),Tubuai Airport,French Polynesia,3,3
+5892,Ua Huka (UAH),Ua Huka Airport,French Polynesia,3,3
+5891,Ua Pou (UAP),Ua Pou Airport,French Polynesia,3,3
+1978,Manihi (XMH),Manihi Airport,French Polynesia,3,3
+631,Andoya (ANX),Andøya Airport,Norway,3,3
+4326,Honningsvag (HVG),Valan Airport,Norway,3,3
+5580,Leknes (LKN),Leknes Airport,Norway,3,3
+5581,Namsos (OSY),Namsos Høknesøra Airport,Norway,3,3
+5583,Rørvik (RVK),"Rørvik Airport, Ryum",Norway,3,3
+5587,Svolvær (SVJ),Svolvær Helle Airport,Norway,3,3
+5589,Vardø (VAW),"Vardø Airport, Svartnes",Norway,3,3
+5466,Wunnumin Lake (WNN),Wunnumin Lake Airport,Canada,3,3
+5489,Fort Severn (YER),Fort Severn Airport,Canada,3,3
+5491,Fort Hope (YFH),Fort Hope Airport,Canada,3,3
+5548,Sandy Lake (ZSJ),Sandy Lake Airport,Canada,3,3
+91,Moosonee (YMO),Moosonee Airport,Canada,3,3
+5514,Chibougamau (YMT),Chapais Airport,Canada,3,3
+6294,Merimbula (MIM),Merimbula Airport,Australia,3,3
+275,Port Hartcourt (PHC),Port Harcourt International Airport,Nigeria,2,8
+3023,Udaipur (UDR),Maharana Pratap Airport,India,2,7
+9026,Lensk (ULK),Lensk Airport,Russia,2,6
+7373,Barreiras (BRA),Barreiras Airport,Brazil,2,6
+6788,Vieques Island (VQS),Vieques Airport,Puerto Rico,2,6
+3002,Bhopal (BHO),Raja Bhoj International Airport,India,2,6
+3097,Jodhpur (JDH),Jodhpur Airport,India,2,6
+6404,Aksu (AKU),Aksu Airport,China,2,6
+7073,Alamosa (ALS),San Luis Valley Regional Bergman Field,United States,2,6
+3804,Cheyenne (CYS),Cheyenne Regional Jerry Olson Field,United States,2,6
+5733,Dodge City (DDC),Dodge City Regional Airport,United States,2,6
+4341,Liberal (LBL),Liberal Mid-America Regional Airport,United States,2,6
+7078,Show Low (SOW),Show Low Regional Airport,United States,2,6
+3287,Jambi (DJB),Sultan Thaha Airport,Indonesia,2,6
+6402,Nyingchi (LZY),Nyingchi Airport,China,2,5
+2422,Tacloban (TAC),Daniel Z. Romualdez Airport,Philippines,2,5
+5534,Whale Cove (YXN),Whale Cove Airport,Canada,2,5
+3001,Baroda (BDQ),Vadodara Airport,India,2,5
+162,Williams Lake (YWL),Williams Lake Airport,Canada,2,5
+3092,Dehra Dun (DED),Dehradun Airport,India,2,5
+2996,Aurangabad (IXU),Aurangabad Airport,India,2,5
+3950,Daytona Beach (DAB),Daytona Beach International Airport,United States,2,5
+3730,New Bern (EWN),Coastal Carolina Regional Airport,United States,2,5
+3437,Fort Smith (FSM),Fort Smith Regional Airport,United States,2,5
+3671,Melbourne (MLB),Melbourne International Airport,United States,2,5
+3296,Alor Setar (AOR),Sultan Abdul Halim Airport,Malaysia,2,5
+462,Vaasa (VAA),Vaasa Airport,Finland,2,5
+9845,Daqing (DQA),Saertu Airport,China,2,5
+3288,Bengkulu (BKS),Fatmawati Soekarno Airport,Indonesia,2,5
+6223,Bandar Lampung-Sumatra Island (TKG),Radin Inten II (Branti) Airport,Indonesia,2,5
+3325,Maroochydore (MCY),Sunshine Coast Airport,Australia,2,5
+718,Kramfors (KRF),Kramfors Sollefteå Airport,Sweden,2,4
+719,Lycksele (LYC),Lycksele Airport,Sweden,2,4
+729,Vilhelmina (VHM),Vilhelmina Airport,Sweden,2,4
+4200,Butuan (BXU),Bancasi Airport,Philippines,2,4
+2425,Dumaguete (DGT),Sibulan Airport,Philippines,2,4
+4203,Legazpi (LGP),Legazpi City International Airport,Philippines,2,4
+2426,Caticlan (MPH),Godofredo P. Ramos Airport,Philippines,2,4
+4204,Ozamis (OZC),Labo Airport,Philippines,2,4
+1944,Governor's Harbor (GHB),Governor's Harbour Airport,Bahamas,2,4
+2879,St. Martin (SFG),L'Espérance Airport,Guadeloupe,2,4
+6435,Panzhihua (PZI),Bao'anying Airport,China,2,4
+5847,Puerto Jimenez (PJM),Puerto Jimenez Airport,Costa Rica,2,4
+5844,Nicoya (TNO),Cabo Velas Airport,Costa Rica,2,4
+1889,Quepos (XQP),Quepos Managua Airport,Costa Rica,2,4
+1144,Lamu (LAU),Manda Airstrip,Kenya,2,4
+40,Clyde River (YCY),Clyde River Airport,Canada,2,4
+148,Hall Beach (YUX),Hall Beach Airport,Canada,2,4
+170,Pangnirtung (YXP),Pangnirtung Airport,Canada,2,4
+7177,Ambler (ABL),Ambler Airport,United States,2,4
+7178,Buckland (BKC),Buckland Airport,United States,2,4
+6755,Deering (DRG),Deering Airport,United States,2,4
+6715,Gambell (GAM),Gambell Airport,United States,2,4
+7179,Kiana (IAN),Bob Baker Memorial Airport,United States,2,4
+7180,Kobuk (OBU),Kobuk Airport,United States,2,4
+7181,Noorvik (ORV),Robert (Bob) Curtis Memorial Airport,United States,2,4
+7191,St. Michael (SMK),St Michael Airport,United States,2,4
+6724,Savoonga (SVA),Savoonga Airport,United States,2,4
+7188,White Mountain (WMO),White Mountain Airport,United States,2,4
+6080,Spanish Town (VIJ),Virgin Gorda Airport,British Virgin Islands,2,4
+127,Quesnel (YQZ),Quesnel Airport,Canada,2,4
+2726,Carepa (APO),Antonio Roldan Betancourt Airport,Colombia,2,4
+4190,Astypalaia (JTY),Astypalaia Airport,Greece,2,4
+1461,Kasos (KSJ),Kasos Airport,Greece,2,4
+2772,Yacuiba (BYC),Yacuiba Airport,Bolivia,2,4
+3838,Watertown (ART),Watertown International Airport,United States,2,4
+4049,Champaign (CMI),University of Illinois Willard Airport,United States,2,4
+3719,Columbia (COU),Columbia Regional Airport,United States,2,4
+8314,Hilton Head Island (HHH),Hilton Head Airport,United States,2,4
+4050,Manhattan (MHK),Manhattan Regional Airport,United States,2,4
+3642,Salisbury (SBY),Salisbury Ocean City Wicomico Regional Airport,United States,2,4
+122,Grande Prairie (YQU),Grande Prairie Airport,Canada,2,4
+2603,Pelotas (PET),João Simões Lopes Neto International Airport,Brazil,2,4
+2748,Santa Marta (SMR),Simón Bolívar International Airport,Colombia,2,4
+6188,Haiphong (HPH),Cat Bi International Airport,Vietnam,2,4
+6409,Yining (YIN),Yining Airport,China,2,4
+2252,Kiritimati (CXI),Cassidy International Airport,Kiribati,2,4
+1247,Valladolid (VLL),Valladolid Airport,Spain,2,4
+5999,Fukushima (FKS),Fukushima Airport,Japan,2,4
+3241,Biak (BIK),Frans Kaisiepo Airport,Indonesia,2,4
+3914,Ende (ENE),Ende (H Hasan Aroeboesman) Airport,Indonesia,2,4
+3247,Gorontalo (GTO),Jalaluddin Airport,Indonesia,2,4
+3890,Kendari (KDI),Wolter Monginsidi Airport,Indonesia,2,4
+3917,Labuhan Bajo (LBJ),Komodo Airport,Indonesia,2,4
+3904,Tanjung Pandan (TJQ),Buluh Tumbang (H A S Hanandjoeddin) Airport,Indonesia,2,4
+5963,Haines (HNS),Haines Airport,United States,2,4
+820,Johannesburg (HLA),Lanseria Airport,South Africa,2,4
+4305,Ciudad del Este (AGT),Guarani International Airport,Paraguay,2,4
+5686,Bosaso (BSA),Bosaso Airport,Somalia,2,4
+2361,Kwangju (KWJ),Gwangju Airport,South Korea,2,4
+2304,Fukue (FUJ),Fukue Airport,Japan,2,4
+5488,Nain (YDP),Nain Airport,Canada,2,4
+3333,Albury (ABX),Albury Airport,Australia,2,4
+3356,Coff's Harbour (CFS),Coffs Harbour Airport,Australia,2,4
+2861,Santo Domingo (STD),Mayor Buenaventura Vivas International Airport,Venezuela,2,4
+2852,Maturin (MUN),Maturín Airport,Venezuela,2,4
+1634,Pico (PIX),Pico Airport,Portugal,2,4
+3201,Hue (HUI),Phu Bai Airport,Vietnam,2,4
+2808,Puerto Maldonado (PEM),Padre Aldamiz International Airport,Peru,2,3
+2670,Coca (OCC),Francisco De Orellana Airport,Ecuador,2,3
+435,Kruunupyy (KOK),Kokkola-Pietarsaari Airport,Finland,2,3
+6016,Sangley Point (SUG),Surigao Airport,Philippines,2,3
+7367,Sinop (OPS),Presidente João Batista Figueiredo Airport,Brazil,2,3
+1789,Ciudad Del Carmen (CME),Ciudad del Carmen International Airport,Mexico,2,3
+1786,Huatulco (HUX),Bahías de Huatulco International Airport,Mexico,2,3
+6712,Anaktuvuk Pass (AKP),Anaktuvuk Pass Airport,United States,2,3
+7217,Akiak (AKI),Akiak Airport,United States,2,3
+6960,Chefornak (CYF),Chefornak Airport,United States,2,3
+7093,Eek (EEK),Eek Airport,United States,2,3
+7213,Kongiganak (KKH),Kongiganak Airport,United States,2,3
+7201,Kipnuk (KPN),Kipnuk Airport,United States,2,3
+7095,Kwethluk (KWT),Kwethluk Airport,United States,2,3
+8199,Nightmute (NME),Nightmute Airport,United States,2,3
+8200,Toksook Bay (OOK),Toksook Bay Airport,United States,2,3
+6731,La Fortuna/San Carlos (FON),Arenal Airport,Costa Rica,2,3
+1879,Golfito (GLF),Golfito Airport,Costa Rica,2,3
+1138,Eldoret (EDL),Eldoret International Airport,Kenya,2,3
+1140,Kisumu (KIS),Kisumu Airport,Kenya,2,3
+4199,Busuanga (USU),Francisco B. Reyes Airport,Philippines,2,3
+6777,Punta del Este (PDP),Capitan Corbeta CA Curbelo International Airport,Uruguay,2,3
+75,Pond Inlet (YIO),Pond Inlet Airport,Canada,2,3
+140,Cape Dorset (YTE),Cape Dorset Airport,Canada,2,3
+4024,Flores (FRS),Mundo Maya International Airport,Guatemala,2,3
+1605,Tel-aviv (SDV),Sde Dov Airport,Israel,2,3
+3235,Sittwe (AKY),Sittwe Airport,Burma,2,3
+6713,Anvik (ANV),Anvik Airport,United States,2,3
+3610,Cordova (CDV),Merle K (Mudhole) Smith Airport,United States,2,3
+5962,Holy Cross (HCR),Holy Cross Airport,United States,2,3
+6719,Kivalina (KVL),Kivalina Airport,United States,2,3
+6723,Shishmaref (SHH),Shishmaref Airport,United States,2,3
+7090,Shageluk (SHX),Shageluk Airport,United States,2,3
+7186,Teller (TLA),Teller Airport,United States,2,3
+6725,Noatak (WTK),Noatak Airport,United States,2,3
+2508,Mar Del Plata (MDQ),Ástor Piazzola International Airport,Argentina,2,3
+1153,Kufra (AKF),Kufra Airport,Libya,2,3
+2732,Mitu (MVP),Fabio Alberto Leon Bentley Airport,Colombia,2,3
+2738,Puerto Carreno (PCR),German Olano Airport,Colombia,2,3
+6054,Puerto Inírida (PDA),Obando Airport,Colombia,2,3
+2742,Pasto (PSO),Antonio Narino Airport,Colombia,2,3
+1446,Alexandroupolis (AXD),Dimokritos Airport,Greece,2,3
+4191,Ikaria (JIK),Ikaria Airport,Greece,2,3
+1482,Skiros (SKU),Skiros Airport,Greece,2,3
+3738,Brownsville (BRO),Brownsville South Padre Island International Airport,United States,2,3
+3715,College Station (CLL),Easterwood Field,United States,2,3
+3513,Lake Charles (LCH),Lake Charles Regional Airport,United States,2,3
+4044,La Crosse (LSE),La Crosse Municipal Airport,United States,2,3
+3675,Gwinn (MQT),Sawyer International Airport,United States,2,3
+3848,Tyler (TYR),Tyler Pounds Regional Airport,United States,2,3
+79,Waterloo (YKF),Waterloo Airport,Canada,2,3
+3596,Yuma (YUM),Yuma MCAS/Yuma International Airport,United States,2,3
+2556,Fernando Do Noronha (FEN),Fernando de Noronha Airport,Brazil,2,3
+2587,Montes Claros (MOC),Mário Ribeiro Airport,Brazil,2,3
+2615,Sao Jose Dos Campos (SJK),Professor Urbano Ernesto Stumpf Airport,Brazil,2,3
+3009,Jabalpur (JLR),Jabalpur Airport,India,2,3
+3022,Surat (STV),Surat Airport,India,2,3
+3134,Vijayawada (VGA),Vijayawada Airport,India,2,3
+1808,Colima (CLQ),Licenciado Miguel de la Madrid Airport,Mexico,2,3
+1802,Tepic (TPQ),Amado Nervo National Airport,Mexico,2,3
+3460,Dillingham (DLG),Dillingham Airport,United States,2,3
+3856,Sitka (SIT),Sitka Rocky Gutierrez Airport,United States,2,3
+3426,St. Paul Island (SNP),St Paul Island Airport,United States,2,3
+3428,Point Barrow (STG),St George Airport,United States,2,3
+5671,Essadouira (ESU),Mogador Airport,Morocco,2,3
+2724,Ibague (IBE),Perales Airport,Colombia,2,3
+2731,Monteria (MTR),Los Garzones Airport,Colombia,2,3
+430,Jyvaskyla (JYV),Jyvaskyla Airport,Finland,2,3
+522,Teesside (MME),Durham Tees Valley Airport,United Kingdom,2,3
+6410,Heihe (HEK),Heihe Airport,China,2,3
+7519,Zhijiang (HJJ),Zhijiang Airport,China,2,3
+6396,Bangda (BPX),Qamdo Bangda Airport,China,2,3
+6772,Chaoyang (CHG),Chaoyang Airport,China,2,3
+5431,Moro (MXH),Moro Airport,Papua New Guinea,2,3
+9844,Anshan (AOG),Anshan Air Base,China,2,3
+7508,Liping (HZH),Liping Airport,China,2,3
+6378,Zhaotong (ZAT),Zhaotong Airport,China,2,3
+5597,Ängelholm (AGH),Ängelholm-Helsingborg Airport,Sweden,2,3
+707,Kalkmar (KLR),Kalmar Airport,Sweden,2,3
+685,Ronneby (RNB),Ronneby Airport,Sweden,2,3
+3170,Phitsanulok (PHS),Phitsanulok Airport,Thailand,2,3
+3937,Ubon Ratchathani (UBP),Ubon Ratchathani Airport,Thailand,2,3
+946,Cabinda (CAB),Cabinda Airport,Angola,2,3
+958,Soyo (SZA),Soyo Airport,Angola,2,3
+724,Kiruna (KRN),Kiruna Airport,Sweden,2,3
+658,Svalbard (LYR),"Svalbard Airport, Longyear",Norway,2,3
+5935,Ardabil (ADU),Ardabil Airport,Iran,2,3
+5936,Uromiyeh (OMH),Urmia Airport,Iran,2,3
+2671,Cuenca (CUE),Mariscal Lamar Airport,Ecuador,2,3
+6773,Samburu South (UAS),Buffalo Spring,Kenya,2,3
+5721,Watertown (ATY),Watertown Regional Airport,United States,2,3
+3924,Bima (BMU),Muhammad Salahuddin Airport,Indonesia,2,3
+3894,Malang (MLG),Abdul Rachman Saleh Airport,Indonesia,2,3
+3911,Palangkaraya (PKY),Tjilik Riwut Airport,Indonesia,2,3
+6204,Waikabubak-Sumba Island (TMC),Tambolaka Airport,Indonesia,2,3
+7987,Mackenzie British Columbia (YZY),Mackenzie Airport,Canada,2,3
+1958,Aitutaki (AIT),Aitutaki Airport,Cook Islands,2,3
+2664,Temuco (ZCO),Maquehue Airport,Chile,2,3
+3705,Molokai (MKK),Molokai Airport,United States,2,3
+7205,Klawock (KLW),Klawock Airport,United States,2,3
+1242,San Sebastian (EAS),San Sebastian Airport,Spain,2,3
+6212,Langgur-Kei Islands (LUV),Dumatumbun Airport,Indonesia,2,3
+5960,Gustavus (GST),Gustavus Airport,United States,2,3
+7142,Hoonah (HNH),Hoonah Airport,United States,2,3
+5961,Skagway (SGY),Skagway Airport,United States,2,3
+2296,Yamaguchi (UBJ),Yamaguchi Ube Airport,Japan,2,3
+3328,Prosserpine (PPP),Proserpine Whitsunday Coast Airport,Australia,2,3
+3913,Maumere (MOF),Maumere(Wai Oti) Airport,Indonesia,2,3
+1895,Cap Haitien (CAP),Cap Haitien International Airport,Haiti,2,3
+6007,Sacheon (HIN),Sacheon Air Base/Airport,South Korea,2,3
+2380,Pohang (KPO),Pohang Airport (G-815/K-3),South Korea,2,3
+2365,Yeosu (RSU),Yeosu Airport,South Korea,2,3
+2374,Ulsan (USN),Ulsan Airport,South Korea,2,3
+5699,Al Bayda' (LAQ),La Abraq Airport,Libya,2,3
+929,Mahajanga (MJN),Amborovy Airport,Madagascar,2,3
+5811,La Isabela (JBQ),La Isabela International Airport,Dominican Republic,2,3
+2297,Tsushima (TSJ),Tsushima Airport,Japan,2,3
+6235,Albany (ALH),Albany Airport,Australia,2,3
+9090,Brusselton (BQB),Busselton Regional Airport,Australia,2,3
+6266,Esperance (EPR),Esperance Airport,Australia,2,3
+7255,Havre-Saint-Pierre (YGV),Havre St Pierre Airport,Canada,2,3
+1691,Konya (KYA),Konya Airport,Turkey,2,3
+5857,Arthur's Town (ATC),Arthur's Town Airport,Bahamas,2,3
+6324,Roma (RMA),Roma Airport,Australia,2,3
+3358,Dubbo (DBO),Dubbo City Regional Airport,Australia,2,3
+6301,Moranbah (MOV),Moranbah Airport,Australia,2,3
+3363,Wagga Wagga (WGA),Wagga Wagga City Airport,Australia,2,3
+6072,El Vigía (VIG),Juan Pablo Pérez Alfonso Airport,Venezuela,2,3
+1546,Rimini (RMI),Federico Fellini International Airport,Italy,2,3
+2956,Barnaul (BAX),Barnaul Airport,Russia,2,3
+2957,Kemorovo (KEJ),Kemerovo Airport,Russia,2,3
+6193,Phucat (UIH),Phu Cat Airport,Vietnam,2,3
+247,Bobo-dioulasso (BOY),Bobo Dioulasso Airport,Burkina Faso,2,2
+688,Joenkoeping (JKG),Jönköping Airport,Sweden,2,2
+5595,Karlstad (KSD),Karlstad Airport,Sweden,2,2
+5726,Burlington (BRL),Southeast Iowa Regional Airport,United States,2,2
+4042,Decatur (DEC),Decatur Airport,United States,2,2
+5506,Akulivik (AKV),Akulivik Airport,Canada,2,2
+5504,Ivujivik (YIK),Ivujivik Airport,Canada,2,2
+5499,Quaqtaq (YQC),Quaqtaq Airport,Canada,2,2
+6728,Tasiujaq (YTQ),Tasiujaq Airport,Canada,2,2
+7253,Kangiqsujuaq (YWB),Kangiqsujuaq (Wakeham Bay) Airport,Canada,2,2
+5535,Salluit (YZG),Salluit Airport,Canada,2,2
+1679,Altenrhein (ACH),St Gallen Altenrhein Airport,Switzerland,2,2
+6958,Lewisburg (LWB),Greenbrier Valley Airport,United States,2,2
+3754,Macon (MCN),Middle Georgia Regional Airport,United States,2,2
+5773,Tupelo (TUP),Tupelo Regional Airport,United States,2,2
+9311,Xiahe city (GXH),Gannan Xiahe Airport,China,2,2
+8043,Zhongwei (ZHY),Zhongwei Shapotou Airport,China,2,2
+3073,Saidpur (SPD),Saidpur Airport,Bangladesh,2,2
+128,Resolute (YRB),Resolute Bay Airport,Canada,2,2
+7105,Chalkyitsik (CIK),Chalkyitsik Airport,United States,2,2
+7115,Beaver (WBQ),Beaver Airport,United States,2,2
+7097,Marshall (MLL),Marshall Don Hunter Sr Airport,United States,2,2
+1865,Bocas Del Toro (BOC),Bocas Del Toro International Airport,Panama,2,2
+2401,Pagadian (PAG),Pagadian Airport,Philippines,2,2
+4369,Usinsk (USK),Usinsk Airport,Russia,2,2
+139,Sachs Harbour (YSY),Sachs Harbour (David Nasogaluak Jr. Saaryuaq) Airport,Canada,2,2
+3223,Myeik (MGZ),Myeik Airport,Burma,2,2
+3236,Thandwe (SNW),Thandwe Airport,Burma,2,2
+6197,Dawei (TVY),Dawei Airport,Burma,2,2
+8225,Arctic Bay (YAB),Old Arctic Bay Airport,Canada,2,2
+7220,Wainwright (AIN),Wainwright Airport,United States,2,2
+6714,Atqasuk (ATK),Atqasuk Edward Burnell Sr Memorial Airport,United States,2,2
+7199,Alakanuk (AUK),Alakanuk Airport,United States,2,2
+3411,Barter Island (BTI),Barter Island LRRS Airport,United States,2,2
+6716,Hooper Bay (HPB),Hooper Bay Airport,United States,2,2
+7208,Koyukuk (KYU),Koyukuk Airport,United States,2,2
+5966,Mountain Village (MOU),Mountain Village Airport,United States,2,2
+7092,Nuiqsut (NUI),Nuiqsut Airport,United States,2,2
+3414,Point Lay (PIZ),Point Lay LRRS Airport,United States,2,2
+7240,Sleetmute (SLQ),Sleetmute Airport,United States,2,2
+5968,Chevak (VAK),Chevak Airport,United States,2,2
+1867,David (DAV),Enrique Malek International Airport,Panama,2,2
+6162,Cheboksary (CSY),Cheboksary Airport,Russia,2,2
+6146,Kurgan (KRO),Kurgan Airport,Russia,2,2
+2969,Magnetiogorsk (MQF),Magnitogorsk International Airport,Russia,2,2
+6166,Saransk (SKX),Saransk Airport,Russia,2,2
+7003,Ulyanovsk (ULV),Ulyanovsk Baratayevka Airport,Russia,2,2
+6159,Vorkuta (VKT),Vorkuta Airport,Russia,2,2
+6738,Bella Coola (QBC),Bella Coola Airport,Canada,2,2
+200,Port Hardy (YZT),Port Hardy Airport,Canada,2,2
+2495,Rio Grande (RGA),Hermes Quijada International Airport,Argentina,2,2
+7107,Hughes (HUS),Hughes Airport,United States,2,2
+7114,Venetie (VEE),Venetie Airport,United States,2,2
+4278,Barnstable (HYA),Barnstable Municipal Boardman Polando Field,United States,2,2
+5749,Lebanon (LEB),Lebanon Municipal Airport,United States,2,2
+5758,Owensboro (OWB),Owensboro Daviess County Airport,United States,2,2
+48,Dawson Creek (YDQ),Dawson Creek Airport,Canada,2,2
+99,High Level (YOJ),High Level Airport,Canada,2,2
+7266,Rainbow Lake (YOP),Rainbow Lake Airport,Canada,2,2
+6740,Araracuara (ACR),Araracuara Airport,Colombia,2,2
+7355,Saravena (RVE),Los Colonizadores Airport,Colombia,2,2
+2750,San Vincente De Caguan (SVI),Eduardo Falla Solano Airport,Colombia,2,2
+2751,Tame (TME),Gustavo Vargas Airport,Colombia,2,2
+2761,Cobija (CIJ),Capitán Aníbal Arab Airport,Bolivia,2,2
+1262,Agen (AGF),Agen-La Garenne Airport,France,2,2
+1409,Lorient (LRT),Lorient South Brittany (Bretagne Sud) Airport,France,2,2
+33,Nanaimo (YCD),Nanaimo Airport,Canada,2,2
+34,Castlegar (YCG),Castlegar/West Kootenay Regional Airport,Canada,2,2
+63,Gaspe (YGP),Gaspé (Michel-Pouliot) Airport,Canada,2,2
+126,Sydney (YQY),Sydney / J.A. Douglas McCurdy Airport,Canada,2,2
+177,North Bay (YYB),North Bay Jack Garland Airport,Canada,2,2
+2525,Aracatuba (ARU),Araçatuba Airport,Brazil,2,2
+2541,Criciuma (CCM),Diomício Freitas Airport,Brazil,2,2
+4215,Caldas Novas (CLV),Nelson Ribeiro Guimarães Airport,Brazil,2,2
+2577,Campina Grande (CPV),Presidente João Suassuna Airport,Brazil,2,2
+8180,Juiz de Fora (IZA),Zona da Mata Regional Airport,Brazil,2,2
+6038,Marília (MII),Frank Miloye Milenkowichi–Marília State Airport,Brazil,2,2
+2550,President Prudente (PPB),Presidente Prudente Airport,Brazil,2,2
+211,Djanet (DJG),Djanet Inedbirene Airport,Algeria,2,2
+236,El Golea (ELG),El Golea Airport,Algeria,2,2
+224,Tilrempt (HRM),Hassi R'Mel Airport,Algeria,2,2
+244,Zarzaitine (IAM),In Aménas Airport,Algeria,2,2
+239,In Salah (INZ),In Salah Airport,Algeria,2,2
+233,Ghriss (MUW),Ghriss Airport,Algeria,2,2
+3079,Agra (AGR),Agra Airport,India,2,2
+6174,Dimapur (DMU),Dimapur Airport,India,2,2
+3080,Allahabad (IXD),Allahabad Airport,India,2,2
+1810,Saltillo (SLW),Plan De Guadalupe International Airport,Mexico,2,2
+1851,Tapachula (TAP),Tapachula International Airport,Mexico,2,2
+2454,San Rafael (AFA),Suboficial Ay Santiago Germano Airport,Argentina,2,2
+2477,Jujuy (JUJ),Gobernador Horacio Guzman International Airport,Argentina,2,2
+2461,San Juan (UAQ),Domingo Faustino Sarmiento Airport,Argentina,2,2
+4147,Petersburg (PSG),Petersburg James A Johnson Airport,United States,2,2
+3944,Pullman (PUW),Pullman Moscow Regional Airport,United States,2,2
+5969,Wrangell (WRG),Wrangell Airport,United States,2,2
+6803,Yakutat (YAK),Yakutat Airport,United States,2,2
+1077,Ouarzazate (OZZ),Ouarzazate Airport,Morocco,2,2
+2705,Armenia (AXM),El Eden Airport,Colombia,2,2
+6426,Worcester (ORH),Worcester Regional Airport,United States,2,2
+2889,Ponce (PSE),Mercedita Airport,Puerto Rico,2,2
+3862,Portland (PWM),Portland International Jetport Airport,United States,2,2
+538,Benbecula (BEB),Benbecula Airport,United Kingdom,2,2
+5577,Dongloe (CFN),Donegal Airport,Ireland,2,2
+605,Waterford (WAT),Waterford Airport,Ireland,2,2
+531,Wick (WIC),Wick Airport,United Kingdom,2,2
+610,Esbjerg (EBJ),Esbjerg Airport,Denmark,2,2
+877,Francistown (FRW),Francistown Airport,Botswana,2,2
+1035,Bukavu/kavumu (BKY),Bukavu Kavumu Airport,Congo (Kinshasa),2,2
+11229,Beni (BNC),Beni Airport,Congo (Kinshasa),2,2
+1031,Kisangani (FKI),Bangoka International Airport,Congo (Kinshasa),2,2
+1037,Kindu (KND),Kindu Airport,Congo (Kinshasa),2,2
+1026,Mbandaka (MDK),Mbandaka Airport,Congo (Kinshasa),2,2
+1043,Mbuji-mayi (MJM),Mbuji Mayi Airport,Congo (Kinshasa),2,2
+5652,Tshikapa (TSH),Tshikapa Airport,Congo (Kinshasa),2,2
+890,Bata (BSG),Bata Airport,Equatorial Guinea,2,2
+5832,Puerto Lempira (PEU),Puerto Lempira Airport,Honduras,2,2
+1361,Avignon (AVN),Avignon-Caumont Airport,France,2,2
+5432,Misima Island (MIS),Misima Island Airport,Papua New Guinea,2,2
+9848,Yinchun (LDS),Lindu Airport,China,2,2
+4131,Nan (NNT),Nan Airport,Thailand,2,2
+5720,Alpena (APN),Alpena County Regional Airport,United States,2,2
+6957,Brainerd (BRD),Brainerd Lakes Regional Airport,United States,2,2
+4344,Cody (COD),Yellowstone Regional Airport,United States,2,2
+7064,Dickinson (DIK),Dickinson Theodore Roosevelt Regional Airport,United States,2,2
+6837,Iron Mountain (IMT),Ford Airport,United States,2,2
+3535,International Falls (INL),Falls International Airport,United States,2,2
+3659,Williston (ISN),Sloulin Field International Airport,United States,2,2
+4027,Jacksn Hole (JAC),Jackson Hole Airport,United States,2,2
+5765,Rhinelander (RHI),Rhinelander Oneida County Airport,United States,2,2
+4064,Saint George (SGU),St George Municipal Airport,United States,2,2
+1081,Ziguinchor (ZIG),Ziguinchor Airport,Senegal,2,2
+5630,Catumbela (CBT),Catumbela Airport,Angola,2,2
+952,Malanje (MEG),Malanje Airport,Angola,2,2
+949,Kuito (SVP),Kuito Airport,Angola,2,2
+957,Saurimo (VHC),Saurimo Airport,Angola,2,2
+6085,Zhezkazgan (DZN),Zhezkazgan Airport,Kazakhstan,2,2
+6083,Kokshetau (KOV),Kokshetau Airport,Kazakhstan,2,2
+6084,Petropavlosk (PPK),Petropavlosk South Airport,Kazakhstan,2,2
+2110,Bandar Lengeh (BDH),Bandar Lengeh Airport,Iran,2,2
+5932,Noshahr (NSH),Noshahr Airport,Iran,2,2
+2151,Ramsar (RZR),Ramsar Airport,Iran,2,2
+6046,La Toma (Catamayo) (LOH),Camilo Ponce Enriquez Airport,Ecuador,2,2
+2678,Latacunga (LTX),Cotopaxi International Airport,Ecuador,2,2
+1110,Axum (AXU),Axum Airport,Ethiopia,2,2
+1111,Bahar Dar (BJR),Bahir Dar Airport,Ethiopia,2,2
+1114,Gondar (GDQ),Gonder Airport,Ethiopia,2,2
+1113,Gambella (GMB),Gambella Airport,Ethiopia,2,2
+1116,Jimma (JIM),Jimma Airport,Ethiopia,2,2
+1062,Monrovia (MLW),Spriggs Payne Airport,Liberia,2,2
+1675,Lugano (LUG),Lugano Airport,Switzerland,2,2
+3938,Khon Kaen (KKC),Khon Kaen Airport,Thailand,2,2
+5869,Vunisea (KDV),Vunisea Airport,Fiji,2,2
+5874,Lambasa (LBS),Labasa Airport,Fiji,2,2
+1193,Plovdiv (PDV),Plovdiv International Airport,Bulgaria,2,2
+1374,Chalons (XCR),Châlons-Vatry Airport,France,2,2
+6739,Hagerstown (HGR),Hagerstown Regional Richard A Henson Field,United States,2,2
+3674,Columbus (LCK),Rickenbacker International Airport,United States,2,2
+5772,Santa Maria (SMX),Santa Maria Pub/Capt G Allan Hancock Field,United States,2,2
+4271,Saint Cloud (STC),St Cloud Regional Airport,United States,2,2
+5439,Neerlerit Inaat (CNP),Neerlerit Inaat Airport,Greenland,2,2
+5440,Paamiut (JFR),Paamiut Heliport,Greenland,2,2
+5449,Uummannaq (JQA),Qaarsut Airport,Greenland,2,2
+5443,Maniitsoq (JSU),Maniitsoq Airport,Greenland,2,2
+5438,Alluitsup Paa (LLU),Alluitsup Paa Heliport,Greenland,2,2
+10,Thule (THU),Thule Air Base,Greenland,2,2
+497,Alderney (ACI),Alderney Airport,Guernsey,2,2
+10160,Erenhot (ERL),Erenhot Saiwusu International Airport,China,2,2
+2667,Valdivia (ZAL),Pichoy Airport,Chile,2,2
+739,Borlange (BLE),Borlange Airport,Sweden,2,2
+731,Orebro (ORB),Örebro Airport,Sweden,2,2
+4239,Fort Good Hope (YGH),Fort Good Hope Airport,Canada,2,2
+4237,Deline (YWJ),Déline Airport,Canada,2,2
+4238,Tulita (ZFN),Tulita Airport,Canada,2,2
+6154,Termez (TMJ),Termez Airport,Uzbekistan,2,2
+5407,Fera Island (FRE),Fera/Maringe Airport,Solomon Islands,2,2
+5417,Kagau Island (KGE),Kaghau Airport,Solomon Islands,2,2
+7618,Santa Ana (NNB),Santa Ana Airport,Solomon Islands,2,2
+5418,Ramata (RBV),Ramata Airport,Solomon Islands,2,2
+7616,Ulawa (RNA),Ulawa Airport,Solomon Islands,2,2
+5414,Rennell Island (RNL),Rennell/Tingoa Airport,Solomon Islands,2,2
+3282,Ketapang (KTG),Ketapang(Rahadi Usman) Airport,Indonesia,2,2
+2142,Birjand (XBJ),Birjand Airport,Iran,2,2
+5937,Al Ain (AAN),Al Ain International Airport,United Arab Emirates,2,2
+1596,Haifa (HFA),Haifa International Airport,Israel,2,2
+109,Fort Chipewyan (YPY),Fort Chipewyan Airport,Canada,2,2
+4013,Redang (RDN),LTS Pulau Redang Airport,Malaysia,2,2
+4106,Victoria (YWH),Victoria Harbour Seaplane Base,Canada,2,2
+2280,Matsumoto (MMJ),Matsumoto Airport,Japan,2,2
+2316,Amami (ASJ),Amami Airport,Japan,2,2
+2346,Misawa (MSJ),Misawa Air Base,Japan,2,2
+5479,Fort Frances (YAG),Fort Frances Municipal Airport,Canada,2,2
+190,Kapuskasing (YYU),Kapuskasing Airport,Canada,2,2
+1755,South Caicos (XSC),South Caicos Airport,Turks and Caicos Islands,2,2
+3696,El Dorado (ELD),South Arkansas Regional At Goodwin Field,United States,2,2
+5741,Hot Springs (HOT),Memorial Field,United States,2,2
+3461,Harrison (HRO),Boone County Airport,United States,2,2
+3689,Imperial (IPL),Imperial County Airport,United States,2,2
+3704,Jackson (MKL),McKellar-Sipes Regional Airport,United States,2,2
+5757,North Bend (OTH),Southwest Oregon Regional Airport,United States,2,2
+742,Linkoeping (LPI),Linköping City Airport,Sweden,2,2
+1925,Cayman Brac (CYB),Gerrard Smith International Airport,Cayman Islands,2,2
+4314,Little Cayman (LYB),Edward Bodden Airfield,Cayman Islands,2,2
+2657,Easter Island (IPC),Mataveri Airport,Chile,2,2
+2807,Tacna (TCQ),Coronel FAP Carlos Ciriani Santa Rosa International Airport,Peru,2,2
+5569,Sanday (NDY),Sanday Airport,United Kingdom,2,2
+5568,Stronsay (SOY),Stronsay Airport,United Kingdom,2,2
+5571,Westray (WRY),Westray Airport,United Kingdom,2,2
+5696,Sirt (SRX),Gardabya Airport,Libya,2,2
+3726,Seattle (BFI),Boeing Field King County International Airport,United States,2,2
+6103,Zaporozhye (OZH),Zaporizhzhia International Airport,Ukraine,2,2
+937,Tolagnaro (FTU),Tôlanaro Airport,Madagascar,2,2
+922,Morondava (MOQ),Morondava Airport,Madagascar,2,2
+6220,Bario (BBN),Bario Airport,Malaysia,2,2
+6222,Kudat (KUD),Kudat Airport,Malaysia,2,2
+6215,Long Datih (LGL),Long Lellang Airport,Malaysia,2,2
+6769,Long Akah (LKH),Long Akah Airport,Malaysia,2,2
+6217,Mukah (MKM),Mukah Airport,Malaysia,2,2
+6216,Long Seridan (ODN),Long Seridan Airport,Malaysia,2,2
+5497,Gillam (YGX),Gillam Airport,Canada,2,2
+6371,Bayankhongor (BYN),Bayankhongor Airport,Mongolia,2,2
+6363,Golmud (GOQ),Golmud Airport,China,2,2
+7932,Shiquanhe (NGQ),Ngari Gunsa Airport,China,2,2
+6949,Naypyidaw (NYT),Naypyidaw Airport,Burma,2,2
+3796,Lahania-kapalua (JHM),Kapalua Airport,United States,2,2
+5915,Aniwa (AWD),Aniwa Airport,Vanuatu,2,2
+5916,Dillon's Bay (DLY),Dillon's Bay Airport,Vanuatu,2,2
+5917,Futuna Island (FTA),Futuna Airport,Vanuatu,2,2
+5902,Lamen Bay (LNB),Lamen Bay Airport,Vanuatu,2,2
+5898,Longana (LOD),Longana Airport,Vanuatu,2,2
+5901,Lamap (LPM),Lamap Airport,Vanuatu,2,2
+5900,Paama Island (PBJ),Tavie Airport,Vanuatu,2,2
+5912,Malekula Island (SWJ),Southwest Bay Airport,Vanuatu,2,2
+2291,Nakashibetsu (SHB),Nakashibetsu Airport,Japan,2,2
+2294,Wakkanai (WKJ),Wakkanai Airport,Japan,2,2
+8244,Cacador (CFC),Caçador Airport,Brazil,2,2
+6477,Erechim (ERM),Erechim Airport,Brazil,2,2
+2596,Santo Angelo (GEL),Santo Ângelo Airport,Brazil,2,2
+2012,Gisborne (GIS),Gisborne Airport,New Zealand,2,2
+2025,Invercargill (IVC),Invercargill Airport,New Zealand,2,2
+2029,Paraparaumu (PPQ),Paraparaumu Airport,New Zealand,2,2
+2007,Taupo (TUO),Taupo Airport,New Zealand,2,2
+2045,Whangarei (WRE),Whangarei Airport,New Zealand,2,2
+5613,Solwesi (SLI),Los Alamitos Army Air Field,Zambia,2,2
+7657,Morristown (MMU),Morristown Municipal Airport,United States,2,2
+36,Charlo (YCL),Charlo Airport,Canada,2,2
+5550,Churchill Falls (ZUM),Churchill Falls Airport,Canada,2,2
+1699,Denizli (DNZ),Çardak Airport,Turkey,2,2
+1693,Merzifon (MZH),Amasya Merzifon Airport,Turkey,2,2
+3987,Nevsehir (NAV),Nevşehir Kapadokya Airport,Turkey,2,2
+3161,Pattaya (UTP),U-Tapao International Airport,Thailand,2,2
+5940,Chitral (CJL),Chitral Airport,Pakistan,2,2
+5942,Dera Ghazi Khan (DEA),Dera Ghazi Khan Airport,Pakistan,2,2
+5943,Dera Ismael Khan (DSK),Dera Ismael Khan Airport,Pakistan,2,2
+2212,Moenjodaro (MJD),Moenjodaro Airport,Pakistan,2,2
+2233,Zhob (PZH),Zhob Airport,Pakistan,2,2
+11257,DHARAVANDHOO (DRV),Dharavandhoo Airport,Maldives,2,2
+8892,Kooddoo (GKK),Kooddoo Airport,Maldives,2,2
+6184,Haa Dhaalu Atoll (HAQ),Hanimaadhoo Airport,Maldives,2,2
+4235,Kaadedhdhoo (KDM),Kaadedhdhoo Airport,Maldives,2,2
+6185,Laamu Atoll (KDO),Kadhdhoo Airport,Maldives,2,2
+6237,Aurukun (AUU),Aurukun Airport,Australia,2,2
+6243,Bedourie (BEU),Bedourie Airport,Australia,2,2
+6248,Boulia (BQL),Boulia Airport,Australia,2,2
+6245,Burketown (BUC),Burketown Airport,Australia,2,2
+6240,Birdsville (BVI),Birdsville Airport,Australia,2,2
+6258,Cunnamulla (CMA),Cunnamulla Airport,Australia,2,2
+6319,Pormpuraaw (EDR),Pormpuraaw Airport,Australia,2,2
+6286,Lockhart River (IRG),Lockhart River Airport,Australia,2,2
+6281,Kowanyama (KWM),Kowanyama Airport,Australia,2,2
+6309,Normanton (NTN),Normanton Airport,Australia,2,2
+6325,St George (SGO),St George Airport,Australia,2,2
+6322,Quilpie (ULP),Quilpie Airport,Australia,2,2
+6333,Windorah (WNR),Windorah Airport,Australia,2,2
+106,Port Menier (YPN),Port Menier Airport,Canada,2,2
+901,Garoua (GOU),Garoua International Airport,Cameroon,2,2
+4052,Hervey Bay (HVB),Hervey Bay Airport,Australia,2,2
+6289,Longreach (LRE),Longreach Airport,Australia,2,2
+6098,Anadyr (DYR),Ugolny Airport,Russia,2,2
+8961,Sir Bani Yas Island (XSB),Sir Bani Yas Airport,United Arab Emirates,2,2
+2172,Aqaba (AQJ),Aqaba King Hussein International Airport,Jordan,2,2
+6119,Novokuznetsk (NOZ),Spichenkovo Airport,Russia,2,2
+811,Hoedspruit (HDS),Hoedspruit Air Force Base Airport,South Africa,2,2
+815,Kimberley (KIM),Kimberley Airport,South Africa,2,2
+865,Upington (UTN),Pierre Van Ryneveld Airport,South Africa,2,2
+6168,Hubli (HBX),Hubli Airport,India,2,2
+6278,King Island (KNS),King Island Airport,Australia,2,2
+5793,Corvo (CVU),Corvo Airport,Portugal,2,2
+1639,Sao Jorge Island (SJZ),São Jorge Airport,Portugal,2,2
+519,Hawarden (CEG),Hawarden Airport,United Kingdom,2,2
+400,Kassel (KSF),Kassel-Calden Airport,Germany,2,2
+7821,Zonguldak (ONQ),Zonguldak Airport,Turkey,2,2
+5925,Al-Jawf (AJF),Al-Jawf Domestic Airport,Saudi Arabia,2,2
+2076,Hafr Al-batin (AQI),Al Qaisumah/Hafr Al Batin Airport,Saudi Arabia,2,2
+5924,Dawadmi (DWD),Dawadmi Domestic Airport,Saudi Arabia,2,2
+2084,Arar (RAE),Arar Domestic Airport,Saudi Arabia,2,2
+2086,Sharurah (SHW),Sharurah Airport,Saudi Arabia,2,2
+8381,Al-Ula (ULH),Majeed Bin Abdulaziz Airport,Saudi Arabia,2,2
+2068,Guriat (URY),Gurayat Domestic Airport,Saudi Arabia,2,2
+6779,Mpacha (MPA),Katima Mulilo Airport,Namibia,2,2
+7634,Rundu (NDU),Rundu Airport,Namibia,2,2
+1279,Perigueux (PGX),Périgueux-Bassillac Airport,France,2,2
+5800,Adiyaman (ADF),Adıyaman Airport,Turkey,2,2
+5799,Agri (AJI),Ağrı Airport,Turkey,2,2
+9272,Bingol (BGG),Bingöl Çeltiksuyu Airport,Turkey,2,2
+9043,Igdir (IGD),Iğdır Airport,Turkey,2,2
+977,Lichinga (VXC),Lichinga Airport,Mozambique,2,2
+296,Tozeur (TOE),Tozeur Nefta International Airport,Tunisia,2,2
+5920,Waala (BMY),Île Art - Waala Airport,New Caledonia,2,2
+1999,Koumac (KOC),Koumac Airport,New Caledonia,2,2
+5919,Tiga (TGJ),Tiga Airport,New Caledonia,2,2
+2004,Ouvea (UVE),Ouvéa Airport,New Caledonia,2,2
+8774,Lankaran (LLK),Lankaran International Airport,Azerbaijan,2,2
+3694,Altoona (AOO),Altoona Blair County Airport,United States,2,2
+7001,Aspen (ASE),Aspen-Pitkin Co/Sardy Field,United States,2,2
+5722,Bradford (BFD),Bradford Regional Airport,United States,2,2
+5724,Beckley (BKW),Raleigh County Memorial Airport,United States,2,2
+5727,Crescent City (CEC),Jack Mc Namara Field Airport,United States,2,2
+5734,Du Bois (DUJ),DuBois Regional Airport,United States,2,2
+4058,Franklin (FKL),Venango Regional Airport,United States,2,2
+7059,Jamestown (JHW),Chautauqua County-Jamestown Airport,United States,2,2
+4169,Johnstown (JST),John Murtha Johnstown Cambria County Airport,United States,2,2
+2257,Kosrae (KSA),Kosrae International Airport,Micronesia,2,2
+5750,Klamath Falls (LMT),Crater Lake-Klamath Regional Airport,United States,2,2
+4284,Morgantown (MGW),Morgantown Municipal Walter L. Bill Hart Field,United States,2,2
+2243,Rota (ROP),Rota International Airport,Northern Mariana Islands,2,2
+2254,Chuuk (TKK),Chuuk International Airport,Micronesia,2,2
+2258,Yap (YAP),Yap International Airport,Micronesia,2,2
+291,Gabes (GAE),Gabès Matmata International Airport,Tunisia,2,2
+290,Gafsa (GAF),Gafsa Ksar International Airport,Tunisia,2,2
+6169,Koggala (KCT),Koggala Airport,Sri Lanka,2,2
+1584,Pardubice (PED),Pardubice Airport,Czech Republic,2,2
+1932,Spring Point (AXP),Spring Point Airport,Bahamas,2,2
+5859,Colonel Hill (CRI),Colonel Hill Airport,Bahamas,2,2
+1949,Matthew Town (IGA),Inagua Airport,Bahamas,2,2
+1952,Mayaguana (MYG),Mayaguana Airport,Bahamas,2,2
+1219,Badajoz (BJZ),Badajoz Airport,Spain,2,2
+2854,Puerto Cabello (PBL),General Bartolome Salom International Airport,Venezuela,2,2
+3353,Christmas Island (XCH),Christmas Island Airport,Christmas Island,2,2
+4158,Tuy Hoa (TBB),Dong Tac Airport,Vietnam,2,2
+4157,Chu Lai (VCL),Chu Lai International Airport,Vietnam,2,2
+6190,Conson (VCS),Co Ong Airport,Vietnam,2,2
+4154,Dong Hoi (VDH),Dong Hoi Airport,Vietnam,2,2
+1105,Sao Nocolau Island (SNE),Preguiça Airport,Cape Verde,2,2
+5889,Ahe (AHE),Ahe Airport,French Polynesia,2,2
+1977,Fakarava (FAV),Fakarava Airport,French Polynesia,2,2
+1993,Hao Island (HOI),Hao Airport,French Polynesia,2,2
+1985,Mataiva (MVT),Mataiva Airport,French Polynesia,2,2
+6926,Rimatara (RMT),Rimatara Airport,French Polynesia,2,2
+1971,Rurutu (RUR),Rurutu Airport,French Polynesia,2,2
+7456,Raivavae (RVV),Raivavae Airport,French Polynesia,2,2
+1975,Tikehau (TIH),Tikehau Airport,French Polynesia,2,2
+714,Sveg (EVG),Sveg Airport,Sweden,2,2
+5594,Hagfors (HFS),Hagfors Airport,Sweden,2,2
+698,Mora (MXX),Mora Airport,Sweden,2,2
+6737,Pajala (PJA),Pajala Airport,Sweden,2,2
+5596,Torsby (TYF),Torsby Airport,Sweden,2,2
+262,Benin (BNI),Benin Airport,Nigeria,2,2
+263,Calabar (CBQ),Margaret Ekpo International Airport,Nigeria,2,2
+6730,Imo (QOW),Sam Mbakwe International Airport,Nigeria,2,2
+6972,Osubi (QRW),Warri Airport,Nigeria,2,2
+1654,Craiova (CRA),Craiova Airport,Romania,2,2
+1490,Debrecen (DEB),Debrecen International Airport,Hungary,2,2
+646,Hasvik (HAA),Hasvik Airport,Norway,2,2
+5584,Røst (RET),Røst Airport,Norway,2,2
+5585,Sandane (SDN),Sandane Airport (Anda),Norway,2,2
+5588,Sorkjosen (SOJ),Sørkjosen Airport,Norway,2,2
+5461,Rigolet (YRG),Rigolet Airport,Canada,2,2
+8217,Kegaska (ZKG),Kegaska Airport,Canada,2,2
+5474,La Tabatière (ZLT),La Tabatière Airport,Canada,2,2
+5473,Tête-à-la-Baleine (ZTB),Tête-à-la-Baleine Airport,Canada,2,2
+175,Abbotsford (YXX),Abbotsford Airport,Canada,2,2
+5469,Kingfisher Lake (KIF),Kingfisher Lake Airport,Canada,2,2
+5480,Kasabonika (XKS),Kasabonika Airport,Canada,2,2
+5478,Cat Lake (YAC),Cat Lake Airport,Canada,2,2
+5465,Angling Lake (YAX),Wapekeka Airport,Canada,2,2
+5471,Poplar Hill (YHP),Poplar Hill Airport,Canada,2,2
+5510,Lansdowne House (YLH),Lansdowne House Airport,Canada,2,2
+5467,North Spirit Lake (YNO),North Spirit Lake Airport,Canada,2,2
+5533,Webequie (YWP),Webequie Airport,Canada,2,2
+5546,Sachigo Lake (ZPB),Sachigo Lake Airport,Canada,2,2
+5547,Round Lake (ZRJ),Round Lake (Weagamow Lake) Airport,Canada,2,2
+1835,Uruapan (UPN),Licenciado y General Ignacio Lopez Rayon Airport,Mexico,2,2
+2103,Bandar Mahshahr (MRX),Mahshahr Airport,Iran,2,2
+5482,Attawapiskat (YAT),Attawapiskat Airport,Canada,2,2
+5490,Fort Albany (YFA),Fort Albany Airport,Canada,2,2
+5516,Wemindji (YNC),Wemindji Airport,Canada,2,2
+5501,Nemiscau (YNS),Nemiscau Airport,Canada,2,2
+5539,Eastmain River (ZEM),Eastmain River Airport,Canada,2,2
+5543,Kashechewan (ZKE),Kashechewan Airport,Canada,2,2
+7863,Sevastopol (UKS),Belbek Airport,Ukraine,2,2
+7317,Rerrenabaque (RBQ),Rurenabaque Airport,Bolivia,2,2
+6249,Bathurst (BHS),Bathurst Airport,Australia,2,2
+6271,Griffith (GFF),Griffith Airport,Australia,2,2
+6276,Julia Creek (JCK),Julia Creek Airport,Australia,2,2
+6303,Mount Gambier (MGB),Mount Gambier Airport,Australia,2,2
+6302,Moruya (MYA),Moruya Airport,Australia,2,2
+6307,Narrandera (NRA),Narrandera Airport,Australia,2,2
+6317,Parkes (PKE),Parkes Airport,Australia,2,2
+6794,Taree (TRO),Taree Airport,Australia,2,2
+6337,Winton (WIN),Winton Airport,Australia,2,2
+3398,Hotan (HTN),Hotan Airport,China,1,6
+6045,San Cristóbal (SCY),San Cristóbal Airport,Ecuador,1,4
+9310,Daocheng (DCY),Daocheng Yading Airport,China,1,4
+3074,Sylhet Osmani (ZYL),Osmany International Airport,Bangladesh,1,4
+5556,Kumasi (KMS),Kumasi Airport,Ghana,1,4
+5715,Albany (ABY),Southwest Georgia Regional Airport,United States,1,4
+6358,Enshi (ENH),Enshi Airport,China,1,4
+2399,Cotabato (CBO),Awang Airport,Philippines,1,3
+6026,Roxas City (RXS),Roxas Airport,Philippines,1,3
+6021,Tuguegarao (TUG),Tuguegarao Airport,Philippines,1,3
+7146,Metakatla (MTM),Metlakatla Seaplane Base,United States,1,3
+3068,Cox's Bazar (CXB),Cox's Bazar Airport,Bangladesh,1,3
+3071,Jessore (JSR),Jessore Airport,Bangladesh,1,3
+6945,Puntarenas (DRK),Drake Bay Airport,Costa Rica,1,3
+1887,Palmar Sur (PMZ),Palmar Sur Airport,Costa Rica,1,3
+6732,Nicoya (TMU),Tambor Airport,Costa Rica,1,3
+3994,Tagbilaran (TAG),Tagbilaran Airport,Philippines,1,3
+2311,Kitakyushu (KKJ),Kitakyūshū Airport,Japan,1,3
+3628,Kenai (ENA),Kenai Municipal Airport,United States,1,3
+6377,Simao (SYM),Pu'er Simao Airport,China,1,3
+3019,Rajkot (RAJ),Rajkot Airport,India,1,3
+3148,Rajahmundry (RJA),Rajahmundry Airport,India,1,3
+2533,Boa Vista (BVB),Atlas Brasil Cantanhede Airport,Brazil,1,3
+2591,Macapa (MCP),Alberto Alcolumbre Airport,Brazil,1,3
+5725,Brunswick (BQK),Brunswick Golden Isles Airport,United States,1,3
+4255,Columbus (CSG),Columbus Metropolitan Airport,United States,1,3
+3739,Dothan (DHN),Dothan Regional Airport,United States,1,3
+4273,Columbus Mississippi (GTR),Golden Triangle Regional Airport,United States,1,3
+5776,Valdosta (VLD),Valdosta Regional Airport,United States,1,3
+917,St.-pierre (ZSE),Pierrefonds Airport,Reunion,1,3
+1837,Puerto Escondido (PXM),Puerto Escondido International Airport,Mexico,1,3
+249,Tamale (TML),Tamale Airport,Ghana,1,3
+7424,Masai Mara (MRE),Mara Serena Lodge Airstrip,Kenya,1,3
+7976,Ukunda (UKA),Ukunda Airstrip,Kenya,1,3
+1637,Porto Santo (PXO),Porto Santo Airport,Portugal,1,3
+7067,Alliance (AIA),Alliance Municipal Airport,United States,1,3
+7066,Chadron (CDR),Chadron Municipal Airport,United States,1,3
+3491,Huron (HON),Huron Regional Airport,United States,1,3
+5777,Worland (WRL),Worland Municipal Airport,United States,1,3
+6209,Tanjung Redep-Borneo Island (BEJ),Kalimarau Airport,Indonesia,1,3
+3246,Merauke (MKQ),Mopah Airport,Indonesia,1,3
+3906,Tanjung Pinang (TNJ),Raja Haji Fisabilillah International Airport,Indonesia,1,3
+2286,Obihiro (OBO),Tokachi-Obihiro Airport,Japan,1,3
+6268,Geraldton (GET),Geraldton Airport,Australia,1,3
+3348,Learmonth (LEA),Learmonth Airport,Australia,1,3
+6314,Paraburdoo (PBO),Paraburdoo Airport,Australia,1,3
+1617,Santa Maria (island) (SMA),Santa Maria Airport,Portugal,1,3
+8944,Bodaibo (ODO),Bodaybo Airport,Russia,1,2
+6924,Ust-Kut (UKX),Ust-Kut Airport,Russia,1,2
+2786,Ayacucho (AYP),Coronel FAP Alfredo Mendivil Duarte Airport,Peru,1,2
+6067,Huánuco (HUU),Alferez Fap David Figueroa Fernandini Airport,Peru,1,2
+730,Arvidsjaur (AJR),Arvidsjaur Airport,Sweden,1,2
+5599,Hemavan (HMV),Hemavan Airport,Sweden,1,2
+6019,Basco (BSO),Basco Airport,Philippines,1,2
+6024,Catarman (CRM),Catarman National Airport,Philippines,1,2
+1937,Alice Town (BIM),South Bimini Airport,Bahamas,1,2
+1934,Treasure Cay (TCB),Treasure Cay Airport,Bahamas,1,2
+1795,Campeche (CPE),Ingeniero Alberto Acuña Ongay International Airport,Mexico,1,2
+1822,Minatitlan (MTT),Minatitlán/Coatzacoalcos National Airport,Mexico,1,2
+7094,Kasigluk (KUK),Kasigluk Airport,United States,1,2
+4202,Laoag (LAO),Laoag International Airport,Philippines,1,2
+6018,Naga (WNP),Naga Airport,Philippines,1,2
+152,Broughton Island (YVM),Qikiqtarjuaq Airport,Canada,1,2
+60,Fort Simpson (YFS),Fort Simpson Airport,Canada,1,2
+3664,Homer (HOM),Homer Airport,United States,1,2
+7117,Shungnak (SHG),Shungnak Airport,United States,1,2
+3865,Valdez (VDZ),Valdez Pioneer Field,United States,1,2
+7182,Selawik (WLK),Selawik Airport,United States,1,2
+2439,Parana (PRA),General Urquiza Airport,Argentina,1,2
+2441,Santa Fe (SFN),Sauce Viejo Airport,Argentina,1,2
+2752,Arauca (AUC),Santiago Perez Airport,Colombia,1,2
+2712,Buenaventura (BUN),Gerardo Tobar López Airport,Colombia,1,2
+2717,Corozal (CZU),Las Brujas Airport,Colombia,1,2
+2719,Florencia (FLA),Gustavo Artunduaga Paredes Airport,Colombia,1,2
+2722,Guapi (GPI),Juan Casiano Airport,Colombia,1,2
+2747,San Jose Del Guaviare (SJE),Jorge E. Gonzalez Torres Airport,Colombia,1,2
+2822,Barinas (BNS),Barinas Airport,Venezuela,1,2
+2849,Merida (MRD),Alberto Carnevalli Airport,Venezuela,1,2
+2870,Valera (VLV),Dr. Antonio Nicolás Briceño Airport,Venezuela,1,2
+2999,Bhuj (BHJ),Bhuj Airport,India,1,2
+3003,Bhaunagar (BHU),Bhavnagar Airport,India,1,2
+5711,Diu (DIU),Diu Airport,India,1,2
+6741,Gorakhpur (GOP),Gorakhpur Airport,India,1,2
+3018,Porbandar (PBD),Porbandar Airport,India,1,2
+1451,Ioannina (IOA),Ioannina Airport,Greece,1,2
+4194,Cyclades Islands (JNX),Naxos Airport,Greece,1,2
+1475,Skiathos (JSI),Skiathos Island National Airport,Greece,1,2
+5787,Syros Island (JSY),Syros Airport,Greece,1,2
+4196,Kastelorizo (KZS),Kastelorizo Airport,Greece,1,2
+4193,Milos (MLO),Milos Airport,Greece,1,2
+4195,Paros (PAS),Paros National Airport,Greece,1,2
+2764,Potosi (POI),Capitan Nicolas Rojas Airport,Bolivia,1,2
+3718,Abilene (ABI),Abilene Regional Airport,United States,1,2
+3700,Waco (ACT),Waco Regional Airport,United States,1,2
+5718,Waterloo (ALO),Waterloo Regional Airport,United States,1,2
+3612,Beaumont (BPT),Southeast Texas Regional Airport,United States,1,2
+4388,Dubuque IA (DBQ),Dubuque Regional Airport,United States,1,2
+4261,Flagstaff (FLG),Flagstaff Pulliam Airport,United States,1,2
+3879,Florence (FLO),Florence Regional Airport,United States,1,2
+3497,Garden City (GCK),Garden City Regional Airport,United States,1,2
+3465,Longview (GGG),East Texas Regional Airport,United States,1,2
+4006,New Haven (HVN),Tweed New Haven Airport,United States,1,2
+3584,Williamsport (IPT),Williamsport Regional Airport,United States,1,2
+4354,Joplin (JLN),Joplin Regional Airport,United States,1,2
+4256,Lawton (LAW),Lawton Fort Sill Regional Airport,United States,1,2
+5753,Lynchburg (LYH),Lynchburg Regional Preston Glenn Field,United States,1,2
+7081,Mammoth Lakes (MMH),Mammoth Yosemite Airport,United States,1,2
+6959,Greenville (PGV),Pitt Greenville Airport,United States,1,2
+3736,Roswell (ROW),Roswell International Air Center Airport,United States,1,2
+3708,San Angelo (SJT),San Angelo Regional Mathis Field,United States,1,2
+3680,Wichita Falls (SPS),Sheppard Air Force Base-Wichita Falls Municipal Airport,United States,1,2
+3753,Sioux City (SUX),Sioux Gateway Col. Bud Day Field,United States,1,2
+3770,Texarkana (TXK),Texarkana Regional Webb Field,United States,1,2
+108,Prince Pupert (YPR),Prince Rupert Airport,Canada,1,2
+2568,Itaituba (ITB),Itaituba Airport,Brazil,1,2
+6073,Ji-Paraná (JPR),Ji-Paraná Airport,Brazil,1,2
+299,Antwerp (ANR),Antwerp International Airport (Deurne),Belgium,1,2
+1408,Deauville (DOL),Deauville-Saint-Gatien Airport,France,1,2
+428,Ivalo (IVL),Ivalo Airport,Finland,1,2
+438,Kittila (KTT),Kittilä Airport,Finland,1,2
+6760,Kangra (DHM),Kangra Airport,India,1,2
+3151,Tirupeti (TIR),Tirupati Airport,India,1,2
+1798,Ciudad Victoria (CVM),General Pedro Jose Mendez International Airport,Mexico,1,2
+5837,Jalapa (JAL),El Lencero Airport,Mexico,1,2
+1813,Lazard Cardenas (LZC),Lázaro Cárdenas Airport,Mexico,1,2
+1818,Matamoros (MAM),General Servando Canales International Airport,Mexico,1,2
+1834,Piedras Negras (PDS),Piedras Negras International Airport,Mexico,1,2
+2460,Tucuman (TUC),Teniente Benjamin Matienzo Airport,Argentina,1,2
+3528,Presque Isle (PQI),Northern Maine Regional Airport at Presque Isle,United States,1,2
+6742,Sand Point (SDP),Sand Point Airport,United States,1,2
+6055,Yopal (EYP),El Yopal Airport,Colombia,1,2
+2734,Neiva (NVA),Benito Salas Airport,Colombia,1,2
+2755,Valledupar (VUP),Alfonso López Pumarejo Airport,Colombia,1,2
+433,Kajaani (KAJ),Kajaani Airport,Finland,1,2
+432,Kemi (KEM),Kemi-Tornio Airport,Finland,1,2
+743,Norrkoeping (NRK),Norrköping Airport,Sweden,1,2
+1234,Pamplona (PNA),Pamplona Airport,Spain,1,2
+453,Rovaniemi (RVN),Rovaniemi Airport,Finland,1,2
+455,Savonlinna (SVL),Savonlinna Airport,Finland,1,2
+416,Tartu (TAY),Tartu Airport,Estonia,1,2
+1649,Baia Mare (BAY),Tautii Magheraus Airport,Romania,1,2
+1536,Bolzano (BZO),Bolzano Airport,Italy,1,2
+1656,Oradea (OMR),Oradea International Airport,Romania,1,2
+1659,Satu Mare (SUJ),Satu Mare Airport,Romania,1,2
+5692,Amboseli National Park (ASV),Amboseli Airport,Kenya,1,2
+6946,Altay (AAT),Altay Air Base,China,1,2
+7505,Baoshan (BSD),Baoshan Yunduan Airport,China,1,2
+6406,Kuqa (KCA),Kuqa Airport,China,1,2
+6408,Karamay (KRY),Karamay Airport,China,1,2
+7527,Lincang (LNJ),Lintsang Airfield,China,1,2
+9386,Xinyuan (NLT),Xinyuan Nalati Airport,China,1,2
+6752,Tacheng (TCG),Tacheng Airport,China,1,2
+3936,Nakhon Phanom (KOP),Nakhon Phanom Airport,Thailand,1,2
+3933,Nakhon Si Thammarat (NST),Nakhon Si Thammarat Airport,Thailand,1,2
+3182,Trang (TST),Trang Airport,Thailand,1,2
+6374,Muren (MXV),Mörön Airport,Mongolia,1,2
+2672,Galapagos (GPS),Seymour Airport,Ecuador,1,2
+3984,Socotra (SCT),Socotra International Airport,Yemen,1,2
+3302,Ipoh (IPH),Sultan Azlan Shah Airport,Malaysia,1,2
+3300,Kerteh (KTE),Kerteh Airport,Malaysia,1,2
+2202,Faisalabad (LYP),Faisalabad International Airport,Pakistan,1,2
+6768,Geneina (EGN),Geneina Airport,Sudan,1,2
+1169,El Fasher (ELF),El Fasher Airport,Sudan,1,2
+5701,Nyala (UYL),Nyala Airport,Sudan,1,2
+2336,Tokushima (TKS),Tokushima Airport/JMSDF Air Base,Japan,1,2
+3254,Luwuk (LUW),Syukuran Aminuddin Amir Airport,Indonesia,1,2
+6003,Kunsan (KUV),Kunsan Air Base,South Korea,1,2
+7457,Foshan (FUO),Foshan Shadi Airport,China,1,2
+6066,Cajamarca (CJA),Mayor General FAP Armando Revoredo Iglesias Airport,Peru,1,2
+2809,Piura (PIU),Capitán FAP Guillermo Concha Iberico International Airport,Peru,1,2
+7894,Yushu (YUS),Yushu Batang Airport,China,1,2
+10940,Zhangjiakou (ZQZ),Zhangjiakou Ningyuan Airport,China,1,2
+2295,Iki (IKI),Iki Airport,Japan,1,2
+9905,Derby (DCN),RAAF Base Curtin,Australia,1,2
+7577,Ravensthorpe (RVT),Ravensthorpe Airport,Australia,1,2
+252,Takoradi (TKD),Takoradi Airport,Ghana,1,2
+6093,Chokurdah (CKH),Chokurdakh Airport,Russia,1,2
+6094,Cherskiy (CYX),Cherskiy Airport,Russia,1,2
+6095,Tiksi (IKS),Tiksi Airport,Russia,1,2
+1950,Dead Man's Cay (LGI),Deadman's Cay Airport,Bahamas,1,2
+1946,Rock Sound (RSD),Rock Sound Airport,Bahamas,1,2
+1951,Stella Maris (SML),Stella Maris Airport,Bahamas,1,2
+6106,Ivano-Frankivsk (IFO),Ivano-Frankivsk International Airport,Ukraine,1,2
+3331,Weipa (WEI),Weipa Airport,Australia,1,2
+4062,Armidale (ARM),Armidale Airport,Australia,1,2
+4218,Bundaberg (BDB),Bundaberg Airport,Australia,1,2
+3990,Emerald (EMD),Emerald Airport,Australia,1,2
+6318,Port Lincoln (PLO),Port Lincoln Airport,Australia,1,2
+6310,Newman (ZNE),Newman Airport,Australia,1,2
+722,Ornskoldsvik (OER),Örnsköldsvik Airport,Sweden,1,1
+7162,Larsen Bay (KLN),Larsen Bay Airport,United States,1,1
+3591,Jonesboro (JBR),Jonesboro Municipal Airport,United States,1,1
+5512,Kangiqsualujjuaq (XGR),Kangiqsualujjuaq (Georges River) Airport,Canada,1,1
+6130,Greenville (GLH),Mid Delta Regional Airport,United States,1,1
+4335,Meridian (MEI),Key Field,United States,1,1
+5756,Muscle Shoals (MSL),Northwest Alabama Regional Airport,United States,1,1
+5759,Hattiesburg/Laurel (PIB),Hattiesburg Laurel Regional Airport,United States,1,1
+7214,Nikolai (NIB),Nikolai Airport,United States,1,1
+3423,Tatalina (TLJ),Tatalina LRRS Airport,United States,1,1
+6176,Barisal (BZL),Barisal Airport,Bangladesh,1,1
+3072,Rajshahi (RJH),Shah Mokhdum Airport,Bangladesh,1,1
+5498,Grise Fiord (YGZ),Grise Fiord Airport,Canada,1,1
+1793,Chetumal (CTM),Chetumal International Airport,Mexico,1,1
+7116,Central (CEM),Central Airport,United States,1,1
+7236,Circle (IRC),Circle City /New/ Airport,United States,1,1
+7246,Manley Hot Springs (MLY),Manley Hot Springs Airport,United States,1,1
+9744,Napaskiak (PKA),Napaskiak Airport,United States,1,1
+3430,Port Moller (PTU),Platinum Airport,United States,1,1
+9739,Napakiak (WNA),Napakiak Airport,United States,1,1
+1884,Nosara Beach (NOB),Nosara Airport,Costa Rica,1,1
+5848,San Jose (SYQ),Tobias Bolanos International Airport,Costa Rica,1,1
+5842,Roxana (TTQ),Aerotortuguero Airport,Costa Rica,1,1
+1143,Lodwar (LOK),Lodwar Airport,Kenya,1,1
+6012,Camiguin (CGM),Camiguin Airport,Philippines,1,1
+6733,Cauayan (CYZ),Cauayan Airport,Philippines,1,1
+6974,Siargao (IAO),Siargao Airport,Philippines,1,1
+2409,San Jose (SJI),San Jose Airport,Philippines,1,1
+6022,Virac (VRC),Virac Airport,Philippines,1,1
+6110,Solovetsky Islands (CSH),Solovki Airport,Russia,1,1
+827,Margate (MGH),Margate Airport,South Africa,1,1
+619,Soenderborg (SGD),Sønderborg Airport,Denmark,1,1
+4244,Paulatuk (YPC),Paulatuk (Nora Aliqatchialuk Ruben) Airport,Canada,1,1
+145,Tuktoyaktuk (YUB),Tuktoyaktuk Airport,Canada,1,1
+206,Fort Mcpherson (ZFM),Fort Mcpherson Airport,Canada,1,1
+6198,Kawthoung (KAW),Kawthoung Airport,Burma,1,1
+5509,Kimmirut (YLC),Kimmirut Airport,Canada,1,1
+7091,Chuathbaluk (CHU),Chuathbaluk Airport,United States,1,1
+6720,Mekoryuk (MYU),Mekoryuk Airport,United States,1,1
+7209,Scammon Bay (SCM),Scammon Bay Airport,United States,1,1
+6767,Togiak Village (TOG),Togiak Airport,United States,1,1
+1866,Changuinola (CHX),Cap Manuel Niño International Airport,Panama,1,1
+5840,Jaqué (JQE),Jaqué Airport,Panama,1,1
+7962,Puerto Obaldia (PUE),Puerto Obaldia Airport,Panama,1,1
+6783,Sinop (SIC),Sinop Airport,Turkey,1,1
+6125,Elista (ESL),Elista Airport,Russia,1,1
+6122,Grozny (GRV),Khankala Air Base,Russia,1,1
+6940,Yaroslavl (IAR),Tunoshna Airport,Russia,1,1
+6114,Petrozavodsk (PES),Petrozavodsk Airport,Russia,1,1
+6165,Penza (PEZ),Penza Airport,Russia,1,1
+7160,Akhiok (AKK),Akhiok Airport,United States,1,1
+3413,Cape Lisburne (LUR),Cape Lisburne LRRS Airport,United States,1,1
+7194,Tin City (TNC),Tin City Long Range Radar Station Airport,United States,1,1
+5457,Anahim Lake (YAA),Anahim Lake Airport,Canada,1,1
+5523,Powell River (YPW),Powell River Airport,Canada,1,1
+8223,Trail (YZZ),Trail Airport,Canada,1,1
+5545,Masset (ZMT),Masset Airport,Canada,1,1
+7277,Wekweeti (YFJ),Wekweètì Airport,Canada,1,1
+5463,Whatì (YLE),Whatì Airport,Canada,1,1
+5526,Gamètì (YRA),Rae Lakes Airport,Canada,1,1
+5511,Lutselk'e (YSG),St Georges Airport,Canada,1,1
+6729,Arctic Village (ARC),Arctic Village Airport,United States,1,1
+7018,Thief River Falls (TVF),Thief River Falls Regional Airport,United States,1,1
+3701,Augusta (AUG),Augusta State Airport,United States,1,1
+4025,Bar Harbor (BHB),Hancock County-Bar Harbor Airport,United States,1,1
+5728,Cape Girardeau (CGI),Cape Girardeau Regional Airport,United States,1,1
+6814,Culebra Island (CPX),Benjamin Rivera Noriega Airport,Puerto Rico,1,1
+7070,Glendive (GDV),Dawson Community Airport,United States,1,1
+5739,Glasgow (GGW),Wokal Field Glasgow International Airport,United States,1,1
+3604,Havre (HVR),Havre City County Airport,United States,1,1
+5744,Kirksville (IRK),Kirksville Regional Airport,United States,1,1
+2888,Mayaguez (MAZ),Eugenio Maria De Hostos Airport,Puerto Rico,1,1
+3546,Massena (MSS),Massena International Richards Field,United States,1,1
+6825,Marion (MWA),Williamson County Regional Airport,United States,1,1
+3724,Ogdensburg (OGS),Ogdensburg International Airport,United States,1,1
+7071,Wolf Point (OLF),L M Clayton Airport,United States,1,1
+6456,Provincetown (PVC),Provincetown Municipal Airport,United States,1,1
+4026,Rockland (RKD),Knox County Regional Airport,United States,1,1
+5767,Rutland (RUT),Rutland - Southern Vermont Regional Airport,United States,1,1
+7065,Sidney (SDY),Sidney - Richland Regional Airport,United States,1,1
+5770,Saranac Lake (SLK),Adirondack Regional Airport,United States,1,1
+3665,Fort Leonardwood (TBN),Waynesville-St. Robert Regional Forney field,United States,1,1
+5774,Quincy (UIN),Quincy Regional Baldwin Field,United States,1,1
+85,Lloydminster (YLL),Lloydminster Airport,Canada,1,1
+5809,Salt Cay (SLX),Salt Cay Airport,Turks and Caicos Islands,1,1
+2711,Bahia Solano (BSC),José Celestino Mutis Airport,Colombia,1,1
+2725,Ipiales (IPI),San Luis Airport,Colombia,1,1
+6052,La Pedrera (LPD),La Pedrera Airport,Colombia,1,1
+6051,Puerto Leguízamo (LQM),Caucaya Airport,Colombia,1,1
+6053,Nuquí (NQU),Reyes Murillo Airport,Colombia,1,1
+2743,Providencia (PVA),El Embrujo Airport,Colombia,1,1
+7359,Villa Garzon (VGZ),Villa Garzón Airport,Colombia,1,1
+6056,Guayaramerín (GYA),Capitán de Av. Emilio Beltrán Airport,Bolivia,1,1
+6058,Riberalta (RIB),Capitán Av. Selin Zeitun Lopez Airport,Bolivia,1,1
+1344,Aurillac (AUR),Aurillac Airport,France,1,1
+1416,Lannion (LAI),Lannion-Côte de Granit Airport,France,1,1
+1417,Quimper (UIP),Quimper-Cornouaille Airport,France,1,1
+7450,Pakuba (PAF),Bugungu Airport,Uganda,1,1
+7407,Guanambi (GNM),Guanambi Airport,Brazil,1,1
+2582,Bom Jesus Da Lapa (LAZ),Bom Jesus da Lapa Airport,Brazil,1,1
+61,Kingston (YGK),Kingston Norman Rogers Airport,Canada,1,1
+116,Lethbridge (YQL),Lethbridge County Airport,Canada,1,1
+167,Medicine Hat (YXH),Medicine Hat Airport,Canada,1,1
+181,Penticton (YYF),Penticton Airport,Canada,1,1
+198,Sandspit (YZP),Sandspit Airport,Canada,1,1
+199,Sarnia (YZR),Chris Hadfield Airport,Canada,1,1
+5538,Bathurst (ZBF),Bathurst Airport,Canada,1,1
+7395,Araxa (AAX),Romeu Zema Airport,Brazil,1,1
+2524,Alta Floresta (AFL),Piloto Osvaldo Marques Dias Airport,Brazil,1,1
+2521,Araracuara (AQA),Araraquara Airport,Brazil,1,1
+7399,Barcelos (BAZ),Barcelos Airport,Brazil,1,1
+2637,Vilhena (BVH),Brigadeiro Camarão Airport,Brazil,1,1
+8242,Bointo (BYO),Bonito Airport,Brazil,1,1
+7398,Coari (CIZ),Coari Airport,Brazil,1,1
+2544,Corumba (CMG),Corumbá International Airport,Brazil,1,1
+8247,Eirunepe (ERN),Eirunepé Airport,Brazil,1,1
+6735,Governador Valadares (GVR),Coronel Altino Machado de Oliveira Airport,Brazil,1,1
+8258,Santa Isabel do Rio Negro (IRZ),Tapuruquara Airport,Brazil,1,1
+6036,Lençóis (LEC),Coronel Horácio de Mattos Airport,Brazil,1,1
+9771,Cacoal (OAL),Cacoal Airport,Brazil,1,1
+8256,Sao Paulo de Olivenca (OLC),Senadora Eunice Micheles Airport,Brazil,1,1
+2631,Paulo Alfonso (PAV),Paulo Afonso Airport,Brazil,1,1
+7372,Parintins (PIN),Parintins Airport,Brazil,1,1
+8237,Patos de Minas (POJ),Patos de Minas Airport,Brazil,1,1
+7382,Rondonopolis (ROO),Maestro Marinho Franco Airport,Brazil,1,1
+7394,Rio Verde (RVD),General Leite de Castro Airport,Brazil,1,1
+2630,Sao Gabriel (SJL),São Gabriel da Cachoeira Airport,Brazil,1,1
+2628,Tabatinga (TBT),Tabatinga Airport,Brazil,1,1
+2622,Oriximina (TMT),Trombetas Airport,Brazil,1,1
+2629,Tucurui (TUR),Tucuruí Airport,Brazil,1,1
+2262,Fengnin (TTT),Taitung Airport,Taiwan,1,1
+5554,Bordj Badji Mokhtar (BMW),Bordj Badji Mokhtar Airport,Algeria,1,1
+5553,Béchar (CBH),Béchar Boudghene Ben Ali Lotfi Airport,Algeria,1,1
+5555,Guemar (ELU),Guemar Airport,Algeria,1,1
+222,Tebessa (TEE),Cheikh Larbi Tébessi Airport,Algeria,1,1
+240,Touggourt (TGR),Touggourt Sidi Madhi Airport,Algeria,1,1
+225,Tiaret (TID),Bou Chekif Airport,Algeria,1,1
+3130,Agatti Island (AGX),Agatti Airport,India,1,1
+3094,Gwalior (GWL),Gwalior Airport,India,1,1
+3012,Khajuraho (HJR),Khajuraho Airport,India,1,1
+3010,Jamnagar (JGA),Jamnagar Airport,India,1,1
+3101,Kanpur (KNU),Kanpur Civil Airport,India,1,1
+3085,Kulu (KUU),Kullu Manali Airport,India,1,1
+3103,Ludhiaha (LUH),Ludhiana Airport,India,1,1
+6172,Shillong (SHL),Shillong Airport,India,1,1
+1828,Nuevo Laredo (NLD),Quetzalcóatl International Airport,Mexico,1,1
+2517,San Martin Des Andes (CPC),Aviador C. Campos Airport,Argentina,1,1
+2455,Catamarca (CTC),Catamarca Airport,Argentina,1,1
+2470,Formosa (FMA),Formosa Airport,Argentina,1,1
+2458,La Rioja (IRJ),Capitan V A Almonacid Airport,Argentina,1,1
+2467,San Luis (LUQ),Brigadier Mayor D Cesar Raul Ojeda Airport,Argentina,1,1
+2474,Posadas (PSS),Libertador Gral D Jose De San Martin Airport,Argentina,1,1
+2469,Resistencia (RES),Resistencia International Airport,Argentina,1,1
+8914,Rio Hondo (RHD),Termas de Río Hondo international Airport,Argentina,1,1
+2512,Santa Rosa (RSA),Santa Rosa Airport,Argentina,1,1
+2456,Santiago Del Estero (SDE),Vicecomodoro Angel D. La Paz Aragonés Airport,Argentina,1,1
+2491,Viedma (VDM),Gobernador Castello Airport,Argentina,1,1
+5959,Adak Island (ADK),Adak Airport,United States,1,1
+5719,Walla Walla (ALW),Walla Walla Regional Airport,United States,1,1
+6916,Wenatchee (EAT),Pangborn Memorial Airport,United States,1,1
+1817,Loreto (LTO),Loreto International Airport,Mexico,1,1
+5779,Yakima (YKM),Yakima Air Terminal McAllister Field,United States,1,1
+1078,Al Hociema (AHU),Cherif Al Idrissi Airport,Morocco,1,1
+1065,Tan Tan (TTA),Tan Tan Airport,Morocco,1,1
+1079,Tetouan (TTU),Saniat R'mel Airport,Morocco,1,1
+2718,Barrancabermeja (EJA),Yariguíes Airport,Colombia,1,1
+2733,Manizales (MZL),La Nubia Airport,Colombia,1,1
+2741,Popayan (PPN),Guillermo León Valencia Airport,Colombia,1,1
+2746,Rio Hacha (RCH),Almirante Padilla Airport,Colombia,1,1
+2716,Tumaco (TCO),La Florida Airport,Colombia,1,1
+429,Joensuu (JOE),Joensuu Airport,Finland,1,1
+437,Kuusamo (KAO),Kuusamo Airport,Finland,1,1
+439,Kuopio (KUO),Kuopio Airport,Finland,1,1
+1141,Kitale (KTL),Kitale Airport,Kenya,1,1
+5693,Lokichoggio (LKG),Lokichoggio Airport,Kenya,1,1
+7309,Charlotte Amalie (SPB),Charlotte Amalie Harbor Seaplane Base,Virgin Islands,1,1
+5575,Barra (BRR),Barra Airport,United Kingdom,1,1
+5563,Campbeltown (CAL),Campbeltown Airport,United Kingdom,1,1
+540,Dundee (DND),Dundee Airport,United Kingdom,1,1
+536,Islay (ILY),Islay Airport,United Kingdom,1,1
+542,Tiree (TRE),Tiree Airport,United Kingdom,1,1
+11230,Boende (BNB),Boende Airport,Congo (Kinshasa),1,1
+1028,Gemena (GMA),Gemena Airport,Congo (Kinshasa),1,1
+1032,Isiro (IRP),Matari Airport,Congo (Kinshasa),1,1
+11290,Kongolo (KOO),Kongolo Airport,Congo (Kinshasa),1,1
+5653,Lodja (LJA),Lodja Airport,Congo (Kinshasa),1,1
+2270,Tainan (TNN),Tainan Airport,Taiwan,1,1
+1908,Guantanamo (GAO),Mariana Grajales Airport,Cuba,1,1
+6734,Apatity (KVK),Kirovsk-Apatity Airport,Russia,1,1
+8924,Veliky Ustyug (VUS),Velikiy Ustyug Airport,Russia,1,1
+693,Trollhattan (THN),Trollhättan-Vänersborg Airport,Sweden,1,1
+4133,Buri Ram (BFV),Buri Ram Airport,Thailand,1,1
+4300,Chumphon (CJM),Chumphon Airport,Thailand,1,1
+3186,Loei (LOE),Loei Airport,Thailand,1,1
+6186,Tak (MAQ),Mae Sot Airport,Thailand,1,1
+3164,Phrae (PRH),Phrae Airport,Thailand,1,1
+4132,Roi Et (ROI),Roi Et Airport,Thailand,1,1
+3184,Sakon Nakhon (SNO),Sakon Nakhon Airport,Thailand,1,1
+3180,Ranong (UNN),Ranong Airport,Thailand,1,1
+5714,Aberdeen (ABR),Aberdeen Regional Airport,United States,1,1
+4287,Bemidji (BJI),Bemidji Regional Airport,United States,1,1
+4022,Butte (BTM),Bert Mooney Airport,United States,1,1
+3824,Cedar City (CDC),Cedar City Regional Airport,United States,1,1
+5729,Sault Ste Marie (CIU),Chippewa County International Airport,United States,1,1
+7074,Moab (CNY),Canyonlands Field,United States,1,1
+5736,Elko (EKO),Elko Regional Airport,United States,1,1
+6800,Escanaba (ESC),Delta County Airport,United States,1,1
+3650,Hibbing (HIB),Range Regional Airport,United States,1,1
+5760,Pocatello (PIH),Pocatello Regional Airport,United States,1,1
+5762,Pellston (PLN),Pellston Regional Airport of Emmet County Airport,United States,1,1
+4263,Twin Falls (TWF),Joslin Field Magic Valley Regional Airport,United States,1,1
+7076,Vernal (VEL),Vernal Regional Airport,United States,1,1
+1082,Cap Skiring (CSK),Cap Skirring Airport,Senegal,1,1
+960,Luena (LUO),Luena Airport,Angola,1,1
+5633,Mocamedes (MSZ),Namibe Airport,Angola,1,1
+618,Ronne (RNN),Bornholm Airport,Denmark,1,1
+640,Bardufoss (BDU),Bardufoss Airport,Norway,1,1
+612,Karup (KRP),Karup Airport,Denmark,1,1
+967,Port Gentil (POG),Port Gentil Airport,Gabon,1,1
+7470,Olgii (ULG),Ulgii Mongolei Airport,Mongolia,1,1
+7558,Ulaangom (ULO),Ulaangom Airport,Mongolia,1,1
+2165,Zabol (ACZ),Zabol Airport,Iran,1,1
+5931,Sabzevar (AFZ),Sabzevar National Airport,Iran,1,1
+5930,Bojnourd (BJB),Bojnord Airport,Iran,1,1
+5928,Bam (BXR),Bam Airport,Iran,1,1
+6790,Hamadan (HDM),Hamadan Airport,Iran,1,1
+6748,Ilam (IIL),Ilam Airport,Iran,1,1
+6749,Parsabad (PFQ),Parsabade Moghan Airport,Iran,1,1
+2117,Sanandaj (SDG),Sanandaj Airport,Iran,1,1
+7547,Yasuj (YES),Yasouj Airport,Iran,1,1
+2690,Santa Rosa (ETR),Santa Rosa International Airport,Ecuador,1,1
+2683,Manta (MEC),Eloy Alfaro International Airport,Ecuador,1,1
+10792,Tena (TNW),Jumandy Airport,Ecuador,1,1
+2680,Macas (XMS),Coronel E Carvajal Airport,Ecuador,1,1
+1109,Arba Minch (AMH),Arba Minch Airport,Ethiopia,1,1
+1119,Asosa (ASO),Asosa Airport,Ethiopia,1,1
+5680,Gode (GDE),Gode Airport,Ethiopia,1,1
+944,M'banza-congo (SSY),Mbanza Congo Airport,Angola,1,1
+6989,St. Augustine Airport (UST),Northeast Florida Regional Airport,United States,1,1
+3173,Narathiwat (NAW),Narathiwat Airport,Thailand,1,1
+4077,Funafuti (FUN),Funafuti International Airport,Tuvalu,1,1
+5867,Cicia (ICI),Cicia Airport,Fiji,1,1
+5873,Lakeba Island (LKB),Lakeba Island Airport,Fiji,1,1
+5877,Rotuma (RTA),Rotuma Airport,Fiji,1,1
+5883,Vanua Balavu (VBV),Vanua Balavu Airport,Fiji,1,1
+3979,Al Ghaidah Intl (AAY),Al Ghaidah International Airport,Yemen,1,1
+3978,Ataq (AXK),Ataq Airport,Yemen,1,1
+1588,Brno (BRQ),Brno-Tuřany Airport,Czech Republic,1,1
+2549,Cruzeiro do Sul (CZS),Cruzeiro do Sul Airport,Brazil,1,1
+3790,Belleville (BLV),Scott AFB/Midamerica Airport,United States,1,1
+9543,Ogden (OGD),Ogden Hinckley Airport,United States,1,1
+5763,Portsmouth (PSM),Portsmouth International at Pease Airport,United States,1,1
+3805,Stockton (SCK),Stockton Metropolitan Airport,United States,1,1
+8208,Ittoqqortoormiit (OBY),Ittoqqortoormiit Heliport,Greenland,1,1
+1453,Kastoria (KSO),Kastoria National Airport,Greece,1,1
+11498,Bole (BPL),Alashankou Bole (Bortala) airport,China,1,1
+7195,Atka (AKB),Atka Airport,United States,1,1
+7154,Egegik (EGX),Egegik Airport,United States,1,1
+6763,Igiugig (IGG),Igiugig Airport,United States,1,1
+7196,Nikolski (IKO),Nikolski Air Station,United States,1,1
+7202,False Pass (KFP),False Pass Airport,United States,1,1
+7157,Perryville (KPV),Perryville Airport,United States,1,1
+6134,Akutan (KQA),Akutan Seaplane Base,United States,1,1
+6765,King Cove (KVC),King Cove Airport,United States,1,1
+7203,Nelson Lagoon (NLG),Nelson Lagoon Airport,United States,1,1
+7158,Pilot Point (PIP),Pilot Point Airport,United States,1,1
+6766,Port Heiden (PTH),Port Heiden Airport,United States,1,1
+7159,South Naknek (WSN),South Naknek Nr 2 Airport,United States,1,1
+5861,Atiu Island (AIU),Enua Airport,Cook Islands,1,1
+5862,Mangaia Island (MGS),Mangaia Island Airport,Cook Islands,1,1
+5865,Mitiaro Island (MOI),Mitiaro Island Airport,Cook Islands,1,1
+5864,Mauke Island (MUK),Mauke Airport,Cook Islands,1,1
+5709,Arua (RUA),Arua Airport,Uganda,1,1
+1970,Pago Pago (PPG),Pago Pago International Airport,American Samoa,1,1
+995,Praslin (PRI),Praslin Airport,Seychelles,1,1
+7504,Longyan (LCX),Longyan Guanzhishan Airport,China,1,1
+6006,Sokcho / Gangneung (YNY),Yangyang International Airport,South Korea,1,1
+310,Ostend (OST),Ostend-Bruges International Airport,Belgium,1,1
+8782,Yuzhno-Kurilsk (DEE),Cooma Hospital Helipad,Russia,1,1
+7459,Lleida (ILD),Lleida-Alguaire Airport,Spain,1,1
+6756,Leon (LEN),Leon Airport,Spain,1,1
+6757,Burgos (RGS),Burgos Airport,Spain,1,1
+5781,Logroño-Agoncillo (RJL),Logroño-Agoncillo Airport,Spain,1,1
+1238,Salamanca (SLM),Salamanca Airport,Spain,1,1
+5404,Atoifi (ATD),Uru Harbour Airport,Solomon Islands,1,1
+7617,Choiseul Bay (CHY),Choiseul Bay Airport,Solomon Islands,1,1
+5415,Marau (RUS),Marau Airport,Solomon Islands,1,1
+5410,Santa Cruz/Graciosa Bay/Luova (SCZ),Santa Cruz/Graciosa Bay/Luova Airport,Solomon Islands,1,1
+5416,Suavanao (VAO),Suavanao Airport,Solomon Islands,1,1
+1645,Mostar (OMO),Mostar International Airport,Bosnia and Herzegovina,1,1
+9898,Oksibil (OKL),Oksibil Airport,Indonesia,1,1
+11258,Saumlaki (SXK),Saumlaki/Olilit Airport,Indonesia,1,1
+3245,Wamena (WMX),Wamena Airport,Indonesia,1,1
+6118,Kyzyl (KYZ),Kyzyl Airport,Russia,1,1
+5572,Land's End (LEQ),Land's End Airport,United Kingdom,1,1
+5927,Khorram Abad (KHD),Khoram Abad Airport,Iran,1,1
+7135,Angoon (AGN),Angoon Seaplane Base,United States,1,1
+7136,Elfin Cove (ELV),Elfin Cove Seaplane Base,United States,1,1
+5500,Vancouver (CXH),Vancouver Harbour Water Aerodrome,Canada,1,1
+10941,Arxan (YIE),Arxan Yi'ershi Airport,China,1,1
+2328,Izumo (IZO),Izumo Airport,Japan,1,1
+2284,Nanki-shirahama (SHM),Nanki Shirahama Airport,Japan,1,1
+3332,Avalon (AVV),Avalon Airport,Australia,1,1
+9887,Bau-Bau (BUW),Betoambari Airport,Indonesia,1,1
+3259,Babo (BXB),Babo Airport,Indonesia,1,1
+9888,Kao (KAZ),Kao Airport,Indonesia,1,1
+9889,Melonguane (MNA),Melangguane Airport,Indonesia,1,1
+3886,Naha (NAH),Naha Airport,Indonesia,1,1
+6225,Ranai-Natuna Besar Island (NTX),Ranai Airport,Indonesia,1,1
+3251,Poso (PSJ),Kasiguncu Airport,Indonesia,1,1
+3927,Waingapu (WGP),Umbu Mehang Kunda Airport,Indonesia,1,1
+7148,Hydaburg (HYG),Hydaburg Seaplane Base,United States,1,1
+5716,Athens (AHN),Athens Ben Epps Airport,United States,1,1
+6883,Pendleton (PDT),Eastern Oregon Regional At Pendleton Airport,United States,1,1
+5771,Salina (SLN),Salina Municipal Airport,United States,1,1
+4093,Sihanoukville (KOS),Sihanoukville International Airport,Cambodia,1,1
+4086,Mae Hong Son (HGN),Mae Hong Son Airport,Thailand,1,1
+4159,Pai (PYY),Mae Hong Son Airport,Thailand,1,1
+6005,Wonju (WJU),Wonju/Hoengseong Air Base (K-38/K-46),South Korea,1,1
+3429,Iliamna (ILI),Iliamna Airport,United States,1,1
+2785,Chiclayo (CIX),Capitan FAP Jose A Quinones Gonzales International Airport,Peru,1,1
+9774,Castro (MHC),Mocopulli Airport,Chile,1,1
+579,Mount Pleasant (MPN),Mount Pleasant Airport,Falkland Islands,1,1
+2796,Tumbes (TBP),Capitan FAP Pedro Canga Rodriguez Airport,Peru,1,1
+2804,Trujillo (TRU),Capitan FAP Carlos Martinez De Pinillos International Airport,Peru,1,1
+2658,Osorno (ZOS),Cañal Bajo Carlos - Hott Siebert Airport,Chile,1,1
+1277,Angouleme (ANG),Angoulême-Brie-Champniers Airport,France,1,1
+4306,Georgetown (OGL),Eugene F. Correira International Airport,Guyana,1,1
+5564,Eday (EOI),Eday Airport,United Kingdom,1,1
+1152,Ghat (GHT),Ghat Airport,Libya,1,1
+1162,Ghadames (LTD),Ghadames East Airport,Libya,1,1
+3597,Carlsbad (CNM),Cavern City Air Terminal,United States,1,1
+7584,Los Alamos (LAM),Los Alamos Airport,United States,1,1
+5751,Lancaster (LNS),Lancaster Airport,United States,1,1
+5775,Victoria (VCT),Victoria Regional Airport,United States,1,1
+655,Orland (OLA),Ørland Airport,Norway,1,1
+642,Fagernes (VDB),Leirin Airport,Norway,1,1
+5731,Port Angeles (CLM),William R Fairchild International Airport,United States,1,1
+7083,Eastsound (ESD),Orcas Island Airport,United States,1,1
+7082,Friday Harbor (FRD),Friday Harbor Airport,United States,1,1
+6136,Lopez (LPS),Lopez Island Airport,United States,1,1
+6109,Uzhgorod (UDJ),Uzhhorod International Airport,Ukraine,1,1
+924,Mananara (WMR),Mananara Nord Airport,Madagascar,1,1
+6218,Bakalalan (BKM),Bakalalan Airport,Malaysia,1,1
+3268,Lahad Datu (LDU),Lahad Datu Airport,Malaysia,1,1
+3264,Limbang (LMN),Limbang Airport,Malaysia,1,1
+894,Rodriguez Island (RRG),Sir Charles Gaetan Duval Airport,Mauritius,1,1
+6373,Khovd (HVD),Khovd Airport,Mongolia,1,1
+6370,Altai (LTI),Altai Airport,Mongolia,1,1
+1127,Abu Simbel (ABS),Abu Simbel Airport,Egypt,1,1
+8921,Kangding (KGT),Kangding Airport,China,1,1
+3445,Hana (HNM),Hana Airport,United States,1,1
+3545,Kamuela (MUE),Waimea Kohala Airport,United States,1,1
+5914,Anelghowhat (AUY),Aneityum Airport,Vanuatu,1,1
+5896,Sangafa (EAE),Siwo Airport,Vanuatu,1,1
+5903,Maewo Island (MWF),Maewo-Naone Airport,Vanuatu,1,1
+5899,Pentecost Island (SSR),Sara Airport,Vanuatu,1,1
+5909,Tongoa Island (TGH),Tongoa Airport,Vanuatu,1,1
+5911,Valesdir (VLS),Valesdir Airport,Vanuatu,1,1
+6771,Walaha (WLH),Walaha Airport,Vanuatu,1,1
+2352,Hachijojima (HAC),Hachijojima Airport,Japan,1,1
+5998,Iwami (IWJ),Iwami Airport,Japan,1,1
+11922,Iwakuni (IWK),Iwakuni Marine Corps Air Station,Japan,1,1
+2298,Monbetsu (MBE),Monbetsu Airport,Japan,1,1
+3409,Wajima (NTQ),Noto Airport,Japan,1,1
+2356,Oshima (OIM),Oshima Airport,Japan,1,1
+6000,Odate Noshiro (ONJ),Odate Noshiro Airport,Japan,1,1
+6001,Shonai (SYO),Shonai Airport,Japan,1,1
+2335,Tottori (TTJ),Tottori Airport,Japan,1,1
+7383,Guarapuava (GPB),Tancredo Thomas de Faria Airport,Brazil,1,1
+6069,Santa Rosa (SRA),Santa Rosa Airport,Brazil,1,1
+2632,Uruguaiana (URG),Rubem Berta Airport,Brazil,1,1
+5659,La Gomera (GMZ),La Gomera Airport,Spain,1,1
+2388,Kumejima (UEO),Kumejima Airport,Japan,1,1
+11,Akureyri (AEY),Akureyri Airport,Iceland,1,1
+12,Egilsstadir (EGS),Egilsstaðir Airport,Iceland,1,1
+15,Isafjordur (IFJ),Ísafjörður Airport,Iceland,1,1
+2014,Hokitika (HKK),Hokitika Airfield,New Zealand,1,1
+5884,Alofi (IUE),Niue International Airport,Niue,1,1
+2018,Kaitaia (KAT),Kaitaia Airport,New Zealand,1,1
+2017,Kerikeri (KKE),Kerikeri Airport,New Zealand,1,1
+2035,Timaru (TIU),Timaru Airport,New Zealand,1,1
+2047,Wanganui (WAG),Wanganui Airport,New Zealand,1,1
+2041,Whakatane (WHK),Whakatane Airport,New Zealand,1,1
+2046,Westport (WSZ),Westport Airport,New Zealand,1,1
+251,Sunyani (NYI),Sunyani Airport,Ghana,1,1
+4160,Brac (BWK),Bol Airport,Croatia,1,1
+2492,Puerto Madryn (PMY),El Tehuelche Airport,Argentina,1,1
+5612,Chipata (CIP),Chipata Airport,Zambia,1,1
+9828,Kasama (KAA),Kasama Airport,Zambia,1,1
+908,Mfuwe (MFU),Mfuwe Airport,Zambia,1,1
+7054,Manistee (MBL),Manistee Co Blacker Airport,United States,1,1
+1773,Guanaja (GJA),La Laguna Airport,Honduras,1,1
+77,Stephenville (YJT),Stephenville Airport,Canada,1,1
+5802,Balikesir Korfez (EDO),Balıkesir Körfez Airport,Turkey,1,1
+3163,Lampang (LPT),Lampang Airport,Thailand,1,1
+4135,Trat (TDX),Trat Airport,Thailand,1,1
+3939,Sukhothai (THS),Sukhothai Airport,Thailand,1,1
+5941,Dalbandin (DBA),Dalbandin Airport,Pakistan,1,1
+2204,Gilgit (GIL),Gilgit Airport,Pakistan,1,1
+5949,Skardu (KDU),Skardu Airport,Pakistan,1,1
+2217,Panjgur (PJG),Panjgur Airport,Pakistan,1,1
+6023,Calbayog City (CYP),Calbayog Airport,Philippines,1,1
+6013,Jolo (JOL),Jolo Airport,Philippines,1,1
+6025,Masbate (MBT),Moises R. Espinosa Airport,Philippines,1,1
+1176,Arusha (ARK),Arusha Airport,Tanzania,1,1
+5703,Bukoba (BKZ),Bukoba Airport,Tanzania,1,1
+9829,Mbeya (MBI),Mbeya Airport,Tanzania,1,1
+1182,Mtwara (MYW),Mtwara Airport,Tanzania,1,1
+5420,Kundiawa (CMU),Chimbu Airport,Papua New Guinea,1,1
+5429,Mendi (MDU),Mendi Airport,Papua New Guinea,1,1
+5437,Wapenamanda (WBM),Wapenamanda Airport,Papua New Guinea,1,1
+7242,Healy (HKB),Healy River Airport,United States,1,1
+7235,Tok (TKJ),Tok Junction Airport,United States,1,1
+3318,Amberley (ABM),Northern Peninsula Airport,Australia,1,1
+6260,Coen (CUQ),Coen Airport,Australia,1,1
+6329,Thargomindah (XTG),Thargomindah Airport,Australia,1,1
+898,Maroua (MVR),Salak Airport,Cameroon,1,1
+900,N'gaoundere (NGE),N'Gaoundéré Airport,Cameroon,1,1
+6238,Barcaldine (BCI),Barcaldine Airport,Australia,1,1
+4217,Blackall (BKQ),Blackall Airport,Australia,1,1
+6264,Devonport (DPO),Devonport Airport,Australia,1,1
+6272,Horn Island (HID),Horn Island Airport,Australia,1,1
+6300,Moree (MRZ),Moree Airport,Australia,1,1
+6311,Olympic Dam (OLP),Olympic Dam Airport,Australia,1,1
+3362,Tamworth (TMW),Tamworth Airport,Australia,1,1
+4142,Luang Namtha (LXG),Luang Namtha Airport,Laos,1,1
+4143,Muang Xay (ODY),Oudomsay Airport,Laos,1,1
+4081,Phon Savan (XKH),Xieng Khouang Airport,Laos,1,1
+6164,Orsk (OSW),Orsk Airport,Russia,1,1
+2931,Pevek (PWE),Pevek Airport,Russia,1,1
+2189,Fujeirah (FJR),Fujairah International Airport,United Arab Emirates,1,1
+2518,Conceicao Do Araguaia (CDJ),Conceição do Araguaia Airport,Brazil,1,1
+7368,Gurupi (GRP),Gurupi Airport,Brazil,1,1
+7375,Minacu (MQH),Minaçu Airport,Brazil,1,1
+8239,Ourilandia do Norte (OIA),Ourilândia do Norte Airport,Brazil,1,1
+8240,Redencao (RDC),Redenção Airport,Brazil,1,1
+7374,Santa Terezinha (STZ),Santa Terezinha Airport,Brazil,1,1
+8243,Sao Felix do Araguaia (SXO),São Félix do Araguaia Airport,Brazil,1,1
+8241,Sao Felix do Xingu (SXX),São Félix do Xingu Airport,Brazil,1,1
+6124,Beslan (OGZ),Beslan Airport,Russia,1,1
+8740,Gorno-Altaysk (RGK),Gorno-Altaysk Airport,Russia,1,1
+1018,Maseru (MSU),Moshoeshoe I International Airport,Lesotho,1,1
+887,Manzini (MTS),Matsapha Airport,Swaziland,1,1
+840,Phalaborwa (PHW),Hendrik Van Eck Airport,South Africa,1,1
+845,Potgietersrus (PTG),Polokwane International Airport,South Africa,1,1
+843,Pietermaritzburg (PZB),Pietermaritzburg Airport,South Africa,1,1
+849,Richard's Bay (RCB),Richards Bay Airport,South Africa,1,1
+866,Umtata (UTT),K. D. Matanzima Airport,South Africa,1,1
+5885,Futuna Island (FUT),Pointe Vele Airport,Wallis and Futuna,1,1
+3000,Belgaum (IXG),Belgaum Airport,India,1,1
+7774,Mysore (MYQ),Mysore Airport,India,1,1
+6267,Flinders Island (FLS),Flinders Island Airport,Australia,1,1
+3334,Melbourne (MEB),Melbourne Essendon Airport,Australia,1,1
+6321,Portland (PTJ),Portland Airport,Australia,1,1
+6312,Argyle (PUG),Port Augusta Airport,Australia,1,1
+1627,Graciosa Island (GRW),Graciosa Airport,Portugal,1,1
+374,Augsburg (AGB),Augsburg Airport,Germany,1,1
+362,Hamburg (XFW),Hamburg-Finkenwerder Airport,Germany,1,1
+6933,Gelendzhik (GDZ),Gelendzhik Airport,Russia,1,1
+2095,Wejh (EJH),Al Wajh Domestic Airport,Saudi Arabia,1,1
+2081,Rafha (RAH),Rafha Domestic Airport,Saudi Arabia,1,1
+2093,Turaif (TUI),Turaif Domestic Airport,Saudi Arabia,1,1
+5641,Luderitz (LUD),Luderitz Airport,Namibia,1,1
+5643,Oranjemund (OMD),Oranjemund Airport,Namibia,1,1
+5642,Ondangwa (OND),Ondangwa Airport,Namibia,1,1
+1425,Dijon (DIJ),Dijon-Bourgogne Airport,France,1,1
+1371,Le Havre (LEH),Le Havre Octeville Airport,France,1,1
+1602,Ovda (VDA),Ovda International Airport,Israel,1,1
+3624,Teterboro (TEB),Teterboro Airport,United States,1,1
+6780,Eskissehir (AOE),Anadolu Airport,Turkey,1,1
+6781,Canakkale (CKZ),Çanakkale Airport,Turkey,1,1
+1651,Constanta (CND),Mihail Kogălniceanu International Airport,Romania,1,1
+5801,Isparta (ISE),Süleyman Demirel International Airport,Turkey,1,1
+9273,Kastamonu (KFS),Kastamonu Airport,Turkey,1,1
+9045,Kutahya (KZR),Zafer Airport,Turkey,1,1
+6090,Nakhchivan (NAJ),Nakhchivan Airport,Azerbaijan,1,1
+6784,Çorlu (TEQ),Tekirdağ Çorlu Airport,Turkey,1,1
+6265,Elcho Island (ELC),Elcho Island Airport,Australia,1,1
+6297,McArthur River Mine (MCV),McArthur River Mine Airport,Australia,1,1
+6295,Milingimbi (MGT),Milingimbi Airport,Australia,1,1
+5637,Chimoio (VPY),Chimoio Airport,Mozambique,1,1
+5921,Île des Pins (ILP),Île des Pins Airport,New Caledonia,1,1
+1998,Kone (KNQ),Koné Airport,New Caledonia,1,1
+2002,Mare (MEE),Maré Airport,New Caledonia,1,1
+2003,Touho (TOU),Touho Airport,New Caledonia,1,1
+8775,Qabala (GBB),Gabala International Airport,Azerbaijan,1,1
+3965,Gyumri (LWN),Gyumri Shirak Airport,Armenia,1,1
+3710,Chico (CIC),Chico Municipal Airport,United States,1,1
+4088,Carlsbad (CLD),Mc Clellan-Palomar Airport,United States,1,1
+5732,Hancock (CMX),Houghton County Memorial Airport,United States,1,1
+5735,Eau Claire (EAU),Chippewa Valley Regional Airport,United States,1,1
+4250,Vail (EGE),Eagle County Regional Airport,United States,1,1
+3843,Topeka (FOE),Topeka Regional Airport - Forbes Field,United States,1,1
+7051,Gunnison (GUC),Gunnison Crested Butte Regional Airport,United States,1,1
+4339,Hayden (HDN),Yampa Valley Airport,United States,1,1
+3749,Hobbs (HOB),Lea County Regional Airport,United States,1,1
+5746,Laramie (LAR),Laramie Regional Airport,United States,1,1
+5754,Muskegon (MKG),Muskegon County Airport,United States,1,1
+3816,Modesto (MOD),Modesto City Co-Harry Sham Field,United States,1,1
+6880,Montrose CO (MTJ),Montrose Regional Airport,United States,1,1
+4117,PADUCAH (PAH),Barkley Regional Airport,United States,1,1
+4114,PARKERSBURG (PKB),Mid Ohio Valley Regional Airport,United States,1,1
+3527,Pueblo (PUB),Pueblo Memorial Airport,United States,1,1
+4098,Redding (RDD),Redding Municipal Airport,United States,1,1
+7062,Weyers Cave (SHD),Shenandoah Valley Regional Airport,United States,1,1
+1313,Le Puy (LPY),Le Puy-Loudes Airport,France,1,1
+3968,Massawa (MSW),Massawa International Airport,Eritrea,1,1
+3030,Trinciomalee (TRR),China Bay Airport,Sri Lanka,1,1
+6466,Tambow (TBW),Donskoye Airport,Russia,1,1
+6157,Kursk (URS),Kursk East Airport,Russia,1,1
+2830,Canaima (CAJ),Canaima Airport,Venezuela,1,1
+2835,Cumana (CUM),Cumaná (Antonio José de Sucre) Airport,Venezuela,1,1
+2833,Coro (CZE),José Leonardo Chirinos Airport,Venezuela,1,1
+2846,La Fria (LFR),La Fria Airport,Venezuela,1,1
+2853,Puerto Ayacucho (PYH),Cacique Aramare Airport,Venezuela,1,1
+2860,Santa Ana De Uairen (SNV),Santa Elena de Uairen Airport,Venezuela,1,1
+2864,San Tome (SOM),San Tomé Airport,Venezuela,1,1
+2858,San Antonio (SVZ),San Antonio Del Tachira Airport,Venezuela,1,1
+472,Golouchestershire (GLO),Gloucestershire Airport,United Kingdom,1,1
+5574,Angelsey (VLY),Anglesey Airport,United Kingdom,1,1
+6315,Cocos Keeling Island (CCK),Cocos (Keeling) Islands Airport,Cocos (Keeling) Islands,1,1
+4156,Ca Mau (CAH),Cà Mau Airport,Vietnam,1,1
+6192,Dienbienphu (DIN),Dien Bien Phu Airport,Vietnam,1,1
+4155,Rach Gia (VKG),Rach Gia Airport,Vietnam,1,1
+1104,Maio (MMO),Maio Airport,Cape Verde,1,1
+5675,"Sao Filipe, Fogo Island (SFL)",São Filipe Airport,Cape Verde,1,1
+1984,Arutua (AXR),Arutua Airport,French Polynesia,1,1
+1979,Totegegie (GMR),Totegegie Airport,French Polynesia,1,1
+1980,Kaukura Atoll (KKR),Kaukura Airport,French Polynesia,1,1
+1981,Makemo (MKP),Makemo Airport,French Polynesia,1,1
+1983,Takapoto (TKP),Takapoto Airport,French Polynesia,1,1
+703,Kristianstad (KID),Kristianstad Airport,Sweden,1,1
+356,Mannheim (MHG),Mannheim-City Airport,Germany,1,1
+413,Kuressaare (URE),Kuressaare Airport,Estonia,1,1
+8209,Vinnitsa (VIN),Vinnytsia/Gavyryshivka Airport,Ukraine,1,1
+266,Ibadan (IBA),Ibadan Airport,Nigeria,1,1
+267,Ilorin (ILR),Ilorin International Airport,Nigeria,1,1
+268,Jos (JOS),Yakubu Gowon Airport,Nigeria,1,1
+269,Kaduna (KAD),Kaduna Airport,Nigeria,1,1
+9826,Uyo (QUO),Akwa Ibom International Airport,Nigeria,1,1
+276,Sokoto (SKO),Sadiq Abubakar III International Airport,Nigeria,1,1
+277,Yola (YOL),Yola Airport,Nigeria,1,1
+2787,Andahuaylas (ANS),Andahuaylas Airport,Peru,1,1
+2788,Anta (ATA),Comandante FAP German Arias Graziani Airport,Peru,1,1
+9768,Tingo Maria (TGI),Tingo Maria Airport,Peru,1,1
+1647,Arad (ARW),Arad International Airport,Romania,1,1
+3215,Kengtung (KET),Kengtung Airport,Burma,1,1
+3217,Kyaukpyu (KYP),Kyaukpyu Airport,Burma,1,1
+3232,Putao (PBU),Putao Airport,Burma,1,1
+1166,Kamembe (KME),Kamembe Airport,Rwanda,1,1
+653,Lakselv (LKL),Banak Airport,Norway,1,1
+4349,Narvik (NVK),Narvik Framnes Airport,Norway,1,1
+656,Roros (RRS),Røros Airport,Norway,1,1
+659,Skien (SKE),Skien Airport,Norway,1,1
+2898,Oranjestad (EUX),F. D. Roosevelt Airport,Netherlands Antilles,1,1
+4249,Saba (SAB),Juancho E. Yrausquin Airport,Netherlands Antilles,1,1
+31,Brandon (YBR),Brandon Municipal Airport,Canada,1,1
+8355,Keewaywin (KEW),Keewaywin Airport,Canada,1,1
+5464,Summer Beaver (SUR),Summer Beaver Airport,Canada,1,1
+5470,Ogoki Post (YOG),Ogoki Post Airport,Canada,1,1
+105,Pickle Lake (YPL),Pickle Lake Airport,Canada,1,1
+5532,Deer Lake (YVZ),Deer Lake Airport,Canada,1,1
+2192,Khasab (KHS),Khasab Air Base,Oman,1,1
+4012,Naples (APF),Naples Municipal Airport,United States,1,1
+6121,Igarka (IAA),Igarka Airport,Russia,1,1
+4373,Kogalym (KGP),Kogalym International Airport,Russia,1,1
+11436,Tarko-Sale (TQL),Tarko-Sale Airport,Russia,1,1
+5522,Peawanuck (YPO),Peawanuck Airport,Canada,1,1
+4219,Grand Canyon (GCN),Grand Canyon National Park Airport,United States,1,1
+6180,Chandragarhi (BDP),Bhadrapur Airport,Nepal,1,1
+6179,Bharatpur (BHR),Bharatpur Airport,Nepal,1,1
+3129,Biratnagar (BIR),Biratnagar Airport,Nepal,1,1
+3122,Bhairawa (BWA),Gautam Buddha Airport,Nepal,1,1
+4188,Dhangarhi (DHI),Dhangarhi Airport,Nepal,1,1
+6182,Nepalgunj (KEP),Nepalgunj Airport,Nepal,1,1
+3127,Pokhara (PKR),Pokhara Airport,Nepal,1,1
+4183,Tumling Tar (TMI),Tumling Tar Airport,Nepal,1,1
+7313,Uyuni (UYU),Uyuni Airport,Bolivia,1,1
+5723,Scottsbluff (BFF),Western Neb. Rgnl/William B. Heilig Airport,United States,1,1
+4338,Cortez (CEZ),Cortez Municipal Airport,United States,1,1
+5748,North Platte (LBF),North Platte Regional Airport Lee Bird Field,United States,1,1
+7122,Merced (MCE),Merced Regional Macready Field,United States,1,1
+7068,McCook (MCK),Mc Cook Ben Nelson Regional Airport,United States,1,1
+3446,Prescott (PRC),Ernest A. Love Field,United States,1,1
+6881,Riverton WY (RIW),Riverton Regional Airport,United States,1,1
+5769,Sheridan (SHR),Sheridan County Airport,United States,1,1
+7121,Visalia (VIS),Visalia Municipal Airport,United States,1,1
+6256,Ceduna (CED),Ceduna Airport,Australia,1,1
+6253,Coober Pedy (CPD),Coober Pedy Airport,Australia,1,1
+6792,Grafton (GFN),Grafton Airport,Australia,1,1
+4051,Kingscote (KGC),Kingscote Airport,Australia,1,1
+6287,Lismore (LSY),Lismore Airport,Australia,1,1
+6793,Orange (OAG),Orange Airport,Australia,1,1
+9904,Richmond (RCM),Richmond Airport,Australia,1,1
+6334,Whyalla (WYA),Whyalla Airport,Australia,1,1

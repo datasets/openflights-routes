@@ -1,0 +1,322 @@
+{
+  "name": "openflights-routes",
+  "title": "OpenFlights Airline Routes, 2014",
+  "description": "In June 2014 Frankfurt, Paris Charles de Gaulle and Amsterdam had direct flights to more airports than anywhere else, while Atlanta had the most airline routes. The OpenFlights route database: 67,663 routes between about 3,300 airports flown by about 550 airlines, a frozen snapshot from June 2014, with the OpenFlights airline and airport tables needed to read it.",
+  "status": "enriched",
+  "version": "2026.12.0",
+  "keywords": [
+    "OpenFlights routes",
+    "airline routes dataset",
+    "flight routes CSV",
+    "airport network graph data",
+    "routes.dat OpenFlights",
+    "airline database",
+    "airports database IATA ICAO",
+    "global air network 2014",
+    "busiest airports by destinations",
+    "network analysis dataset",
+    "airport connections",
+    "flight route map data"
+  ],
+  "licenses": [
+    {
+      "name": "ODbL-1.0",
+      "title": "Open Database License 1.0 (individual contents under the Database Contents License), as stated by OpenFlights",
+      "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenFlights / Airline Route Mapper: airport, airline and route databases",
+      "path": "https://openflights.org/data.php"
+    },
+    {
+      "title": "OpenFlights data files (GitHub, jpatokal/openflights)",
+      "path": "https://github.com/jpatokal/openflights/tree/master/data"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "resources": [
+    {
+      "path": "data/routes.csv",
+      "name": "routes",
+      "title": "Airline routes, June 2014 (one row per airline per airport pair)",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "airline",
+            "type": "string",
+            "description": "Airline IATA (2-letter) or ICAO (3-letter) code."
+          },
+          {
+            "name": "airline_id",
+            "type": "string",
+            "description": "OpenFlights airline id (airlines.airline_id)."
+          },
+          {
+            "name": "source_airport",
+            "type": "string",
+            "description": "Departure airport IATA or ICAO code, as in 2014."
+          },
+          {
+            "name": "source_airport_id",
+            "type": "string",
+            "description": "OpenFlights airport id of the departure airport (airports.airport_id); blank if not matched."
+          },
+          {
+            "name": "destination_airport",
+            "type": "string",
+            "description": "Arrival airport IATA or ICAO code, as in 2014."
+          },
+          {
+            "name": "destination_airport_id",
+            "type": "string",
+            "description": "OpenFlights airport id of the arrival airport; blank if not matched."
+          },
+          {
+            "name": "codeshare",
+            "type": "boolean",
+            "description": "True if the route is a codeshare, flown by another airline."
+          },
+          {
+            "name": "stops",
+            "type": "integer",
+            "description": "Number of stops (0 for nonstop)."
+          },
+          {
+            "name": "equipment",
+            "type": "string",
+            "description": "Aircraft types usually flown, space-separated codes (see the OpenFlights planes table)."
+          }
+        ],
+        "primaryKey": [
+          "airline",
+          "source_airport",
+          "destination_airport"
+        ]
+      }
+    },
+    {
+      "path": "data/airlines.csv",
+      "name": "airlines",
+      "title": "Airlines (OpenFlights airline database)",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "airline_id",
+            "type": "string",
+            "description": "OpenFlights airline id."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Airline name."
+          },
+          {
+            "name": "alias",
+            "type": "string",
+            "description": "Alias, if any."
+          },
+          {
+            "name": "iata",
+            "type": "string",
+            "description": "2-letter IATA code."
+          },
+          {
+            "name": "icao",
+            "type": "string",
+            "description": "3-letter ICAO code."
+          },
+          {
+            "name": "callsign",
+            "type": "string",
+            "description": "Callsign."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory."
+          },
+          {
+            "name": "active",
+            "type": "boolean",
+            "description": "True if OpenFlights recorded the airline as operating."
+          }
+        ],
+        "primaryKey": [
+          "airline_id"
+        ]
+      }
+    },
+    {
+      "path": "data/airports.csv",
+      "name": "airports",
+      "title": "Airports (OpenFlights airport database, current file)",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "airport_id",
+            "type": "string",
+            "description": "OpenFlights airport id."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Airport name."
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "Main city served."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory."
+          },
+          {
+            "name": "iata",
+            "type": "string",
+            "description": "3-letter IATA code (current)."
+          },
+          {
+            "name": "icao",
+            "type": "string",
+            "description": "4-letter ICAO code."
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude, decimal degrees."
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude, decimal degrees."
+          },
+          {
+            "name": "altitude_ft",
+            "type": "number",
+            "description": "Altitude, feet."
+          },
+          {
+            "name": "utc_offset",
+            "type": "string",
+            "description": "Hours offset from UTC."
+          },
+          {
+            "name": "dst",
+            "type": "string",
+            "description": "Daylight saving time rule (E, A, S, O, Z, N, U)."
+          },
+          {
+            "name": "tz",
+            "type": "string",
+            "description": "Time zone (tz database name)."
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "Type: airport, station, port or unknown."
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "Where OpenFlights got the record."
+          }
+        ],
+        "primaryKey": [
+          "airport_id"
+        ]
+      }
+    },
+    {
+      "path": "data/airports-by-routes.csv",
+      "name": "airports-by-routes",
+      "title": "Airports ranked by direct destinations, June 2014",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "airport_id",
+            "type": "string",
+            "description": "OpenFlights airport id."
+          },
+          {
+            "name": "airport",
+            "type": "string",
+            "description": "City and the airport code the routes use."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Airport name."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country."
+          },
+          {
+            "name": "destinations",
+            "type": "integer",
+            "description": "Number of different airports with a route from this airport."
+          },
+          {
+            "name": "departing_routes",
+            "type": "integer",
+            "description": "Number of departing routes (each airline on an airport pair counts once)."
+          }
+        ],
+        "primaryKey": [
+          "airport_id"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "top-airports",
+      "title": "Frankfurt, Paris and Amsterdam flew direct to the most airports in 2014",
+      "description": "Number of different airports with a direct route from each airport, the 23 airports with routes to 150 or more, June 2014 (OpenFlights route database).",
+      "resourceName": "airports-by-routes",
+      "specType": "plot",
+      "spec": {
+        "height": 460,
+        "marginLeft": 170,
+        "x": {
+          "grid": true,
+          "label": "Airports with a direct route"
+        },
+        "y": {
+          "label": null
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "destinations",
+            "y": "airport",
+            "fill": "#1d4ed8",
+            "sort": "destinations",
+            "filter": [
+              {
+                "field": "destinations",
+                "gte": 150
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
