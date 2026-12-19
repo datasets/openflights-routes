@@ -306,7 +306,7 @@
             "type": "barX",
             "x": "destinations",
             "y": "airport",
-            "fill": "#1d4ed8",
+            "fill": "#111827",
             "sort": "destinations",
             "filter": [
               {
