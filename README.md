@@ -19,7 +19,7 @@ For a maintained airport table see [core/airport-codes](https://datahub.io/core/
 
 - **Routes are historical.** OpenFlights' third-party route source stopped updating in June 2014; routes that started or ended since are not reflected.
 - **The airports table is from 2019, the routes from 2014.** Neither is current. Some airport codes changed in between: Istanbul Atatürk was IST in 2014 and is ISL in the airport table; routes keep the 2014 codes. Some airports in the routes are missing from the airport table (530 route ends), and 423 routes have no airport id for one end in the source itself.
-- **Some airline rows are untidy in the source.** About 50 have the callsign in the `country` column, and some countries are spelled more than one way. One airline (Jayrow, id 13394) has punctuation instead of codes in the source (`'` and `'\`), kept as published.
+- **Some airline rows are untidy in the source.** About 50 have the callsign in the `country` column, and some countries are spelled more than one way. A few airlines have punctuation where their codes should be, as in the source: Jayrow (id 13394), for one, has an apostrophe and backslashes (`'` and `'\\`). They are kept as published.
 - **Two airports have the wrong place in the source.** Sun Island in the Maldives has São Paulo's time zone, and a hospital heliport in Newnan, Georgia, is listed under Mali. We left both as they are.
 - **A route is an airline on an airport pair,** including codeshares (14,597 rows), so routes count airline offers, not distinct flights or frequencies.
 
