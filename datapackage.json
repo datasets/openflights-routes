@@ -158,7 +158,7 @@
     {
       "path": "data/airports.csv",
       "name": "airports",
-      "title": "Airports (OpenFlights airport database, current file)",
+      "title": "Airports (OpenFlights airport database, May 2019)",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
@@ -186,7 +186,7 @@
           {
             "name": "iata",
             "type": "string",
-            "description": "3-letter IATA code (current)."
+            "description": "3-letter IATA code, as of May 2019."
           },
           {
             "name": "icao",

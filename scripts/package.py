@@ -41,11 +41,11 @@ pkg = {
              S("iata", "2-letter IATA code."), S("icao", "3-letter ICAO code."), S("callsign", "Callsign."), S("country", "Country or territory."),
              F("active", "boolean", "True if OpenFlights recorded the airline as operating."),
          ], "primaryKey": ["airline_id"]}},
-        {"path": "data/airports.csv", "name": "airports", "title": "Airports (OpenFlights airport database, current file)",
+        {"path": "data/airports.csv", "name": "airports", "title": "Airports (OpenFlights airport database, May 2019)",
          "mediatype": "text/csv", "encoding": "utf-8",
          "schema": {"fields": [
              S("airport_id", "OpenFlights airport id."), S("name", "Airport name."), S("city", "Main city served."), S("country", "Country or territory."),
-             S("iata", "3-letter IATA code (current)."), S("icao", "4-letter ICAO code."),
+             S("iata", "3-letter IATA code, as of May 2019."), S("icao", "4-letter ICAO code."),
              F("latitude", "number", "Latitude, decimal degrees."), F("longitude", "number", "Longitude, decimal degrees."),
              F("altitude_ft", "number", "Altitude, feet."), S("utc_offset", "Hours offset from UTC."), S("dst", "Daylight saving time rule (E, A, S, O, Z, N, U)."),
              S("tz", "Time zone (tz database name)."), S("type", "Type: airport, station, port or unknown."), S("source", "Where OpenFlights got the record."),

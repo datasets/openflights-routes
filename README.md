@@ -9,8 +9,8 @@ In June 2014 Frankfurt, Paris Charles de Gaulle and Amsterdam had direct flights
 ## Data
 
 - `data/routes.csv`: one row per airline per airport pair, with airline and airport codes and OpenFlights ids, codeshare flag, stops and aircraft types.
-- `data/airlines.csv`: the OpenFlights airline table (6,162 airlines, many historical or tiny).
-- `data/airports.csv`: the OpenFlights airport table (7,698 airports), current file.
+- `data/airlines.csv`: the OpenFlights airline table (6,162 airlines, many historical or tiny), last updated by OpenFlights in February 2017.
+- `data/airports.csv`: the OpenFlights airport table (7,698 airports), last updated by OpenFlights in May 2019.
 - `data/airports-by-routes.csv`: airports ranked by the number of airports they had a direct route to, with departing routes.
 
 For a maintained airport table see [core/airport-codes](https://datahub.io/core/airport-codes) (OurAirports).
@@ -18,7 +18,8 @@ For a maintained airport table see [core/airport-codes](https://datahub.io/core/
 ## Caveats
 
 - **Routes are historical.** OpenFlights' third-party route source stopped updating in June 2014; routes that started or ended since are not reflected.
-- **The airports table is current, the routes are 2014.** Airport codes have changed since: Istanbul Atatürk was IST in 2014 and is ISL in the airport table; routes keep the 2014 codes. Some airports in the routes are missing from today's table (530 route ends), and 423 routes have no airport id for one end in the source itself.
+- **The airports table is from 2019, the routes from 2014.** Neither is current. Some airport codes changed in between: Istanbul Atatürk was IST in 2014 and is ISL in the airport table; routes keep the 2014 codes. Some airports in the routes are missing from the airport table (530 route ends), and 423 routes have no airport id for one end in the source itself.
+- **Some airline rows are untidy in the source.** About 50 have the callsign in the `country` column, and some countries are spelled more than one way.
 - **A route is an airline on an airport pair,** including codeshares (14,597 rows), so routes count airline offers, not distinct flights or frequencies.
 
 ## Source and licence
@@ -27,7 +28,7 @@ OpenFlights / Airline Route Mapper, [airport, airline and route databases](https
 
 Open Database License 1.0 (individual contents under the Database Contents License), as stated by OpenFlights: credit OpenFlights, and share derived databases under the same licence.
 
-Changes made here: header rows added, `\N` turned into blanks, spaces trimmed from values, codeshare and active flags turned into true/false, and routes counted per airport.
+Changes made here: header rows added, `\N` turned into blanks, spaces trimmed from values, escape marks before apostrophes removed, codeshare and active flags turned into true/false, and routes counted per airport.
 
 ## Upkeep
 

@@ -3,7 +3,7 @@ airport for the chart.
 
     python3 scripts/build.py
 """
-import collections, csv, pathlib
+import collections, csv, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 COLS = {
@@ -18,7 +18,8 @@ def read(name):
     for r in csv.reader(open(ROOT / "archive" / f"{name}.dat", encoding="utf-8", newline="")):
         if len(r) != len(COLS[name]):
             raise SystemExit(f"{name}: {len(r)} fields in {r}")
-        rows.append({k: ("" if v == "\\N" else v.strip()) for k, v in zip(COLS[name], r)})
+        # The .dat files escape apostrophes (Xi\'an, sometimes d\\'Haiti): drop the escape marks.
+        rows.append({k: ("" if v == "\\N" else re.sub(r"\\+'", "'", v).strip()) for k, v in zip(COLS[name], r)})
     return rows
 
 
